@@ -105,7 +105,7 @@ for b in books:
     page=HEAD.format(robots='<meta name="robots" content="noindex">\n' if b['ret'] else '',title=e(title),desc=e(desc),url=url,ogt=e(f'{b["t"]} – {b["a"]}'),img=img,ld=json.dumps(ld,ensure_ascii=False).replace('</','<\\/'))+body+(PLAYER if tr else '')+FOOT+'</body>\n</html>\n'
     open(f'{S}/site/buch/{b["s"]}.html','w').write(page)
 today=datetime.date.today().isoformat()
-urls=[BASE,BASE+'buch-schreiben-lassen/',BASE+'en/']+[f'{BASE}buch/{b["s"]}.html' for b in live_books]
+urls=[BASE,BASE+'buch-schreiben-lassen/',BASE+'fuer-agenturen/',BASE+'en/']+[f'{BASE}buch/{b["s"]}.html' for b in live_books]
 open(f'{S}/site/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls)+'</urlset>\n')
 open(f'{S}/site/robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n')
 print(len(books),'Seiten, davon nicht mehr erhältlich:',[b['k'] for b in books if b['ret']])
