@@ -589,3 +589,12 @@ RELEASES[:0]=[
  ('2026-11-29','gta','E-Book','9783565909742'),('2026-11-29','gta','Taschenbuch','9783565909704'),('2026-11-29','gta','Hardcover','9783565909735'),
 ]
 NEUE_TITEL|={'gta'}
+
+# ---- 29.11.2026: Mindset (Friedhelm Westerkamp) bei epubli in allen drei Formaten ----
+_NEU_2911=[('mindset','Mindset','Friedhelm Westerkamp',S,'9783565909773','9783565909759','Taschenbuch','mindset')]
+CAT[0:0]=_NEU_2911; CAT_ALL[0:0]=_NEU_2911; _CATD.update({x[0]:x for x in _NEU_2911})
+NEW_ED.setdefault('mindset',{})['Hardcover']=('9783565909766','')
+PRICE.update({'9783565909773':'9,99','9783565909759':'20,99','9783565909766':'29,99'})
+BLURB['mindset']='Was ist ein Mindset – und wie lässt es sich verändern? Friedhelm Westerkamp erklärt verständlich, wie Überzeugungen, Gewohnheiten und Denkmuster unser Leben prägen: Growth Mindset nach Carol Dweck, Neuroplastizität, Motivation, Resilienz, Achtsamkeit und kognitive Verzerrungen. Mit zahlreichen Übungen und 90 Impulsen für den Alltag.'
+RELEASES[:0]=[('2026-11-29','mindset','E-Book','9783565909773'),('2026-11-29','mindset','Taschenbuch','9783565909759'),('2026-11-29','mindset','Hardcover','9783565909766')]
+NEUE_TITEL|={'mindset'}

@@ -82,3 +82,4 @@ SEO_EXTRA_2811={
 'tarot':('Das große Tarot-Buch',['Einsteiger, die Tarot verstehen wollen','Erfahrene, die ihre Deutung vertiefen möchten','Leser, die Geschichte und Kritik schätzen'],['die Geschichte vom Kartenspiel zum Orakel','alle 78 Karten aufrecht und umgekehrt','Legesysteme und eigene Deutungen']),
 }
 SEO.update(SEO_EXTRA_2811)
+SEO.update({'mindset':('Sachbuch über Mindset und Denkpsychologie',['Leser, die verstehen wollen, wie Denken funktioniert','Menschen, die Gewohnheiten und Einstellungen verändern möchten','alle, die sich für Psychologie und Neurowissenschaft interessieren'],['Growth und Fixed Mindset','Neuroplastizität, Motivation und Resilienz','Übungen und 90 Impulse für den Alltag'])})
