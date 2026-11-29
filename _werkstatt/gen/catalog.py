@@ -572,3 +572,20 @@ _GP_TH_2811=[
 ]
 for _k,_f,_s,_u in _GP_TH_2811: EXTRA.setdefault(_k,[]).append((_f,_s,_u))
 SERIES_OF.update({'k-astrologie':('Vivian-Dahl-Reihe',1),'schamanismus':('Vivian-Dahl-Reihe',2),'rituale':('Vivian-Dahl-Reihe',3)})   # 28.11.2026 bei epubli eingetragen
+
+
+# ---- 29.11.2026: GRAND THEFT AUTO – Die Geschichte einer Videospiellegende (Niklas Stone), alle drei Ausgaben bei epubli veröffentlicht ----
+_NEU_2911=[
+ ('gta','GRAND THEFT AUTO','Niklas Stone',S,'9783565909742','9783565909704','Taschenbuch','gta'),
+]
+CAT[0:0]=_NEU_2911; CAT_ALL[0:0]=_NEU_2911; _CATD.update({x[0]:x for x in _NEU_2911})
+SLUG['gta']='grand-theft-auto-die-geschichte-einer-videospiellegende'
+NEW_ED.setdefault('gta',{})['Hardcover']=('9783565909735','')
+PRICE.update({'9783565909742':'19,99','9783565909704':'39,99','9783565909735':'49,99'})
+BLURB.update({
+ 'gta':'Die Geschichte einer Videospiellegende: wie Grand Theft Auto entstand, mit GTA III das Spielen revolutionierte und zur erfolgreichsten Marke der Unterhaltungsindustrie wurde. Über Kontroversen, Gewalt und die mediale Debatte, die Psychologie der Faszination, GTA Online und das, was GTA VI verändert. Inoffizielles Sachbuch, unabhängig von Rockstar Games und Take-Two Interactive.',
+})
+RELEASES[:0]=[
+ ('2026-11-29','gta','E-Book','9783565909742'),('2026-11-29','gta','Taschenbuch','9783565909704'),('2026-11-29','gta','Hardcover','9783565909735'),
+]
+NEUE_TITEL|={'gta'}

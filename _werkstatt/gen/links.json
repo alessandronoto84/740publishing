@@ -1,5 +1,45 @@
 [
  {
+  "k": "gta",
+  "t": "GRAND THEFT AUTO",
+  "f": "E-Book",
+  "shop": "epubli",
+  "url": "https://www.epubli.com/shop/grand-theft-auto-die-geschichte-einer-videospiellegende-9783565909742",
+  "isbn": "9783565909742"
+ },
+ {
+  "k": "gta",
+  "t": "GRAND THEFT AUTO",
+  "f": "Taschenbuch",
+  "shop": "epubli",
+  "url": "https://www.epubli.com/shop/grand-theft-auto-die-geschichte-einer-videospiellegende-9783565909704",
+  "isbn": "9783565909704"
+ },
+ {
+  "k": "gta",
+  "t": "GRAND THEFT AUTO",
+  "f": "Taschenbuch",
+  "shop": "Amazon",
+  "url": "https://www.amazon.de/dp/3565909706",
+  "isbn": "9783565909704"
+ },
+ {
+  "k": "gta",
+  "t": "GRAND THEFT AUTO",
+  "f": "Hardcover",
+  "shop": "epubli",
+  "url": "https://www.epubli.com/shop/grand-theft-auto-die-geschichte-einer-videospiellegende-9783565909735",
+  "isbn": "9783565909735"
+ },
+ {
+  "k": "gta",
+  "t": "GRAND THEFT AUTO",
+  "f": "Hardcover",
+  "shop": "Amazon",
+  "url": "https://www.amazon.de/dp/3565909730",
+  "isbn": "9783565909735"
+ },
+ {
   "k": "zeichen",
   "t": "Wenn das Leben dir Zeichen gibt",
   "f": "E-Book",
