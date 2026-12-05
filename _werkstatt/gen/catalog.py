@@ -324,6 +324,16 @@ def candidate_links(k):
 def link_ok(u):
     v=_LS.get(u); return bool(v and v.get('ok'))
 FMT_ORDER=['E-Book','Taschenbuch','Hardcover']
+# ---- Eigener Shop (shop.740publishing.de, seit 12/2026 nach der Kündigung durch epubli) ----
+# SHOP_LIVE=False: nichts ändert sich. True: epubli-Links verschwinden, E-Books aus shop.json bekommen den Kaufbutton
+# „Direkt vom Verlag“ mit dem Shop-Preis. shop.json schreibt ~/Documents/740-shop/werkzeuge/katalog_bauen.py (nur aktive Titel).
+SHOP_LIVE=True
+SHOP_BASE='https://shop.740publishing.de/kaufen/'
+SHOP_LABEL='Verlag'
+try:
+    SHOP=_j.load(open(_o.path.join(_o.path.dirname(__file__),'shop.json'),encoding='utf-8'))
+except Exception:
+    SHOP={}
 def editions(k):
     """Ausgaben eines Buchs: [{f, isbn, price, links:[(Shop,URL)], soon:bool}] in fester Reihenfolge.
     soon=True, wenn es (noch) keinen geprüft funktionierenden Kauf-Link gibt -> „Bald verfügbar“."""
@@ -334,12 +344,16 @@ def editions(k):
     for f,(i,u) in NEW_ED.get(k,{}).items():
         e=ed(f)
         if i: e['isbn']=i   # neuere Ausgabe gleichen Formats ersetzt die alte ISBN in der Anzeige
+    if SHOP_LIVE:
+        for f,v in SHOP.get(k,{}).items():   # z. B. {'E-Book': {'sku':'karma-ebook','preis':'7,49'}}
+            e=ed(f); e['links'].append((SHOP_LABEL,SHOP_BASE+v['sku'])); e['shop_price']=v['preis']
     for f,sh,u,i in candidate_links(k):
+        if SHOP_LIVE and sh=='epubli': continue
         if link_ok(u):
             e=ed(f)
             if (sh,u) not in e['links']: e['links'].append((sh,u)); e.setdefault('lk',[]).append((sh,u,i))
             if i and not e.get('live'): e['live']=i   # ISBN der Ausgabe, die wirklich im Handel ist
-    _SO={'epubli':0,'Amazon':1}
+    _SO={SHOP_LABEL:-1,'epubli':0,'Amazon':1}
     for e in E.values(): e['links'].sort(key=lambda x:_SO.get(x[0],2))
     extra=[]
     for f,e in E.items():
@@ -353,6 +367,7 @@ def editions(k):
                 extra.append({'f':f,'isbn':e['isbn'],'price':PRICE.get(e['isbn'],''),'links':nl,'soon':not nl})
             e['isbn']=e.pop('live'); e.pop('lk',None)
         e['price']=PRICE.get(e['isbn'],'') or ('' if any(x['f']==f for x in extra) else PRICE_NOISBN.get((k,f),''))
+        if e.get('shop_price'): e['price']=e.pop('shop_price')   # Shop-Preis gilt (Buchpreisbindung: überall gleich)
         e['soon']=not e['links']; e.pop('lk',None)
     out=[]
     for f in FMT_ORDER+[f for f in E if f not in FMT_ORDER]:

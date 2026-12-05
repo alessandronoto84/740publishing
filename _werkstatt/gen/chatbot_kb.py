@@ -127,7 +127,7 @@ if series:
       ['reihe', 'reihen', 'serie', 'serien', 'band', 'baende', 'fortsetzung', 'teil'],
       [{'t': 'Unsere Reihen', 'h': 'index.html#reihen'}], ['Reiseführer', 'Welche Bücher gibt es?'])
 F('bestellen', 'Wie bestelle ich?',
-  avail + '\nAuf jeder Buchseite findest du die Kauf-Buttons für die verfügbaren Formate, zum Beispiel „bei epubli kaufen“ oder „bei Amazon kaufen“, und die ISBN. Bei gerade erst veröffentlichten Ausgaben steht „bald verfügbar“: die sind in wenigen Tagen in den Shops.',
+  avail + '\nAuf jeder Buchseite findest du die Kauf-Buttons für die verfügbaren Formate, und die ISBN. E-Books kaufst du direkt bei uns über „Direkt vom Verlag“: Du bezahlst auf unserer Bezahlseite (Karte, Apple Pay, Google Pay, Klarna und mehr) und bekommst das EPUB sofort als Download, ohne Kopierschutz, dazu den Link per E-Mail. Weitere Kauf-Buttons führen zu anderen Shops, zum Beispiel Amazon. Steht bei einem Format „bald verfügbar“, ist es noch nicht erhältlich.',
   ['bestellen', 'bestellung', 'kaufen', 'kauf', 'erhältlich', 'bekommen', 'kriegen', 'epubli', 'amazon', 'buchhandel', 'buchhandlung', 'hugendubel', 'shop', 'lieferung', 'versand', 'isbn', 'wo kaufen', 'wie bestelle'],
   [{'t': 'Zum Katalog', 'h': 'index.html#katalog'}], ['Gibt es E-Books?', 'Was kostet ein Buch?', 'Kontakt'])
 F('formate', 'Gibt es E-Books und gedruckte Bücher?',
@@ -135,7 +135,7 @@ F('formate', 'Gibt es E-Books und gedruckte Bücher?',
   ['ebook', 'e book', 'e-book', 'kindle', 'epub', 'taschenbuch', 'hardcover', 'gebunden', 'print', 'gedruckt', 'format', 'formate', 'digital', 'softcover'],
   None, ['Wie bestelle ich?', 'Welche Bücher gibt es?'])
 F('preis', 'Was kostet ein Buch?',
-  'Wo der Preis bekannt ist, steht er direkt beim Format, zum Beispiel „E-Book 4,99 €“ oder auf dem Kauf-Button. Bücher haben in Deutschland einen festen Ladenpreis, er ist also in jedem Shop gleich. Den aktuellen Preis siehst du auch beim Shop, zu dem die Kauf-Buttons führen (zum Beispiel epubli oder Amazon).',
+  'Wo der Preis bekannt ist, steht er direkt beim Format, zum Beispiel „E-Book 4,99 €“ oder auf dem Kauf-Button. Bücher haben in Deutschland einen festen Ladenpreis, er ist also in jedem Shop gleich. Den aktuellen Preis siehst du auch auf der Bezahlseite, bevor du bestellst.',
   ['preis', 'preise', 'kosten', 'kostet', 'euro', 'teuer', 'guenstig', 'billig', 'rabatt', 'gutschein'],
   None, ['Wie bestelle ich?'])
 if en_count:
@@ -261,7 +261,7 @@ E('buy', 'Where can I buy them?',
   ['buy', 'purchase', 'order', 'where', 'google play', 'play books', 'available', 'when', 'release', 'coming soon', 'store', 'shop', 'amazon', 'kindle', 'price', 'cost'],
   [{'t': 'English Editions', 'h': 'en/'}], ['Which books are available in English?', 'Is there a print edition?'])
 E('formats', 'Is there a print edition?',
-  'The English editions are e-books. ' + ('They have been submitted to Google Play Books and will be available there soon. ' if soon else '') + 'The German originals are published as e-book and in print and are available via epubli, Amazon and the book trade (see the German website).',
+  'The English editions are e-books. ' + ('They have been submitted to Google Play Books and will be available there soon. ' if soon else '') + 'The German originals are published as e-book and in print and are sold as e-books directly by the publisher (see the German website).',
   ['print', 'paperback', 'hardcover', 'printed', 'ebook', 'e book', 'e-book', 'format', 'formats', 'german', 'original', 'deutsch'],
   [{'t': 'German website', 'h': 'index.html'}], ['Where can I buy them?', 'Contact'])
 E('authors', 'Which authors are there?',

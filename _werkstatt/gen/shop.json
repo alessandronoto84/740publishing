@@ -1,0 +1,428 @@
+{
+ "algorithmus": {
+  "E-Book": {
+   "preis": "6,99",
+   "sku": "algorithmus-ebook"
+  }
+ },
+ "aurora": {
+  "E-Book": {
+   "preis": "4,49",
+   "sku": "aurora-ebook"
+  }
+ },
+ "auswandern": {
+  "E-Book": {
+   "preis": "6,99",
+   "sku": "auswandern-ebook"
+  }
+ },
+ "bier": {
+  "E-Book": {
+   "preis": "7,49",
+   "sku": "bier-ebook"
+  }
+ },
+ "blut-asphalt": {
+  "E-Book": {
+   "preis": "7,99",
+   "sku": "blut-asphalt-ebook"
+  }
+ },
+ "china": {
+  "E-Book": {
+   "preis": "7,99",
+   "sku": "china-ebook"
+  }
+ },
+ "digitale-erschoepfung": {
+  "E-Book": {
+   "preis": "7,49",
+   "sku": "digitale-erschoepfung-ebook"
+  }
+ },
+ "ecuador": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "ecuador-ebook"
+  }
+ },
+ "emilia": {
+  "E-Book": {
+   "preis": "4,49",
+   "sku": "emilia-ebook"
+  }
+ },
+ "erwachsen": {
+  "E-Book": {
+   "preis": "5,99",
+   "sku": "erwachsen-ebook"
+  }
+ },
+ "fitness": {
+  "E-Book": {
+   "preis": "7,99",
+   "sku": "fitness-ebook"
+  }
+ },
+ "fussball": {
+  "E-Book": {
+   "preis": "7,99",
+   "sku": "fussball-ebook"
+  }
+ },
+ "gaertner": {
+  "E-Book": {
+   "preis": "4,49",
+   "sku": "gaertner-ebook"
+  }
+ },
+ "glueck": {
+  "E-Book": {
+   "preis": "5,49",
+   "sku": "glueck-ebook"
+  }
+ },
+ "gta": {
+  "E-Book": {
+   "preis": "15,99",
+   "sku": "gta-ebook"
+  }
+ },
+ "jabari": {
+  "E-Book": {
+   "preis": "4,49",
+   "sku": "jabari-ebook"
+  }
+ },
+ "japan": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "japan-ebook"
+  }
+ },
+ "jenseits": {
+  "E-Book": {
+   "preis": "4,49",
+   "sku": "jenseits-ebook"
+  }
+ },
+ "k-astrologie": {
+  "E-Book": {
+   "preis": "11,99",
+   "sku": "k-astrologie-ebook"
+  }
+ },
+ "k-drogen": {
+  "E-Book": {
+   "preis": "15,99",
+   "sku": "k-drogen-ebook"
+  }
+ },
+ "k-freizeitpark": {
+  "E-Book": {
+   "preis": "4,49",
+   "sku": "k-freizeitpark-ebook"
+  }
+ },
+ "k-kaffee": {
+  "E-Book": {
+   "preis": "7,49",
+   "sku": "k-kaffee-ebook"
+  }
+ },
+ "k-kifft": {
+  "E-Book": {
+   "preis": "8,49",
+   "sku": "k-kifft-ebook"
+  }
+ },
+ "k-rap": {
+  "E-Book": {
+   "preis": "19,99",
+   "sku": "k-rap-ebook"
+  }
+ },
+ "k-schoenheit": {
+  "E-Book": {
+   "preis": "5,99",
+   "sku": "k-schoenheit-ebook"
+  }
+ },
+ "k-thailand": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "k-thailand-ebook"
+  }
+ },
+ "karma": {
+  "E-Book": {
+   "preis": "3,99",
+   "sku": "karma-ebook"
+  }
+ },
+ "karten": {
+  "E-Book": {
+   "preis": "5,99",
+   "sku": "karten-ebook"
+  }
+ },
+ "katastrophe": {
+  "E-Book": {
+   "preis": "4,99",
+   "sku": "katastrophe-ebook"
+  }
+ },
+ "ki": {
+  "E-Book": {
+   "preis": "11,99",
+   "sku": "ki-ebook"
+  }
+ },
+ "koenige": {
+  "E-Book": {
+   "preis": "4,49",
+   "sku": "koenige-ebook"
+  }
+ },
+ "koerperkult": {
+  "E-Book": {
+   "preis": "9,49",
+   "sku": "koerperkult-ebook"
+  }
+ },
+ "kolumbien": {
+  "E-Book": {
+   "preis": "7,99",
+   "sku": "kolumbien-ebook"
+  }
+ },
+ "kompass": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "kompass-ebook"
+  }
+ },
+ "krone": {
+  "E-Book": {
+   "preis": "5,49",
+   "sku": "krone-ebook"
+  }
+ },
+ "leise": {
+  "E-Book": {
+   "preis": "4,49",
+   "sku": "leise-ebook"
+  }
+ },
+ "licht-schatten": {
+  "E-Book": {
+   "preis": "3,99",
+   "sku": "licht-schatten-ebook"
+  }
+ },
+ "liebe": {
+  "E-Book": {
+   "preis": "6,99",
+   "sku": "liebe-ebook"
+  }
+ },
+ "manuskript": {
+  "E-Book": {
+   "preis": "5,49",
+   "sku": "manuskript-ebook"
+  }
+ },
+ "mensch": {
+  "E-Book": {
+   "preis": "8,49",
+   "sku": "mensch-ebook"
+  }
+ },
+ "mexiko": {
+  "E-Book": {
+   "preis": "7,49",
+   "sku": "mexiko-ebook"
+  }
+ },
+ "mindset": {
+  "E-Book": {
+   "preis": "7,99",
+   "sku": "mindset-ebook"
+  }
+ },
+ "notfall": {
+  "E-Book": {
+   "preis": "9,49",
+   "sku": "notfall-ebook"
+  }
+ },
+ "optimierte": {
+  "E-Book": {
+   "preis": "11,99",
+   "sku": "optimierte-ebook"
+  }
+ },
+ "ordnung": {
+  "E-Book": {
+   "preis": "5,49",
+   "sku": "ordnung-ebook"
+  }
+ },
+ "pech": {
+  "E-Book": {
+   "preis": "5,49",
+   "sku": "pech-ebook"
+  }
+ },
+ "peru": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "peru-ebook"
+  }
+ },
+ "piercing": {
+  "E-Book": {
+   "preis": "15,99",
+   "sku": "piercing-ebook"
+  }
+ },
+ "powerfrau": {
+  "E-Book": {
+   "preis": "15,99",
+   "sku": "powerfrau-ebook"
+  }
+ },
+ "psychologie": {
+  "E-Book": {
+   "preis": "10,99",
+   "sku": "psychologie-ebook"
+  }
+ },
+ "restzweifel": {
+  "E-Book": {
+   "preis": "7,49",
+   "sku": "restzweifel-ebook"
+  }
+ },
+ "rituale": {
+  "E-Book": {
+   "preis": "9,49",
+   "sku": "rituale-ebook"
+  }
+ },
+ "schamanismus": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "schamanismus-ebook"
+  }
+ },
+ "schwarzes-wasser": {
+  "E-Book": {
+   "preis": "4,49",
+   "sku": "schwarzes-wasser-ebook"
+  }
+ },
+ "selbstversorger": {
+  "E-Book": {
+   "preis": "7,99",
+   "sku": "selbstversorger-ebook"
+  }
+ },
+ "sizilien": {
+  "E-Book": {
+   "preis": "4,49",
+   "sku": "sizilien-ebook"
+  }
+ },
+ "spiel": {
+  "E-Book": {
+   "preis": "7,99",
+   "sku": "spiel-ebook"
+  }
+ },
+ "spiritualitaet": {
+  "E-Book": {
+   "preis": "23,99",
+   "sku": "spiritualitaet-ebook"
+  }
+ },
+ "sucht": {
+  "E-Book": {
+   "preis": "4,49",
+   "sku": "sucht-ebook"
+  }
+ },
+ "system": {
+  "E-Book": {
+   "preis": "7,99",
+   "sku": "system-ebook"
+  }
+ },
+ "tarot": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "tarot-ebook"
+  }
+ },
+ "toleranz": {
+  "E-Book": {
+   "preis": "12,49",
+   "sku": "toleranz-ebook"
+  }
+ },
+ "tuer": {
+  "E-Book": {
+   "preis": "5,99",
+   "sku": "tuer-ebook"
+  }
+ },
+ "uebermensch": {
+  "E-Book": {
+   "preis": "15,99",
+   "sku": "uebermensch-ebook"
+  }
+ },
+ "underground": {
+  "E-Book": {
+   "preis": "7,99",
+   "sku": "underground-ebook"
+  }
+ },
+ "unsichtbarkeit": {
+  "E-Book": {
+   "preis": "7,99",
+   "sku": "unsichtbarkeit-ebook"
+  }
+ },
+ "verborgene": {
+  "E-Book": {
+   "preis": "9,49",
+   "sku": "verborgene-ebook"
+  }
+ },
+ "vietnam": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "vietnam-ebook"
+  }
+ },
+ "wns": {
+  "E-Book": {
+   "preis": "3,99",
+   "sku": "wns-ebook"
+  }
+ },
+ "zeichen": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "zeichen-ebook"
+  }
+ },
+ "zurueck-ins-leben": {
+  "E-Book": {
+   "preis": "8,49",
+   "sku": "zurueck-ins-leben-ebook"
+  }
+ }
+}

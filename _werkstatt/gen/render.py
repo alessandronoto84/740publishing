@@ -23,6 +23,10 @@ def buttons(k, sm=False, verb=False, one=False):
     for ed in editions(k):
         pr=f' · {e(ed["price"])} €' if ed['price'] else ''
         for shop,u in (ed['links'][:1] if one else ed['links']):   # one=True: nur ein Shop je Format (epubli zuerst)
+            if shop=='Verlag':   # eigener Shop: gleiches Fenster, direkt zur Bezahlseite (Abbrechen führt zurück zur Buchseite)
+                lab='direkt vom Verlag kaufen' if verb else 'Direkt vom Verlag'
+                out.append(f'<a class="buy own{c}" href="{e(u)}" rel="nofollow"><span class="fmt">{e(ed["f"])}{pr}</span><span class="shop">{e(lab)}</span></a>')
+                continue
             lab=f'bei {shop} kaufen' if verb else shop
             out.append(f'<a class="buy{c}" href="{e(u)}" target="_blank" rel="noopener"><span class="fmt">{e(ed["f"])}</span><span class="shop">{e(lab)}</span></a>')   # Preis steht im Badge
     # Formate ohne funktionierenden Link stehen als „bald verfügbar“ in badges(), nicht als Button.
