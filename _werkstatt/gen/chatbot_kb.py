@@ -141,7 +141,9 @@ F('preis', 'Was kostet ein Buch?',
 if en_count:
     F('englisch', 'Gibt es englische Ausgaben?',
       f'Ja. {en_count} ausgewählte Titel gibt es als „English Editions“ übersetzt ins Englische, als E-Book. ' +
-      ('Sie wurden bei Google Play Books eingereicht und sind dort bald erhältlich („coming soon“).' if soon else 'Sie sind bei Google Play Books erhältlich.') +
+      ('Sie sind bei Google Play Books erhältlich.' if not soon else
+       f'{en_count - soon} davon sind bei Google Play Books erhältlich, die übrigen {soon} folgen bald.' if soon < en_count else
+       'Sie wurden bei Google Play Books eingereicht und sind dort bald erhältlich („coming soon“).') +
       '\nAusgaben: ' + ', '.join(en_titles) + '.',
       ['englisch', 'english', 'englische', 'englischer', 'übersetzung', 'übersetzt', 'translation', 'google play', 'play books', 'ausland', 'in english', 'edition', 'editions'],
       [{'t': 'English Editions', 'h': 'en/'}], ['Welche Bücher gibt es?', 'Kontakt'])

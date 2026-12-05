@@ -33,14 +33,14 @@ page=f'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>English Editions – 740 Publishing</title>
-<meta name="description" content="English e-book editions from 740 Publishing: novels and nonfiction by Konstanze Frey, Friedhelm Westerkamp, Evan J. Moore and more. Coming soon on Google Play Books.">
+<meta name="description" content="English e-book editions from 740 Publishing: novels and nonfiction by Konstanze Frey, Friedhelm Westerkamp, Evan J. Moore and more. Available on Google Play Books.">
 <link rel="canonical" href="{BASE}en/">
 <link rel="alternate" hreflang="en" href="{BASE}en/">
 <link rel="alternate" hreflang="de" href="{BASE}">
 <meta name="theme-color" content="#0b0a08">
 <meta property="og:type" content="website">
 <meta property="og:title" content="English Editions – 740 Publishing">
-<meta property="og:description" content="English e-book editions from 740 Publishing. Coming soon on Google Play Books.">
+<meta property="og:description" content="English e-book editions from 740 Publishing. Available on Google Play Books.">
 <meta property="og:image" content="{BASE}logo.png">
 <meta property="og:url" content="{BASE}en/">
 <meta property="og:locale" content="en_US">
@@ -56,7 +56,7 @@ page=f'''<!doctype html>
     <p class="eyebrow">740 Publishing</p>
     <h1 class="sech">English Editions</h1>
     <hr class="rule">
-    <p class="enlead">Selected titles from our German program, now translated into English. All {len(EN)} e-books will be available on Google Play Books soon. <em>Addiction</em> is already available as an e-book in selected stores (link on the book).</p>
+    <p class="enlead">Selected titles from our German program, now translated into English. {sum(1 for k,*_ in EN if GPLAY.get(k))} of {len(EN)} e-books are available on Google Play Books, the rest will follow soon. <em>Addiction</em> is also available in other stores (link on the book).</p>
   </section>
   {PICKS}
   <div class="catalog enlist"><div class="sec wrap">
