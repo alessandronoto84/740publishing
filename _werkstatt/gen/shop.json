@@ -155,11 +155,11 @@
    "sku": "fitness-ebook"
   },
   "Hardcover": {
-   "preis": "26,99",
+   "preis": "27,99",
    "sku": "fitness-hc"
   },
   "Taschenbuch": {
-   "preis": "18,99",
+   "preis": "19,99",
    "sku": "fitness-tb"
   }
  },
@@ -281,11 +281,11 @@
    "sku": "k-drogen-ebook"
   },
   "Hardcover": {
-   "preis": "37,99",
+   "preis": "39,99",
    "sku": "k-drogen-hc"
   },
   "Taschenbuch": {
-   "preis": "30,99",
+   "preis": "35,99",
    "sku": "k-drogen-tb"
   }
  },
@@ -337,11 +337,11 @@
    "sku": "k-rap-ebook"
   },
   "Hardcover": {
-   "preis": "33,99",
+   "preis": "39,99",
    "sku": "k-rap-hc"
   },
   "Taschenbuch": {
-   "preis": "25,99",
+   "preis": "31,99",
    "sku": "k-rap-tb"
   }
  },
@@ -669,11 +669,11 @@
    "sku": "piercing-ebook"
   },
   "Hardcover": {
-   "preis": "30,99",
+   "preis": "39,99",
    "sku": "piercing-hc"
   },
   "Taschenbuch": {
-   "preis": "22,99",
+   "preis": "31,99",
    "sku": "piercing-tb"
   }
  },
@@ -683,11 +683,11 @@
    "sku": "powerfrau-ebook"
   },
   "Hardcover": {
-   "preis": "29,99",
+   "preis": "31,99",
    "sku": "powerfrau-hc"
   },
   "Taschenbuch": {
-   "preis": "21,99",
+   "preis": "23,99",
    "sku": "powerfrau-tb"
   }
  },
@@ -729,7 +729,7 @@
    "sku": "rituale-hc"
   },
   "Taschenbuch": {
-   "preis": "29,99",
+   "preis": "31,99",
    "sku": "rituale-tb"
   }
  },
@@ -813,7 +813,7 @@
    "sku": "spiritualitaet-hc"
   },
   "Taschenbuch": {
-   "preis": "28,99",
+   "preis": "31,99",
    "sku": "spiritualitaet-tb"
   }
  },
@@ -889,11 +889,11 @@
    "sku": "uebermensch-ebook"
   },
   "Hardcover": {
-   "preis": "30,99",
+   "preis": "31,99",
    "sku": "uebermensch-hc"
   },
   "Taschenbuch": {
-   "preis": "22,99",
+   "preis": "23,99",
    "sku": "uebermensch-tb"
   }
  },
