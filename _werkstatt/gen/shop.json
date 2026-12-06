@@ -3,426 +3,996 @@
   "E-Book": {
    "preis": "6,99",
    "sku": "algorithmus-ebook"
+  },
+  "Hardcover": {
+   "preis": "28,99",
+   "sku": "algorithmus-hc"
+  },
+  "Taschenbuch": {
+   "preis": "20,99",
+   "sku": "algorithmus-tb"
   }
  },
  "aurora": {
   "E-Book": {
    "preis": "4,49",
    "sku": "aurora-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "aurora-hc"
+  },
+  "Taschenbuch": {
+   "preis": "21,99",
+   "sku": "aurora-tb"
   }
  },
  "auswandern": {
   "E-Book": {
    "preis": "6,99",
    "sku": "auswandern-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "auswandern-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "auswandern-tb"
   }
  },
  "bier": {
   "E-Book": {
    "preis": "7,49",
    "sku": "bier-ebook"
+  },
+  "Hardcover": {
+   "preis": "32,99",
+   "sku": "bier-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "bier-tb"
   }
  },
  "blut-asphalt": {
   "E-Book": {
    "preis": "7,99",
    "sku": "blut-asphalt-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "blut-asphalt-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "blut-asphalt-tb"
+  }
+ },
+ "brot": {
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "brot-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "brot-tb"
   }
  },
  "china": {
   "E-Book": {
    "preis": "7,99",
    "sku": "china-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "china-hc"
+  },
+  "Taschenbuch": {
+   "preis": "23,99",
+   "sku": "china-tb"
   }
  },
  "digitale-erschoepfung": {
   "E-Book": {
    "preis": "7,49",
    "sku": "digitale-erschoepfung-ebook"
+  },
+  "Hardcover": {
+   "preis": "31,99",
+   "sku": "digitale-erschoepfung-hc"
+  },
+  "Taschenbuch": {
+   "preis": "23,99",
+   "sku": "digitale-erschoepfung-tb"
   }
  },
  "ecuador": {
   "E-Book": {
    "preis": "9,99",
    "sku": "ecuador-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "ecuador-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "ecuador-tb"
   }
  },
  "emilia": {
   "E-Book": {
    "preis": "4,49",
    "sku": "emilia-ebook"
+  },
+  "Hardcover": {
+   "preis": "28,99",
+   "sku": "emilia-hc"
+  },
+  "Taschenbuch": {
+   "preis": "20,99",
+   "sku": "emilia-tb"
   }
  },
  "erwachsen": {
   "E-Book": {
    "preis": "5,99",
    "sku": "erwachsen-ebook"
+  },
+  "Hardcover": {
+   "preis": "27,99",
+   "sku": "erwachsen-hc"
+  },
+  "Taschenbuch": {
+   "preis": "19,99",
+   "sku": "erwachsen-tb"
   }
  },
  "fitness": {
   "E-Book": {
    "preis": "7,99",
    "sku": "fitness-ebook"
+  },
+  "Hardcover": {
+   "preis": "26,99",
+   "sku": "fitness-hc"
+  },
+  "Taschenbuch": {
+   "preis": "18,99",
+   "sku": "fitness-tb"
   }
  },
  "fussball": {
   "E-Book": {
    "preis": "7,99",
    "sku": "fussball-ebook"
+  },
+  "Hardcover": {
+   "preis": "31,99",
+   "sku": "fussball-hc"
+  },
+  "Taschenbuch": {
+   "preis": "23,99",
+   "sku": "fussball-tb"
   }
  },
  "gaertner": {
   "E-Book": {
    "preis": "4,49",
    "sku": "gaertner-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "gaertner-hc"
+  },
+  "Taschenbuch": {
+   "preis": "21,99",
+   "sku": "gaertner-tb"
   }
  },
  "glueck": {
   "E-Book": {
    "preis": "5,49",
    "sku": "glueck-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "glueck-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "glueck-tb"
   }
  },
  "gta": {
   "E-Book": {
    "preis": "15,99",
    "sku": "gta-ebook"
+  },
+  "Hardcover": {
+   "preis": "34,99",
+   "sku": "gta-hc"
+  },
+  "Taschenbuch": {
+   "preis": "26,99",
+   "sku": "gta-tb"
   }
  },
  "jabari": {
   "E-Book": {
    "preis": "4,49",
    "sku": "jabari-ebook"
+  },
+  "Hardcover": {
+   "preis": "27,99",
+   "sku": "jabari-hc"
+  },
+  "Taschenbuch": {
+   "preis": "19,99",
+   "sku": "jabari-tb"
   }
  },
  "japan": {
   "E-Book": {
    "preis": "9,99",
    "sku": "japan-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "japan-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "japan-tb"
   }
  },
  "jenseits": {
   "E-Book": {
    "preis": "4,49",
    "sku": "jenseits-ebook"
+  },
+  "Hardcover": {
+   "preis": "27,99",
+   "sku": "jenseits-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "jenseits-tb"
   }
  },
  "k-astrologie": {
   "E-Book": {
    "preis": "11,99",
    "sku": "k-astrologie-ebook"
+  },
+  "Hardcover": {
+   "preis": "32,99",
+   "sku": "k-astrologie-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "k-astrologie-tb"
   }
  },
  "k-drogen": {
   "E-Book": {
    "preis": "15,99",
    "sku": "k-drogen-ebook"
+  },
+  "Hardcover": {
+   "preis": "37,99",
+   "sku": "k-drogen-hc"
+  },
+  "Taschenbuch": {
+   "preis": "30,99",
+   "sku": "k-drogen-tb"
   }
  },
  "k-freizeitpark": {
   "E-Book": {
    "preis": "4,49",
    "sku": "k-freizeitpark-ebook"
+  },
+  "Hardcover": {
+   "preis": "28,99",
+   "sku": "k-freizeitpark-hc"
+  },
+  "Taschenbuch": {
+   "preis": "20,99",
+   "sku": "k-freizeitpark-tb"
   }
  },
  "k-kaffee": {
   "E-Book": {
    "preis": "7,49",
    "sku": "k-kaffee-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "k-kaffee-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "k-kaffee-tb"
   }
  },
  "k-kifft": {
   "E-Book": {
    "preis": "8,49",
    "sku": "k-kifft-ebook"
+  },
+  "Hardcover": {
+   "preis": "33,99",
+   "sku": "k-kifft-hc"
+  },
+  "Taschenbuch": {
+   "preis": "25,99",
+   "sku": "k-kifft-tb"
   }
  },
  "k-rap": {
   "E-Book": {
    "preis": "19,99",
    "sku": "k-rap-ebook"
+  },
+  "Hardcover": {
+   "preis": "33,99",
+   "sku": "k-rap-hc"
+  },
+  "Taschenbuch": {
+   "preis": "25,99",
+   "sku": "k-rap-tb"
   }
  },
  "k-schoenheit": {
   "E-Book": {
    "preis": "5,99",
    "sku": "k-schoenheit-ebook"
+  },
+  "Hardcover": {
+   "preis": "26,99",
+   "sku": "k-schoenheit-hc"
   }
  },
  "k-thailand": {
   "E-Book": {
    "preis": "9,99",
    "sku": "k-thailand-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "k-thailand-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "k-thailand-tb"
   }
  },
  "karma": {
   "E-Book": {
    "preis": "3,99",
    "sku": "karma-ebook"
+  },
+  "Hardcover": {
+   "preis": "31,99",
+   "sku": "karma-hc"
+  },
+  "Taschenbuch": {
+   "preis": "23,99",
+   "sku": "karma-tb"
   }
  },
  "karten": {
   "E-Book": {
    "preis": "5,99",
    "sku": "karten-ebook"
+  },
+  "Hardcover": {
+   "preis": "31,99",
+   "sku": "karten-hc"
+  },
+  "Taschenbuch": {
+   "preis": "23,99",
+   "sku": "karten-tb"
   }
  },
  "katastrophe": {
   "E-Book": {
    "preis": "4,99",
    "sku": "katastrophe-ebook"
+  },
+  "Hardcover": {
+   "preis": "31,99",
+   "sku": "katastrophe-hc"
+  },
+  "Taschenbuch": {
+   "preis": "23,99",
+   "sku": "katastrophe-tb"
   }
  },
  "ki": {
   "E-Book": {
    "preis": "11,99",
    "sku": "ki-ebook"
+  },
+  "Hardcover": {
+   "preis": "28,99",
+   "sku": "ki-hc"
+  },
+  "Taschenbuch": {
+   "preis": "20,99",
+   "sku": "ki-tb"
   }
  },
  "koenige": {
   "E-Book": {
    "preis": "4,49",
    "sku": "koenige-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "koenige-hc"
+  },
+  "Taschenbuch": {
+   "preis": "21,99",
+   "sku": "koenige-tb"
   }
  },
  "koerperkult": {
   "E-Book": {
    "preis": "9,49",
    "sku": "koerperkult-ebook"
+  },
+  "Hardcover": {
+   "preis": "36,99",
+   "sku": "koerperkult-hc"
+  },
+  "Taschenbuch": {
+   "preis": "28,99",
+   "sku": "koerperkult-tb"
   }
  },
  "kolumbien": {
   "E-Book": {
    "preis": "7,99",
    "sku": "kolumbien-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "kolumbien-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "kolumbien-tb"
   }
  },
  "kompass": {
   "E-Book": {
    "preis": "9,99",
    "sku": "kompass-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "kompass-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "kompass-tb"
   }
  },
  "krone": {
   "E-Book": {
    "preis": "5,49",
    "sku": "krone-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "krone-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "krone-tb"
   }
  },
  "leise": {
   "E-Book": {
    "preis": "4,49",
    "sku": "leise-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "leise-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "leise-tb"
   }
  },
  "licht-schatten": {
   "E-Book": {
    "preis": "3,99",
    "sku": "licht-schatten-ebook"
+  },
+  "Hardcover": {
+   "preis": "32,99",
+   "sku": "licht-schatten-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "licht-schatten-tb"
   }
  },
  "liebe": {
   "E-Book": {
    "preis": "6,99",
    "sku": "liebe-ebook"
+  },
+  "Hardcover": {
+   "preis": "28,99",
+   "sku": "liebe-hc"
+  },
+  "Taschenbuch": {
+   "preis": "20,99",
+   "sku": "liebe-tb"
   }
  },
  "manuskript": {
   "E-Book": {
    "preis": "5,49",
    "sku": "manuskript-ebook"
+  },
+  "Hardcover": {
+   "preis": "31,99",
+   "sku": "manuskript-hc"
+  },
+  "Taschenbuch": {
+   "preis": "23,99",
+   "sku": "manuskript-tb"
   }
  },
  "mensch": {
   "E-Book": {
    "preis": "8,49",
    "sku": "mensch-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "mensch-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "mensch-tb"
   }
  },
  "mexiko": {
   "E-Book": {
    "preis": "7,49",
    "sku": "mexiko-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "mexiko-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "mexiko-tb"
   }
  },
  "mindset": {
   "E-Book": {
    "preis": "7,99",
    "sku": "mindset-ebook"
+  },
+  "Hardcover": {
+   "preis": "28,99",
+   "sku": "mindset-hc"
+  },
+  "Taschenbuch": {
+   "preis": "21,99",
+   "sku": "mindset-tb"
   }
  },
  "notfall": {
   "E-Book": {
    "preis": "9,49",
    "sku": "notfall-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "notfall-hc"
+  },
+  "Taschenbuch": {
+   "preis": "23,99",
+   "sku": "notfall-tb"
   }
  },
  "optimierte": {
   "E-Book": {
    "preis": "11,99",
    "sku": "optimierte-ebook"
+  },
+  "Hardcover": {
+   "preis": "35,99",
+   "sku": "optimierte-hc"
+  },
+  "Taschenbuch": {
+   "preis": "27,99",
+   "sku": "optimierte-tb"
   }
  },
  "ordnung": {
   "E-Book": {
    "preis": "5,49",
    "sku": "ordnung-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "ordnung-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "ordnung-tb"
   }
  },
  "pech": {
   "E-Book": {
    "preis": "5,49",
    "sku": "pech-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "pech-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "pech-tb"
   }
  },
  "peru": {
   "E-Book": {
    "preis": "9,99",
    "sku": "peru-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "peru-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "peru-tb"
   }
  },
  "piercing": {
   "E-Book": {
    "preis": "15,99",
    "sku": "piercing-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "piercing-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "piercing-tb"
   }
  },
  "powerfrau": {
   "E-Book": {
    "preis": "15,99",
    "sku": "powerfrau-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "powerfrau-hc"
+  },
+  "Taschenbuch": {
+   "preis": "21,99",
+   "sku": "powerfrau-tb"
   }
  },
  "psychologie": {
   "E-Book": {
    "preis": "10,99",
    "sku": "psychologie-ebook"
+  },
+  "Hardcover": {
+   "preis": "36,99",
+   "sku": "psychologie-hc"
+  },
+  "Taschenbuch": {
+   "preis": "28,99",
+   "sku": "psychologie-tb"
   }
  },
  "restzweifel": {
   "E-Book": {
    "preis": "7,49",
    "sku": "restzweifel-ebook"
+  },
+  "Hardcover": {
+   "preis": "27,99",
+   "sku": "restzweifel-hc"
+  },
+  "Taschenbuch": {
+   "preis": "19,99",
+   "sku": "restzweifel-tb"
   }
  },
  "rituale": {
   "E-Book": {
    "preis": "9,49",
    "sku": "rituale-ebook"
+  },
+  "Hardcover": {
+   "preis": "37,99",
+   "sku": "rituale-hc"
+  },
+  "Taschenbuch": {
+   "preis": "29,99",
+   "sku": "rituale-tb"
   }
  },
  "schamanismus": {
   "E-Book": {
    "preis": "9,99",
    "sku": "schamanismus-ebook"
+  },
+  "Hardcover": {
+   "preis": "35,99",
+   "sku": "schamanismus-hc"
+  },
+  "Taschenbuch": {
+   "preis": "27,99",
+   "sku": "schamanismus-tb"
   }
  },
  "schwarzes-wasser": {
   "E-Book": {
    "preis": "4,49",
    "sku": "schwarzes-wasser-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "schwarzes-wasser-hc"
+  },
+  "Taschenbuch": {
+   "preis": "23,99",
+   "sku": "schwarzes-wasser-tb"
   }
  },
  "selbstversorger": {
   "E-Book": {
    "preis": "7,99",
    "sku": "selbstversorger-ebook"
+  },
+  "Hardcover": {
+   "preis": "27,99",
+   "sku": "selbstversorger-hc"
+  },
+  "Taschenbuch": {
+   "preis": "19,99",
+   "sku": "selbstversorger-tb"
   }
  },
  "sizilien": {
   "E-Book": {
    "preis": "4,49",
    "sku": "sizilien-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "sizilien-hc"
+  },
+  "Taschenbuch": {
+   "preis": "21,99",
+   "sku": "sizilien-tb"
   }
  },
  "spiel": {
   "E-Book": {
    "preis": "7,99",
    "sku": "spiel-ebook"
+  },
+  "Hardcover": {
+   "preis": "28,99",
+   "sku": "spiel-hc"
+  },
+  "Taschenbuch": {
+   "preis": "20,99",
+   "sku": "spiel-tb"
   }
  },
  "spiritualitaet": {
   "E-Book": {
    "preis": "23,99",
    "sku": "spiritualitaet-ebook"
+  },
+  "Hardcover": {
+   "preis": "36,99",
+   "sku": "spiritualitaet-hc"
+  },
+  "Taschenbuch": {
+   "preis": "28,99",
+   "sku": "spiritualitaet-tb"
   }
  },
  "sucht": {
   "E-Book": {
    "preis": "4,49",
    "sku": "sucht-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "sucht-hc"
+  },
+  "Taschenbuch": {
+   "preis": "21,99",
+   "sku": "sucht-tb"
   }
  },
  "system": {
   "E-Book": {
    "preis": "7,99",
    "sku": "system-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "system-hc"
+  },
+  "Taschenbuch": {
+   "preis": "21,99",
+   "sku": "system-tb"
   }
  },
  "tarot": {
   "E-Book": {
    "preis": "9,99",
    "sku": "tarot-ebook"
+  },
+  "Hardcover": {
+   "preis": "32,99",
+   "sku": "tarot-hc"
+  },
+  "Taschenbuch": {
+   "preis": "25,99",
+   "sku": "tarot-tb"
   }
  },
  "toleranz": {
   "E-Book": {
    "preis": "12,49",
    "sku": "toleranz-ebook"
+  },
+  "Hardcover": {
+   "preis": "28,99",
+   "sku": "toleranz-hc"
+  },
+  "Taschenbuch": {
+   "preis": "20,99",
+   "sku": "toleranz-tb"
   }
  },
  "tuer": {
   "E-Book": {
    "preis": "5,99",
    "sku": "tuer-ebook"
+  },
+  "Hardcover": {
+   "preis": "27,99",
+   "sku": "tuer-hc"
   }
  },
  "uebermensch": {
   "E-Book": {
    "preis": "15,99",
    "sku": "uebermensch-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "uebermensch-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "uebermensch-tb"
   }
  },
  "underground": {
   "E-Book": {
    "preis": "7,99",
    "sku": "underground-ebook"
+  },
+  "Hardcover": {
+   "preis": "28,99",
+   "sku": "underground-hc"
+  },
+  "Taschenbuch": {
+   "preis": "20,99",
+   "sku": "underground-tb"
   }
  },
  "unsichtbarkeit": {
   "E-Book": {
    "preis": "7,99",
    "sku": "unsichtbarkeit-ebook"
+  },
+  "Hardcover": {
+   "preis": "28,99",
+   "sku": "unsichtbarkeit-hc"
+  },
+  "Taschenbuch": {
+   "preis": "20,99",
+   "sku": "unsichtbarkeit-tb"
   }
  },
  "verborgene": {
   "E-Book": {
    "preis": "9,49",
    "sku": "verborgene-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "verborgene-hc"
+  },
+  "Taschenbuch": {
+   "preis": "21,99",
+   "sku": "verborgene-tb"
   }
  },
  "vietnam": {
   "E-Book": {
    "preis": "9,99",
    "sku": "vietnam-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "vietnam-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "vietnam-tb"
   }
  },
  "wns": {
   "E-Book": {
    "preis": "3,99",
    "sku": "wns-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "wns-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "wns-tb"
   }
  },
  "zeichen": {
   "E-Book": {
    "preis": "9,99",
    "sku": "zeichen-ebook"
+  },
+  "Hardcover": {
+   "preis": "29,99",
+   "sku": "zeichen-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "zeichen-tb"
   }
  },
  "zurueck-ins-leben": {
   "E-Book": {
    "preis": "8,49",
    "sku": "zurueck-ins-leben-ebook"
+  },
+  "Hardcover": {
+   "preis": "25,99",
+   "sku": "zurueck-ins-leben-hc"
+  },
+  "Taschenbuch": {
+   "preis": "17,99",
+   "sku": "zurueck-ins-leben-tb"
   }
  }
 }
