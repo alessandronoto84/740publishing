@@ -281,7 +281,7 @@
    "sku": "k-drogen-ebook"
   },
   "Hardcover": {
-   "preis": "39,99",
+   "preis": "49,99",
    "sku": "k-drogen-hc"
   },
   "Taschenbuch": {
@@ -337,7 +337,7 @@
    "sku": "k-rap-ebook"
   },
   "Hardcover": {
-   "preis": "39,99",
+   "preis": "49,99",
    "sku": "k-rap-hc"
   },
   "Taschenbuch": {
@@ -669,7 +669,7 @@
    "sku": "piercing-ebook"
   },
   "Hardcover": {
-   "preis": "39,99",
+   "preis": "49,99",
    "sku": "piercing-hc"
   },
   "Taschenbuch": {
