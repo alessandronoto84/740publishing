@@ -1,0 +1,101 @@
+{
+ "_hinweis": "GEPLANTE Shop-Artikel (06.12.2026), Schema wie shop.json. Wird von catalog.py NICHT geladen, damit keine toten Kaufknöpfe entstehen. Erst wenn die Artikel im Shop-Dienst (~/Documents/740-shop, katalog_bauen.py) angelegt und aktiv sind, schreibt katalog_bauen.py sie nach shop.json. Preise: Reiseführer wie Peru/Ecuador/Japan (Lulu-Kostenregel), Kifferbibel wie Drogen. Achtung Buchpreisbindung: Metadaten.html für tolino/Bookmundo empfiehlt 12,99/24,99/34,99 bzw. 19,99/39,99/49,99 – vor dem ersten Upload EINEN Preis je Ausgabe festlegen.",
+ "indonesien": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "indonesien-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "indonesien-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "indonesien-tb"
+  }
+ },
+ "spanien": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "spanien-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "spanien-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "spanien-tb"
+  }
+ },
+ "italien": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "italien-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "italien-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "italien-tb"
+  }
+ },
+ "tuerkei": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "tuerkei-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "tuerkei-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "tuerkei-tb"
+  }
+ },
+ "griechenland": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "griechenland-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "griechenland-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "griechenland-tb"
+  }
+ },
+ "deutschland": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "deutschland-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "deutschland-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "deutschland-tb"
+  }
+ },
+ "kifferbibel": {
+  "E-Book": {
+   "preis": "15,99",
+   "sku": "kifferbibel-ebook"
+  },
+  "Hardcover": {
+   "preis": "49,99",
+   "sku": "kifferbibel-hc"
+  },
+  "Taschenbuch": {
+   "preis": "35,99",
+   "sku": "kifferbibel-tb"
+  }
+ }
+}

@@ -613,3 +613,34 @@ PRICE.update({'9783565909773':'9,99','9783565909759':'20,99','9783565909766':'29
 BLURB['mindset']='Was ist ein Mindset – und wie lässt es sich verändern? Friedhelm Westerkamp erklärt verständlich, wie Überzeugungen, Gewohnheiten und Denkmuster unser Leben prägen: Growth Mindset nach Carol Dweck, Neuroplastizität, Motivation, Resilienz, Achtsamkeit und kognitive Verzerrungen. Mit zahlreichen Übungen und 90 Impulsen für den Alltag.'
 RELEASES[:0]=[('2026-11-29','mindset','E-Book','9783565909773'),('2026-11-29','mindset','Taschenbuch','9783565909759'),('2026-11-29','mindset','Hardcover','9783565909766')]
 NEUE_TITEL|={'mindset'}
+
+# ---- 06.12.2026: Die Kifferbibel + Reiseführer-Bände 9–14 (Metadaten.html je Buchordner, Stand 06.12.2026) ----
+# Noch in keinem Shop: tolino/Bookmundo lädt Sandro selbst hoch, die Shop-Artikel (shop.740publishing.de) gibt es noch nicht.
+# Daher alle Formate ohne ISBN/Link -> „bald verfügbar“. Sobald es Links gibt: ISBN/Links eintragen bzw. katalog_bauen.py
+# (740-shop) laufen lassen, shop.json übernehmen und neu bauen. Geplante Shop-Artikel: shop_geplant.json (wird NICHT geladen).
+_NEU_0612=[
+ ('kifferbibel','Die Kifferbibel','Alessandro Noto',S,None,None,None,'kifferbibel'),
+ ('indonesien','Die verborgene Seite von Indonesien','Mika Solberg',T,None,None,None,'indonesien'),
+ ('spanien','Die verborgene Seite von Spanien','Mika Solberg',T,None,None,None,'spanien'),
+ ('italien','Die verborgene Seite von Italien','Mika Solberg',T,None,None,None,'italien'),
+ ('tuerkei','Die verborgene Seite der Türkei','Mika Solberg',T,None,None,None,'tuerkei'),
+ ('griechenland','Die verborgene Seite von Griechenland','Mika Solberg',T,None,None,None,'griechenland'),
+ ('deutschland','Die verborgene Seite von Deutschland','Mika Solberg',T,None,None,None,'deutschland'),
+]
+CAT[0:0]=_NEU_0612; CAT_ALL[0:0]=_NEU_0612; _CATD.update({x[0]:x for x in _NEU_0612})
+for _k,*_r in _NEU_0612:
+    for _f in ('E-Book','Taschenbuch','Hardcover'): NEW_ED.setdefault(_k,{}).setdefault(_f,('',''))
+SERIES_OF.update({'indonesien':('Die verborgene Seite der Welt',9),'spanien':('Die verborgene Seite der Welt',10),
+                  'italien':('Die verborgene Seite der Welt',11),'tuerkei':('Die verborgene Seite der Welt',12),
+                  'griechenland':('Die verborgene Seite der Welt',13),'deutschland':('Die verborgene Seite der Welt',14)})
+BLURB.update({
+ 'kifferbibel':'Seit der Legalisierung reden alle über Cannabis, aber kaum jemand weiß, was wirklich drinsteckt. Das große Standardwerk erklärt die Pflanze ehrlich, belegt und ohne Klischees: Botanik, THC, CBD und Terpene, Wirkung und Risiken nach Evidenzstufen, Safer Use, legaler Eigenanbau, 12.000 Jahre Geschichte, Recht (Stand Dezember 2026), Medizin und Kultur. Mit Sortenlexikon (150 Sorten), Glossar und Beratungsadressen. Für Leserinnen und Leser ab 18 Jahren.',
+ 'indonesien':'Indonesien ist viel mehr als Bali: 30 Geheimtipps abseits der Touristenpfade, von Pulau Weh und Sumatra über die Baduy und das Dieng-Plateau auf Java bis zu Flores, den Gewürzinseln von Banda und den Riffen von Wakatobi. Mit Anreise, Kosten (Stand 2026), Sicherheit, Inselhüpfen und Reiserouten. Band 9 der Reihe „Die verborgene Seite der Welt“.',
+ 'spanien':'Spanien ist viel mehr als Sonne und Strand: 30 Geheimtipps abseits der Touristenpfade, von der Ribeira Sacra und der Costa da Morte über die Bardenas Reales und Albarracín bis zur Alpujarra, La Gomera und El Hierro. Mit Anreise, Kosten (Stand 2026), Mietwagen und Bahn sowie Reiserouten. Band 10 der Reihe „Die verborgene Seite der Welt“.',
+ 'italien':'Italien ist viel mehr als Rom, Venedig und Florenz: 30 Geheimtipps abseits der Touristenpfade, vom Piemont und dem Lago d’Orta über die Maremma und Castelluccio bis Kalabrien, Procida, Pantelleria und Sardinien. Mit Anreise, Kosten (Stand 2026), Agriturismo, Bahn und Mietwagen sowie Reiserouten. Band 11 der Reihe „Die verborgene Seite der Welt“.',
+ 'tuerkei':'Die Türkei ist viel mehr als Istanbul und Antalya: 30 Geheimtipps abseits der Touristenpfade, von Gökçeada und Edirne über Lykien, Aphrodisias und Soğanlı bis zur Schwarzmeerküste, den Hemşin-Tälern und Ani. Mit Anreise, Kosten (Stand 2026), Fernbus und Inlandsflug sowie Reiserouten. Band 12 der Reihe „Die verborgene Seite der Welt“.',
+ 'griechenland':'Griechenland ist viel mehr als Akropolis und Santorini: 30 Geheimtipps abseits der Touristenpfade, von der Vikos-Schlucht und Zagori über die Prespa-Seen, das Pilion und die Mani bis Folegandros, Nisyros, Karpathos und Kreta. Mit Anreise, Fähren, Kosten (Stand 2026) und Reiserouten. Band 13 der Reihe „Die verborgene Seite der Welt“.',
+ 'deutschland':'Deutschland ist viel mehr als Neuschwanstein und Kölner Dom: 30 Geheimtipps abseits der Touristenpfade, von den Halligen und Hiddensee über Pücklers Parks, das Zittauer Gebirge und die Rhön bis zur Pfalz, der Wutachschlucht und dem Allgäu. Mit Anreise, Deutschlandticket, Kosten (Stand 2026) und Reiserouten. Band 14 der Reihe „Die verborgene Seite der Welt“.',
+})
+RELEASES[:0]=[('2026-12-06',_k,_f,'') for _k,*_r in _NEU_0612 for _f in ('E-Book','Taschenbuch','Hardcover')]
+NEUE_TITEL|={x[0] for x in _NEU_0612}

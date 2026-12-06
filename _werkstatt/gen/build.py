@@ -64,7 +64,9 @@ byk={}
 for d,k,f,i,src in ev.values():
     if k not in CD: continue
     byk.setdefault(k,[]).append((d,f))
-newest=sorted(((max(d for d,_ in v),k) for k,v in byk.items()),reverse=True)[:NEU_ANZAHL]
+_ord={}
+for _i,(_d,_k,_f,_x) in enumerate(RELEASES): _ord.setdefault(_k,_i)   # gleicher Tag: Reihenfolge wie in RELEASES
+newest=sorted(((max(d for d,_ in v),k) for k,v in byk.items()),key=lambda x:(x[0],-_ord.get(x[1],10**6)),reverse=True)[:NEU_ANZAHL]
 MON=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember']
 def dlabel(d): y,m,dd=d.split('-'); return f'{int(dd)}. {MON[int(m)-1]} {y}'
 def fjoin(L): return L[0] if len(L)==1 else ', '.join(L[:-1])+' und '+L[-1]
@@ -140,7 +142,7 @@ for _i in range(7):
     _imgs=''.join(f'<img src="covers/wall/{n}.jpg" alt="" width="200" height="300" decoding="async">' for n in _c+_c)
     _cols.append(f'<div class="col c{_i}">{_imgs}</div>')
 WALL=''.join(_cols)
-SERIES=[('Die verborgene Seite der Welt','Reiseführer von Mika Solberg: 30 Orte abseits der Touristenpfade pro Land.',['k-thailand','vietnam','japan','china','mexiko','kolumbien','ecuador','peru']),
+SERIES=[('Die verborgene Seite der Welt','Reiseführer von Mika Solberg: 30 Orte abseits der Touristenpfade pro Land.',['k-thailand','vietnam','japan','china','mexiko','kolumbien','ecuador','peru','indonesien','spanien','italien','tuerkei','griechenland','deutschland']),
  ('Die verborgene Seite der Kulinarik','Die Kulturgeschichte dessen, was wir täglich genießen.',['k-kaffee','bier','brot']),
  ('KARMA · GLÜCK · ORDNUNG · PECH','Die Romanreihe von Konstanze Frey: warmherzige, humorvolle Kleinstadtromane.',['karma','glueck','ordnung','pech']),
  ('Projekt-Reihe von Victor Cross','Körper, Geist und Identität: Praxisbücher für die eigene Transformation.',['uebermensch','powerfrau','optimierte']),
@@ -149,7 +151,7 @@ SERIES=[('Die verborgene Seite der Welt','Reiseführer von Mika Solberg: 30 Orte
  ('Die Chroniken von Subterra','Fantasy von Leo Winter: Eine verborgene Welt unter der Erde, die hinter einer Schranktür beginnt.',['tuer'])]
 _ser=[]
 for _n,_d,_ks in SERIES:
-    _it=''.join(f'<a class="sbk" href="buch/{slug(CD[k][1])}.html"><img src="{cv(CD[k][7])}" alt="Cover von „{e(CD[k][1])}“" width="120" height="180" loading="lazy" decoding="async"><span>{e(CD[k][1].replace("Die verborgene Seite von ",""))}</span></a>' for k in _ks)
+    _it=''.join(f'<a class="sbk" href="buch/{slug(CD[k][1])}.html"><img src="{cv(CD[k][7])}" alt="Cover von „{e(CD[k][1])}“" width="120" height="180" loading="lazy" decoding="async"><span>{e(CD[k][1].replace("Die verborgene Seite von ","").replace("Die verborgene Seite der ",""))}</span></a>' for k in _ks)
     _ser.append(f'<div class="series"><div class="shead"><h3>{e(_n)}</h3><p>{e(_d)} <b>{len(_ks)} Bände</b></p></div><div class="srow">{_it}</div></div>')
 # ---- Laufband + Tipp des Tages + Zufallsbuch (gen/picks.py, Browser-Logik in entdecken.js) ----
 from catalog import BELIEBT
