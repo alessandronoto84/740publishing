@@ -35,7 +35,7 @@
     <div class="veil" aria-hidden="true"></div>
     <div class="wrap">
       <style>.intro3d .logobox .logo{animation:none;opacity:0;transform:none;transition:opacity .7s ease}.intro3d-da .logobox .logo{opacity:1}.intro3d .shine{animation-delay:5.4s,13s}.intro3d .hero h1 span:nth-child(1){animation-delay:4.9s!important}.intro3d .hero h1 span:nth-child(2){animation-delay:5.05s!important}.intro3d .hero h1 span:nth-child(3){animation-delay:5.2s!important}.intro3d .hero h1 span:nth-child(4){animation-delay:5.35s!important}.intro3d .hero h1 span:nth-child(5){animation-delay:5.5s!important}.intro3d .hero h1 span:nth-child(6){animation-delay:5.65s!important}.intro3d .hero .wrap>p{animation-delay:5.9s}.intro3d .hero .cta{animation-delay:6.1s}.intro3d .hero .facts{animation-delay:6.3s}</style>
-      <script>try{(function(){var n=performance.getEntriesByType("navigation")[0],t=n&&n.type,r=document.referrer,i=false;try{i=!!r&&new URL(r).origin===location.origin}catch(e){}if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&document.body.animate&&(t==="reload"||(t!=="back_forward"&&!i)))document.documentElement.classList.add("intro3d")})()}catch(e){}</script>
+      <script>try{(function(){var n=performance.getEntriesByType("navigation")[0],t=n&&n.type,r=document.referrer,i=false;try{i=!!r&&new URL(r).origin===location.origin}catch(e){}if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&document.body.animate&&(t==="reload"||(t!=="back_forward"&&!i))){document.documentElement.classList.add("intro3d");setTimeout(function(){var d=document.documentElement;if(d.getAttribute("data-intro"))return;var l=document.querySelector(".hero .logo"),s=document.querySelector(".logo3d-stage");if(l){l.style.animation="none";l.style.opacity="1";l.style.transform="none"}if(s)s.remove()},9000);}})()}catch(e){}</script>
       <div class="logobox"><img class="logo" src="logo.png" alt="740 Publishing" width="987" height="761"><span class="shine" aria-hidden="true"></span></div>
       <h1><span style="animation-delay:1.7s">Für</span> <span style="animation-delay:1.9s">alle,</span> <span style="animation-delay:2.1s">die</span> <span style="animation-delay:2.3s">mehr</span> <span style="animation-delay:2.5s">wissen</span> <span style="animation-delay:2.7s">wollen.</span></h1>
       <p>Sachbücher, Ratgeber, Reiseführer und Romane über Psychologie, Gesundheit, Kultur, Gesellschaft und die Welt.</p>
@@ -175,7 +175,7 @@
 })();
 </script>
 <script src="entdecken.js?v=1" defer></script>
-<script src="intro.js?v=2" defer></script>
+<script src="intro.js?v=3" defer></script>
 <script src="chatbot.js?v=3" defer></script>
 </body>
 </html>

@@ -55,8 +55,14 @@
 
   var fertig = false;
   function zurueck() { if (hold.parentNode) { hold.parentNode.insertBefore(box, hold); hold.remove(); } }
+  function notfall() {  // Sicherheitsnetz: Logo sofort normal zeigen, Bühne weg
+    if (fertig) return; fertig = true; root.setAttribute("data-intro", "fertig");
+    logo.style.animation = "none"; logo.style.opacity = "1"; logo.style.transform = "none"; zurueck();
+  }
+  // Was auch immer passiert (Fehler, sehr langsames Gerät): spätestens nach 8 Sekunden steht das Logo da
+  setTimeout(notfall, 8000);
   function aufraeumen() {
-    if (fertig) return; fertig = true;
+    if (fertig) return; fertig = true; root.setAttribute("data-intro", "fertig");
     root.classList.add("intro3d-da");
     setTimeout(function () {
       logo.style.animation = "none"; logo.style.opacity = "1"; logo.style.transform = "none";
@@ -64,7 +70,7 @@
     }, 800);
   }
   // Notbremse: Laden die Teile nicht schnell genug, kommt das Logo ganz normal
-  var bremse = setTimeout(function () { if (!fertig) { fertig = true; zurueck(); root.classList.remove("intro3d"); } }, 2500);
+  var bremse = setTimeout(function () { if (!fertig) { fertig = true; root.setAttribute("data-intro", "fertig"); zurueck(); root.classList.remove("intro3d"); } }, 2500);
 
   function el(cls, w, h, tf, parent) {
     var d = document.createElement("span"); d.className = cls;
@@ -74,6 +80,7 @@
 
   Promise.all(imgs.map(function (i) { return i.decode ? i.decode().catch(function () {}) : Promise.resolve(); })).then(function () {
     if (fertig) return; clearTimeout(bremse);
+    try {
     var r = stage.getBoundingClientRect(), SW = r.width, SH = r.height;
     var W = SW * .34, H = W * 1.4, D = Math.max(6, W * .09);   // Buchgröße (eine Hälfte) und Dicke
     var sx = SW * .5, sy = SH * .64;                            // Buchrücken des Logos
@@ -144,5 +151,6 @@
     glow.animate([{ opacity: .25, transform: "scale(.8)" }, { opacity: 1, transform: "scale(1.05)", offset: .3 }, { opacity: 0, transform: "scale(1.3)" }],
       { duration: 1100, delay: 5250, easing: "ease-out", fill: "forwards" });
     setTimeout(aufraeumen, 5900);
+    } catch (e) { notfall(); }  // ein Fehler mitten in der Animation darf die Startseite nicht hängen lassen
   });
 })();
