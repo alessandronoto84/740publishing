@@ -53,3 +53,7 @@ Das Ergebnis als JSON `{url: {"ok":true|false,"code":200,"shop":"epubli","checke
 - Werbung auf der Startseite: Hinweis-Pille im Hero (`.hero-gw`) und Werbeblock `#ghostwriting` (`.gwpromo`, zwischen Tipp des Tages und „Neu erschienen“) stehen fest in `index_tpl.html`, Styles am Ende von `style.css`. Preis „ab 3.599 €“ dort mitändern, wenn sich der START-Preis ändert.
 - Navigation „Buch schreiben lassen“ (`class="nav-gw"`) steht in `index_tpl.html`, `pages.py` (HEAD/FOOT), `impressum.html`, `datenschutz.html`. Die URL steht in der Sitemap (`pages.py`).
 - Der Chat-Assistent liest die Seite mit ein (`chatbot_kb.py`, Pakete aus `.pack`, FAQ aus `<details>`). Nach Änderungen an der Seite `python3 gen/chatbot_kb.py $S` laufen lassen.
+
+## Produkt-Feed (Google Merchant Center, Bing, Pinterest, Meta)
+Nach jeder Änderung an Preisen, Titeln oder Shop-Katalog: `python3 _werkstatt/gen/merchant_feed.py` im Website-Ordner ausführen, dann `feeds/produkte.xml` committen und pushen. Google holt die Datei täglich um 0 Uhr ab (Merchant Center 5917913424, Quelle „PRODUCTS SOURCE 2“). Das Skript bricht ab, wenn ein Preis nicht auf der Buchseite steht.
+IndexNow-Schlüssel: `72d9e425fe209e4519cca5c600973877.txt` im Website-Wurzelordner, nicht löschen.
