@@ -18,7 +18,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://740publishing.de/logo.png">
 <link rel="icon" href="logo-small.png">
-<link rel="stylesheet" href="style.css?v=1795100000">
+<link rel="stylesheet" href="style.css?v=1795200000">
 <script type="application/ld+json">{{LD}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"740 Publishing","url":"https://740publishing.de/","logo":"https://740publishing.de/logo.png","email":"info@740publishing.de","address":{"@type":"PostalAddress","streetAddress":"Burgstraße 12","postalCode":"49808","addressLocality":"Lingen (Ems)","addressCountry":"DE"}}</script>
 </head>
@@ -121,12 +121,27 @@
         <p><strong>Neu:</strong> Du hast eine Geschichte, aber keine Zeit oder Lust zu schreiben? Wir machen daraus dein Buch – vom Interview bis zur Veröffentlichung.</p>
         <p><a class="btn ghost" href="buch-schreiben-lassen/">Mehr erfahren</a></p>
       </div>
+      <div class="side">
       <div class="press" id="presse">
         <p class="eyebrow">Presse &amp; Blogger</p>
         <h3>Rezensionsexemplare</h3>
         <p>Du schreibst über Bücher, betreibst einen Buchblog oder einen Bookstagram- oder BookTok-Kanal? Wir stellen gern Rezensionsexemplare als E-Book oder Print zur Verfügung.</p>
         <a class="btn solid" href="mailto:info@740publishing.de?subject=Anfrage%20Rezensionsexemplar&amp;body=Hallo%20740%20Publishing%2C%0A%0Aich%20interessiere%20mich%20f%C3%BCr%20ein%20Rezensionsexemplar%20von%3A%20%0AFormat%20(E-Book%20oder%20Print)%3A%20%0AMein%20Blog%20%2F%20Kanal%3A%20%0A%0AViele%20Gr%C3%BC%C3%9Fe">Exemplar anfragen</a>
         <p class="small">Oder per E-Mail an info@740publishing.de</p>
+      </div>
+      <div class="press nl" id="newsletter">
+        <p class="eyebrow">Newsletter</p>
+        <h3>Neue Bücher zuerst erfahren</h3>
+        <p>Neue Titel, Erscheinungstermine und Aktionen aus dem Verlag, direkt per E-Mail. Abmelden kannst du dich jederzeit mit einem Klick.</p>
+        <form class="nl-form" id="nl-form" method="post" action="https://a95e1d08.sibforms.com/serve/MUIFAMebE2iPc__sIvpC--HBz9COSDgy8ryyP1_Qu60ULlho2h2oKqXcAyjm8npAdpZjPefYJqDohzJMy08lMk851yj0F1c4Unv7q2anJ0luCAVOEBez7P1j5g1tFVutHDdzMTBU6nD-zifHWLoRMl7xCVf1ywlTSJ07ejRpIu6EkcCSLWB_iK4LPpdipvjqqUgv57ZHrUIfEOJTyA==" novalidate>
+          <label class="nl-lbl" for="nl-mail">E-Mail-Adresse</label>
+          <div class="nl-row"><input id="nl-mail" name="EMAIL" type="email" autocomplete="email" placeholder="deine@e-mail.de" required><button class="btn solid" type="submit">Anmelden</button></div>
+          <input class="nl-hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="locale" value="de">
+          <p class="nl-msg" id="nl-msg" role="status" aria-live="polite"></p>
+        </form>
+        <p class="small">Du bekommst eine E-Mail mit einem Bestätigungslink. Erst nach dem Klick darauf bist du angemeldet. Mehr dazu in der <a href="datenschutz.html#newsletter">Datenschutzerklärung</a>.</p>
+      </div>
       </div>
     </div>
   </section>
@@ -179,5 +194,20 @@
 <script src="entdecken.js?v=1" defer></script>
 <script src="intro.js?v=3" defer></script>
 <script src="chatbot.js?v=3" defer></script>
+<script>
+(function(){
+  var f=document.getElementById('nl-form'); if(!f) return;
+  var m=document.getElementById('nl-msg'), i=document.getElementById('nl-mail'), b=f.querySelector('button');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(i.value.trim())){m.textContent='Bitte gib eine gültige E-Mail-Adresse ein.';m.className='nl-msg err';i.focus();return;}
+    b.disabled=true; m.className='nl-msg'; m.textContent='Einen Moment …';
+    fetch(f.action+'?isAjax=1',{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(d){
+      if(!d||!d.success) throw 0;
+      f.reset(); m.className='nl-msg ok'; m.textContent='Fast geschafft: Bitte bestätige deine Anmeldung über den Link in der E-Mail, die wir dir gerade geschickt haben.';
+    }).catch(function(){m.className='nl-msg err';m.textContent='Das hat leider nicht geklappt. Bitte versuch es später noch einmal oder schreib uns an info@740publishing.de.';}).then(function(){b.disabled=false;});
+  });
+})();
+</script>
 </body>
 </html>

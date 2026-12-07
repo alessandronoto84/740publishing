@@ -385,3 +385,16 @@ button.buy{font:inherit;cursor:pointer;background:transparent}
 .nbc-t i{font-style:normal;font-size:.74rem;color:var(--muted)}
 .fb{max-width:100%;flex-wrap:wrap;row-gap:0}
 @media (max-width:480px){.nb{padding:12px}.nb-in{grid-template-columns:76px 1fr;gap:12px}.nb .cover{width:76px;height:114px}.nbgroup{padding-left:14px}.nb h3{font-size:1.25rem}}
+/* Newsletter */
+.side{display:flex;flex-direction:column;gap:22px}
+.nl-lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.nl-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.nl-row input{flex:1 1 180px;min-width:0;font:inherit;font-size:.95rem;padding:11px 14px;border-radius:2px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink)}
+.nl-row input::placeholder{color:var(--faint)}
+.nl-row input:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.nl-row .btn{margin-top:0;border:0;cursor:pointer;font-family:inherit}
+.nl-row .btn:disabled{opacity:.6;cursor:wait}
+.nl-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.nl-msg{margin:10px 0 0;font-size:.88rem;min-height:0}
+.nl-msg.ok{color:var(--gold2)}.nl-msg.err{color:#e59a8a}
+.nl .small a{color:var(--gold2)}
