@@ -57,3 +57,5 @@ Das Ergebnis als JSON `{url: {"ok":true|false,"code":200,"shop":"epubli","checke
 ## Produkt-Feed (Google Merchant Center, Bing, Pinterest, Meta)
 Nach jeder Änderung an Preisen, Titeln oder Shop-Katalog: `python3 _werkstatt/gen/merchant_feed.py` im Website-Ordner ausführen, dann `feeds/produkte.xml` committen und pushen. Google holt die Datei täglich um 0 Uhr ab (Merchant Center 5917913424, Quelle „PRODUCTS SOURCE 2“). Das Skript bricht ab, wenn ein Preis nicht auf der Buchseite steht. GTIN/ISBN kommt aus dem zentralen Register `_werkstatt/isbn_register.json` (nur aktuelle ISBNs der neuen Plattformen; keine alten epubli-ISBNs). Ohne Eintrag gilt identifier_exists=no.
 IndexNow-Schlüssel: `72d9e425fe209e4519cca5c600973877.txt` im Website-Wurzelordner, nicht löschen.
+
+**Preisregel (07.12.2026):** Buchpreisbindung – jede Ausgabe mit ISBN hat überall denselben Preis; Preis im ISBN-Register (`preis`) führen und Shop-Preis gleich setzen.

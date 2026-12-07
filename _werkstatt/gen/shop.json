@@ -281,11 +281,11 @@
    "sku": "k-drogen-ebook"
   },
   "Hardcover": {
-   "preis": "49,99",
+   "preis": "54,99",
    "sku": "k-drogen-hc"
   },
   "Taschenbuch": {
-   "preis": "35,99",
+   "preis": "44,99",
    "sku": "k-drogen-tb"
   }
  },
@@ -673,7 +673,7 @@
    "sku": "piercing-hc"
   },
   "Taschenbuch": {
-   "preis": "31,99",
+   "preis": "39,99",
    "sku": "piercing-tb"
   }
  },
@@ -809,11 +809,11 @@
    "sku": "spiritualitaet-ebook"
   },
   "Hardcover": {
-   "preis": "39,99",
+   "preis": "44,99",
    "sku": "spiritualitaet-hc"
   },
   "Taschenbuch": {
-   "preis": "31,99",
+   "preis": "34,99",
    "sku": "spiritualitaet-tb"
   }
  },

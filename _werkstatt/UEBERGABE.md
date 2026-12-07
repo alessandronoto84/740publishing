@@ -149,3 +149,6 @@ DNS bei 740publishing.de:
 - Wer ein Buch bei Tredition, tolino, Draft2Digital oder Google Play hochlädt und eine ISBN bekommt, trägt sie **sofort** dort ein, committet und pusht.
 - Bücher ohne Eintrag werden vorerst nur im eigenen Shop verkauft und haben **keine ISBN** (Feed: identifier_exists=no).
 - Google-Shopping-Feed (`merchant_feed.py`) liest schon aus dem Register. **Offen für den Website-Chat:** Buchseiten, JSON-LD und Amazon-/epubli-Links (aus `catalog.py` CAT/NEW_ED) auf das Register umstellen; alte epubli-ISBNs und tote Amazon-Links entfernen.
+
+## Preisregel ab 07.12.2026 (Buchpreisbindung)
+Ein Buch mit ISBN kostet überall gleich viel: Shop, Tredition, tolino, D2D, Google Play. Der Preis steht im ISBN-Register (`_werkstatt/isbn_register.json`, Feld `preis`). Vor jedem Upload: Preis dort eintragen und den Shop-Preis gleich setzen (`~/Documents/740-shop/katalog.json` und `gen/shop.json`). Am 07.12.2026 angeglichen: Spiritualität TB 34,99 / HC 44,99 · Piercing TB 39,99 / HC 49,99 · Drogen TB 44,99 / HC 54,99.
