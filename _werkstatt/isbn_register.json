@@ -1,0 +1,53 @@
+{
+  "_regel": "Zentrales ISBN-Register von 740 Publishing. Einzige Quelle für aktuelle ISBNs (deutsch und englisch, alle Plattformen). Jeder Chat, der ein Buch hochlädt und eine ISBN bekommt, trägt sie HIER ein (Schlüssel = Buch-Key aus catalog.py bzw. english.py, dann Format). Alte epubli-ISBNs (978-3-565…, 978-3-8187…) gehören nicht hierher und gelten als ungültig. Status: 'in Prüfung' oder 'live'. Feed (merchant_feed.py) und Buchseiten lesen von hier.",
+  "_formate": [
+    "E-Book",
+    "Taschenbuch",
+    "Hardcover"
+  ],
+  "de": {
+    "spiritualitaet": {
+      "Taschenbuch": {
+        "isbn": "9783567090967",
+        "plattform": "Tredition",
+        "status": "in Prüfung",
+        "seit": "2026-12-06"
+      },
+      "Hardcover": {
+        "isbn": "9783567090974",
+        "plattform": "Tredition",
+        "status": "in Prüfung",
+        "seit": "2026-12-06"
+      }
+    },
+    "piercing": {
+      "Taschenbuch": {
+        "isbn": "9783567091216",
+        "plattform": "Tredition",
+        "status": "in Prüfung",
+        "seit": "2026-12-06"
+      },
+      "Hardcover": {
+        "isbn": "9783567091223",
+        "plattform": "Tredition",
+        "status": "in Prüfung",
+        "seit": "2026-12-06"
+      }
+    },
+    "k-drogen": {
+      "Taschenbuch": {
+        "isbn": "9783567091285",
+        "plattform": "Tredition",
+        "status": "in Prüfung",
+        "seit": "2026-12-06"
+      },
+      "Hardcover": {
+        "isbn": "9783567091292",
+        "plattform": "Tredition",
+        "status": "in Prüfung",
+        "seit": "2026-12-06"
+      }
+    }
+  },
+  "en": {}
+}

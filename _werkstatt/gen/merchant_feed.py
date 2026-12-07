@@ -1,7 +1,7 @@
 """Produkt-Feed für Google Merchant Center (auch Microsoft, Pinterest, Meta).
 
 Quelle: katalog.json des Shops (aktive Artikel, Preis) + die fertigen Buchseiten (Beschreibung)
-+ feed_isbn.json (GTIN je Artikel; die ISBNs auf den Buchseiten sind teils alte epubli-ISBNs und werden hier nicht genutzt).
++ ../isbn_register.json (GTIN je Buch und Format; die ISBNs auf den Buchseiten sind teils alte epubli-ISBNs und werden hier nicht genutzt).
 Ausgabe: feeds/produkte.xml auf der Website (https://740publishing.de/feeds/produkte.xml).
 Aufruf:  python3 _werkstatt/gen/merchant_feed.py [--mit-ebooks]
 Ohne --mit-ebooks nur Taschenbuch und Hardcover (E-Books sind nur in kostenlosen Einträgen erlaubt).
@@ -16,8 +16,7 @@ from xml.sax.saxutils import escape
 WEB = Path(__file__).resolve().parents[2]
 KATALOG = Path("/Users/Sandro/Documents/740-shop/katalog.json")
 SITE = "https://740publishing.de/"
-FEED_ISBN = {k: v for k, v in json.loads((Path(__file__).with_name("feed_isbn.json")).read_text()).items()
-             if not k.startswith("_")}
+REGISTER = json.loads((Path(__file__).resolve().parents[1] / "isbn_register.json").read_text())["de"]
 KAT = {"E-Book": "543542", "Taschenbuch": "543541", "Hardcover": "543541"}  # Medien > Bücher > E-Books / Gedruckte Bücher
 
 
@@ -39,7 +38,7 @@ def main(mit_ebooks: bool) -> None:
         if preis.replace(".", ",") not in html or f"/kaufen/{i['sku']}" not in html:
             fehler.append(i["sku"])
             continue
-        isbn = FEED_ISBN.get(i["sku"], "")
+        isbn = REGISTER.get(i["key"], {}).get(i["format"], {}).get("isbn", "")
         text = re.sub(r"\s+", " ", g.get("description", "")).strip()
         genre = g.get("genre", "Bücher")
         felder = {

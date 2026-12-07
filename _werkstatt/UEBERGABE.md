@@ -140,3 +140,12 @@ DNS bei 740publishing.de:
 - A-Records 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
 - CNAME `www` → `alessandronoto84.github.io`
 - danach in GitHub Pages die Custom Domain eintragen und in allen Dateien `BASE` (in `pages.py`, `index_tpl.html`) und die Sitemap anpassen.
+
+---
+
+## ISBN-Regel ab 07.12.2026 (gilt für alle Chats)
+- **Alte epubli-ISBNs sind ungültig** (978-3-565…, 978-3-8187…). epubli hat alle Bücher entfernt.
+- **Einzige Quelle für aktuelle ISBNs:** `_werkstatt/isbn_register.json` (deutsch und englisch, je Buch-Key und Format, mit Plattform und Status „in Prüfung“/„live“).
+- Wer ein Buch bei Tredition, tolino, Draft2Digital oder Google Play hochlädt und eine ISBN bekommt, trägt sie **sofort** dort ein, committet und pusht.
+- Bücher ohne Eintrag werden vorerst nur im eigenen Shop verkauft und haben **keine ISBN** (Feed: identifier_exists=no).
+- Google-Shopping-Feed (`merchant_feed.py`) liest schon aus dem Register. **Offen für den Website-Chat:** Buchseiten, JSON-LD und Amazon-/epubli-Links (aus `catalog.py` CAT/NEW_ED) auf das Register umstellen; alte epubli-ISBNs und tote Amazon-Links entfernen.
