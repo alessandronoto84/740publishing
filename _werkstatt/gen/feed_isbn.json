@@ -1,0 +1,9 @@
+{
+  "_hinweis": "GTIN je Shop-Artikel (sku) für feeds/produkte.xml. Nur ISBNs eintragen, unter denen das Buch aktuell im Handel ist (z. B. Tredition). Alte epubli-ISBNs gehören nicht hierher. Artikel ohne Eintrag bekommen identifier_exists=no.",
+  "spiritualitaet-tb": "9783567090967",
+  "spiritualitaet-hc": "9783567090974",
+  "piercing-tb": "9783567091216",
+  "piercing-hc": "9783567091223",
+  "k-drogen-tb": "9783567091285",
+  "k-drogen-hc": "9783567091292"
+}
