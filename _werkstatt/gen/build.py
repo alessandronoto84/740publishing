@@ -122,17 +122,39 @@ for k,t,a,c,eb,pr,pt,cov in CAT:
 
 # ---- Gesamtkatalog ----
 TRAILER={'bier':'bier','fussball':'fussball','k-freizeitpark':'freizeitpark','k-rap':'rap','k-kifft':'kifft','k-drogen':'drogen','k-kaffee':'kaffee','k-schoenheit':'schoenheit','k-astrologie':'astrologie','k-thailand':'thailand'}
-order=['Romane','Sachbuch & Ratgeber','Reiseführer']
-secs=[]
-for cat in order:
-    items=[]
-    for k,t,a,c,eb,pr,pt,cov in CAT:
-        if c!=cat: continue
-        src=cv(cov)
-        img=(f'<button class="covbtn" type="button" data-video="trailer/{TRAILER[k]}.mp4" data-poster="trailer/{TRAILER[k]}.jpg" data-title="{e(t)}" aria-label="Trailer zu „{e(t)}“ abspielen"><img class="cover" src="{src}" alt="Cover von „{e(t)}“" width="100" height="150" loading="lazy" decoding="async"><span class="playic" aria-hidden="true"></span></button>' if k in TRAILER else f'<img class="cover" src="{src}" alt="Cover von „{e(t)}“" width="100" height="150" loading="lazy" decoding="async">') if cov else f'<div class="cover blank" aria-hidden="true"><span>{e(t)}</span></div>'
-        items.append(f'<article class="mini" id="{k}">{img}<div class="info"><h3><a href="buch/{slug(t)}.html">{e(t)}</a></h3><p class="author">{e(a)}</p>{badges(k)}{("<p class=\"mblurb\">"+e(BLURB[k])+"</p>") if k in BLURB else ""}<p class="more"><a href="buch/{slug(t)}.html">Mehr zum Buch</a></p><div class="buys">{buttons(k,sm=True)}</div></div></article>')
-    secs.append(f'<section class="catsec" data-cat="{cat}"><h2 class="sech">{cat} <span>{len(items)}</span></h2><div class="minigrid">{"".join(items)}</div></section>')
-catchips='<button class="chip cchip" aria-pressed="true" data-c="alle">Alle</button>'+''.join(f'<button class="chip cchip" aria-pressed="false" data-c="{c}">{c}</button>' for c in order)
+# Nur Reihen mit mindestens zwei erschienenen Bänden. Einzelne erste Bände (Subterra, Dunkle Seite des Sports) kommen dazu, sobald Band 2 da ist.
+SERIES=[('Die verborgene Seite der Welt','Reiseführer von Mika Solberg: 30 Orte abseits der Touristenpfade pro Land.',['k-thailand','vietnam','japan','china','mexiko','kolumbien','ecuador','peru','indonesien','spanien','italien','tuerkei','griechenland','deutschland','usa','kanada','brasilien','portugal','kroatien']),
+ ('Die verborgene Seite der Kulinarik','Die Kulturgeschichte dessen, was wir täglich genießen.',['k-kaffee','bier','brot']),
+ ('KARMA · GLÜCK · ORDNUNG · PECH','Die Romanreihe von Konstanze Frey: warmherzige, humorvolle Kleinstadtromane.',['karma','glueck','ordnung','pech']),
+ ('Projekt-Reihe von Victor Cross','Körper, Geist und Identität: Praxisbücher für die eigene Transformation.',['uebermensch','powerfrau','optimierte']),
+ ('Spiritualität im wirklichen Leben','Praxisbücher von Leonard Kramer: Spiritualität, die im Alltag trägt – mit Übungen und klaren Programmen.',['grenzen','notfall','kompass','zeichen']),
+ ('Vivian-Dahl-Reihe','Sachbücher über Astrologie, Schamanismus, Rituale, Tarot und spirituelle Traditionen.',['k-astrologie','schamanismus','rituale','tarot'])]
+# ---- Regale (gen/themen.py): Karussell mit Kategorien, dahinter die Bücher, nach Reihen geordnet ----
+from themen import THEMEN
+def _mini(k):
+    _,t,a,c,eb,pr,pt,cov=CD[k]; src=cv(cov)
+    img=(f'<button class="covbtn" type="button" data-video="trailer/{TRAILER[k]}.mp4" data-poster="trailer/{TRAILER[k]}.jpg" data-title="{e(t)}" aria-label="Trailer zu „{e(t)}“ abspielen"><img class="cover" src="{src}" alt="Cover von „{e(t)}“" width="100" height="150" loading="lazy" decoding="async"><span class="playic" aria-hidden="true"></span></button>' if k in TRAILER else f'<img class="cover" src="{src}" alt="Cover von „{e(t)}“" width="100" height="150" loading="lazy" decoding="async">')
+    ps=[float(x['price'].replace(',','.')) for x in editions(k) if x['price'] and not x['soon']]
+    ab='<p class="ab">ab '+f'{min(ps):.2f}'.replace('.',',')+' €</p>' if ps else '<p class="ab">bald verfügbar</p>'
+    bl=f'<p class="mblurb">{e(BLURB[k])}</p>' if k in BLURB else ''
+    return f'<article class="mini" id="{k}">{img}<div class="info"><h3><a href="buch/{slug(t)}.html">{e(t)}</a></h3><p class="author">{e(a)}</p>{ab}{badges(k)}{bl}<p class="more"><a href="buch/{slug(t)}.html">Mehr zum Buch</a></p><div class="buys">{buttons(k,sm=True)}</div></div></article>'
+secs=[]; shelf=[]
+for tid,name,txt,ks in THEMEN:
+    gr=[(n,[k for k in sk if k in ks]) for n,_,sk in SERIES]; gr=[(n,g) for n,g in gr if len(g)>1]
+    inr={k for _,g in gr for k in g}; rest=[k for k in ks if k not in inr]
+    blocks=[]
+    for n,g in gr: blocks.append(f'<div class="regal"><h3 class="regalh">{"" if "Reihe" in n else "Reihe: "}{e(n)} <span>{len(g)} Bände</span></h3><div class="minigrid">{"".join(map(_mini,g))}</div></div>')
+    if rest:
+        h=(f'<h3 class="regalh">{"Weitere Titel" if len(rest)>1 else "Weiterer Titel"}</h3>' if gr else '')
+        blocks.append(f'<div class="regal">{h}<div class="minigrid">{"".join(map(_mini,rest))}</div></div>')
+    secs.append(f'<section class="catsec" id="kat-{tid}" aria-labelledby="kh-{tid}"><h2 class="sech" id="kh-{tid}" tabindex="-1">{e(name)} <span>{len(ks)} Bücher</span></h2>{"".join(blocks)}</section>')
+    # drei Cover als Fächer: je Autor/Reihe möglichst verschieden, außer wenn das Regal nur eine Reihe hat
+    fan=[]
+    for k in ks:
+        if CD[k][2] not in [CD[x][2] for x in fan]: fan.append(k)
+    fan=(fan+[k for k in ks if k not in fan])[:3]
+    im=''.join(f'<img src="{cv(CD[k][7])}" alt="" width="100" height="150" loading="lazy" decoding="async">' for k in fan)
+    shelf.append(f'<li><a class="kat" href="#kat-{tid}"><span class="fan" aria-hidden="true">{im}</span><b>{e(name)}</b><span class="kt">{e(txt)}</span><span class="kn">{len(ks)} Bücher</span></a></li>')
 import random as _r
 _names=open(f'{S}/gen/wall.txt').read().split()
 _r.Random(7).shuffle(_names)
@@ -142,13 +164,6 @@ for _i in range(7):
     _imgs=''.join(f'<img src="covers/wall/{n}.jpg" alt="" width="200" height="300" decoding="async">' for n in _c+_c)
     _cols.append(f'<div class="col c{_i}">{_imgs}</div>')
 WALL=''.join(_cols)
-SERIES=[('Die verborgene Seite der Welt','Reiseführer von Mika Solberg: 30 Orte abseits der Touristenpfade pro Land.',['k-thailand','vietnam','japan','china','mexiko','kolumbien','ecuador','peru','indonesien','spanien','italien','tuerkei','griechenland','deutschland']),
- ('Die verborgene Seite der Kulinarik','Die Kulturgeschichte dessen, was wir täglich genießen.',['k-kaffee','bier','brot']),
- ('KARMA · GLÜCK · ORDNUNG · PECH','Die Romanreihe von Konstanze Frey: warmherzige, humorvolle Kleinstadtromane.',['karma','glueck','ordnung','pech']),
- ('Projekt-Reihe von Victor Cross','Körper, Geist und Identität: Praxisbücher für die eigene Transformation.',['uebermensch','powerfrau','optimierte']),
- ('Spiritualität im wirklichen Leben','Praxisbücher von Leonard Kramer: Spiritualität, die im Alltag trägt – mit Übungen und klaren Programmen.',['grenzen','notfall','kompass','zeichen']),
- ('Vivian-Dahl-Reihe','Sachbücher über Astrologie, Schamanismus, Rituale, Tarot und spirituelle Traditionen.',['k-astrologie','schamanismus','rituale','tarot']),
- ('Die Chroniken von Subterra','Fantasy von Leo Winter: Eine verborgene Welt unter der Erde, die hinter einer Schranktür beginnt.',['tuer'])]
 _ser=[]
 for _n,_d,_ks in SERIES:
     _it=''.join(f'<a class="sbk" href="buch/{slug(CD[k][1])}.html"><img src="{cv(CD[k][7])}" alt="Cover von „{e(CD[k][1])}“" width="120" height="180" loading="lazy" decoding="async"><span>{e(CD[k][1].replace("Die verborgene Seite von ","").replace("Die verborgene Seite der ",""))}</span></a>' for k in _ks)
@@ -163,7 +178,7 @@ PICKS=_pk.picks(_PB,{'lang':'de','aria':'Buchtipps','day':'Unser Tipp des Tages'
 tpl=open(f'{S}/gen/index_tpl.html').read()
 out=(tpl.replace('{{CARDS}}','\n'.join(cards)).replace('{{NEU}}',NEU).replace('{{LD}}',json.dumps({"@context":"https://schema.org","@graph":ld},ensure_ascii=False).replace('</','<\\/'))
         .replace('{{TICKER}}',TICKER).replace('{{PICKS}}',PICKS).replace('{{SERIES}}','\n'.join(_ser)).replace('{{WALL}}',WALL)
-        .replace('{{CATALOG}}','\n'.join(secs)).replace('{{CATCHIPS}}',catchips).replace('{{COUNT}}',str(len(CAT))))
+        .replace('{{CATALOG}}','\n'.join(secs)).replace('{{KATEGORIEN}}',''.join(shelf)).replace('{{COUNT}}',str(len(CAT))))
 assert '{{' not in out, re.findall(r'\{\{[A-Z]+\}\}',out)
 open(f'{S}/site/index.html','w').write(out)
 print('index ok',len(out),'· neu:',', '.join(f'{d}:{"/".join(ks)}' for d,ks in groups))

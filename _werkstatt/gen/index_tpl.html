@@ -18,7 +18,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://740publishing.de/logo.png">
 <link rel="icon" href="logo-small.png">
-<link rel="stylesheet" href="style.css?v=1795200000">
+<link rel="stylesheet" href="style.css?v=1797033600">
 <script type="application/ld+json">{{LD}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"740 Publishing","url":"https://740publishing.de/","logo":"https://740publishing.de/logo.png","email":"info@740publishing.de","address":{"@type":"PostalAddress","streetAddress":"Burgstraße 12","postalCode":"49808","addressLocality":"Lingen (Ems)","addressCountry":"DE"}}</script>
 </head>
@@ -26,7 +26,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="./"><img src="logo-small.png" alt="740 Publishing" width="52" height="40"><span>740 Publishing</span></a>
-    <nav><a href="#neu">Neu</a><a class="nav-opt" href="#reihen">Reihen</a><a href="#katalog">Alle Bücher</a><a class="nav-opt" href="#verlag">Verlag</a><a class="nav-gw" href="buch-schreiben-lassen/">Buch schreiben lassen</a><a href="en/" hreflang="en" lang="en" title="English Editions">EN</a></nav>
+    <nav><a href="#neu">Neu</a><a class="nav-opt" href="#reihen">Reihen</a><a href="#katalog">Bücher</a><a class="nav-opt" href="#verlag">Verlag</a><a class="nav-gw" href="buch-schreiben-lassen/">Buch schreiben lassen</a><a href="en/" hreflang="en" lang="en" title="English Editions">EN</a></nav>
   </div>
 </header>
 
@@ -48,6 +48,32 @@
   </section>
 
   {{PICKS}}
+
+  <section class="catalog" id="katalog" aria-labelledby="kat-h">
+    <div class="sec wrap">
+      <div class="kathead">
+        <div>
+          <p class="eyebrow">Alle {{COUNT}} Bücher</p>
+          <h2 class="sech" id="kat-h">Welche Bücher suchst du?</h2>
+        </div>
+        <div class="katnav" hidden><button type="button" class="kpfeil" data-d="-1" aria-label="Vorherige Kategorien">←</button><button type="button" class="kpfeil" data-d="1" aria-label="Weitere Kategorien">→</button></div>
+      </div>
+      <hr class="rule">
+      <ul class="kats" id="kats" aria-label="Kategorien">{{KATEGORIEN}}</ul>
+      <div class="katbar">
+        <div class="search"><input type="search" id="q" placeholder="Titel, Autor oder Thema suchen …" aria-label="Bücher durchsuchen" autocomplete="off"><span id="qcount" aria-live="polite"></span></div>
+        <a class="btn ghost" id="alleliste" href="#alle-buecher">Alle Bücher als Liste</a>
+      </div>
+      <div id="alle-buecher">
+        <div class="ansicht" id="ansicht" hidden>
+          <a class="zurueck" href="#katalog">← Alle Kategorien</a>
+          <div class="chips" role="group" aria-label="Ansicht"><button class="chip" type="button" data-v="cover" aria-pressed="true">Cover</button><button class="chip" type="button" data-v="liste" aria-pressed="false">Liste</button></div>
+        </div>
+        <p class="noresult" id="noresult" hidden>Kein Buch gefunden. Versuch es mit einem anderen Begriff.</p>
+{{CATALOG}}
+      </div>
+    </div>
+  </section>
 
   <section class="gwpromo wrap" id="ghostwriting" aria-labelledby="gwp-h">
     <div class="gwp">
@@ -79,9 +105,16 @@
 
   <section class="sec wrap" id="neu" aria-labelledby="neu-h">
     <h2 class="sech" id="neu-h">Neu erschienen</h2>
-    <p class="seclead">Die neuesten Bücher und Ausgaben, nach Erscheinungsdatum. Was gerade erst veröffentlicht wurde, ist in wenigen Tagen in den Shops: bis dahin steht dort „Bald verfügbar“.</p>
+    <p class="seclead">Die neuesten Bücher und Ausgaben, nach Erscheinungsdatum.</p>
     <hr class="rule">
 {{NEU}}
+  </section>
+
+  <section class="sec wrap" id="reihen">
+    <p class="eyebrow">Zusammen gelesen</p>
+    <h2 class="sech">Unsere Reihen</h2>
+    <hr class="rule">
+{{SERIES}}
   </section>
 
   <section class="sec wrap" id="trailer" aria-labelledby="tr-h">
@@ -92,24 +125,6 @@
     </div>
   </section>
 
-  <section class="sec wrap" id="reihen">
-    <p class="eyebrow">Zusammen gelesen</p>
-    <h2 class="sech">Unsere Reihen</h2>
-    <hr class="rule">
-{{SERIES}}
-  </section>
-
-  <section class="catalog" id="katalog" aria-label="Gesamtkatalog">
-    <div class="sec wrap">
-      <p class="eyebrow">Gesamtkatalog</p>
-      <h2 class="sech cath">Alle Bücher <span>{{COUNT}} Titel</span></h2>
-      <hr class="rule">
-      <div class="search"><input type="search" id="q" placeholder="Titel, Autor oder Thema suchen …" aria-label="Bücher durchsuchen" autocomplete="off"><span id="qcount" aria-live="polite"></span></div>
-      <div class="chips" role="group" aria-label="Nach Bereich filtern">{{CATCHIPS}}</div>
-      <p class="noresult" id="noresult" hidden>Kein Buch gefunden. Versuch es mit einem anderen Begriff.</p>
-{{CATALOG}}
-    </div>
-  </section>
   <section class="sec wrap about" id="verlag">
     <div class="about-grid">
       <div>
@@ -117,7 +132,7 @@
         <h2 class="sech">Über 740 Publishing</h2>
         <hr class="rule">
         <p>740 Publishing ist ein unabhängiger Verlag aus Lingen (Ems). Unser Programm ist so vielfältig wie die Fragen, die Menschen sich stellen: Psychologie und Persönlichkeitsentwicklung, Fitness, Gesundheit und Selbstversorgung, Spiritualität, Kulturgeschichte und gesellschaftliche Debatten sowie Reiseführer zu Orten jenseits der bekannten Routen.</p>
-        <p>Dazu kommen Romane, von warmherzigen Kleinstadtgeschichten bis zu packenden Thrillern. Was alle Bücher verbindet: Sie erklären verständlich, gehen in die Tiefe und bieten echten Mehrwert. Die Titel erscheinen als E-Book, Taschenbuch oder Hardcover und sind über epubli, Amazon und den Buchhandel erhältlich.</p>
+        <p>Dazu kommen Romane, von warmherzigen Kleinstadtgeschichten bis zu packenden Thrillern. Was alle Bücher verbindet: Sie erklären verständlich, gehen in die Tiefe und bieten echten Mehrwert. Die Titel erscheinen als E-Book, Taschenbuch und Hardcover, und du kaufst sie direkt hier bei uns.</p>
         <p><strong>Neu:</strong> Du hast eine Geschichte, aber keine Zeit oder Lust zu schreiben? Wir machen daraus dein Buch – vom Interview bis zur Veröffentlichung.</p>
         <p><a class="btn ghost" href="buch-schreiben-lassen/">Mehr erfahren</a></p>
       </div>
@@ -163,20 +178,48 @@
 
 <script>
 (function(){
-  var chips=document.querySelectorAll('.cchip'), secs=document.querySelectorAll('.catsec'), q=document.getElementById('q'), cnt=document.getElementById('qcount'), nr=document.getElementById('noresult'), cat='alle';
+  // Bücherregal: Karussell mit Kategorien, dahinter die Bücher als Cover oder Liste. Adresse (#kat-…) steuert die Ansicht,
+  // damit Zurück-Taste und Links von anderen Seiten funktionieren. Ohne JavaScript steht alles als Liste da.
+  var box=document.getElementById('katalog'), wrap=document.getElementById('alle-buecher'), bar=document.getElementById('ansicht'), q=document.getElementById('q'), cnt=document.getElementById('qcount'), nr=document.getElementById('noresult'),
+      kats=document.getElementById('kats'), secs=[].slice.call(box.querySelectorAll('.catsec')), items=[].slice.call(box.querySelectorAll('.mini')), chips=[].slice.call(bar.querySelectorAll('.chip')), cat='', view='cover';
   function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');}
-  var items=[].slice.call(document.querySelectorAll('.mini')); items.forEach(function(m){m._t=norm(m.textContent);});
+  items.forEach(function(m){m._t=norm(m.textContent);}); secs.forEach(function(s){s._t=norm(s.querySelector('h2').firstChild.nodeValue);});
   function apply(){
-    var term=norm(q.value.trim()), total=0;
+    var term=norm(q.value.trim()), w=term?term.split(/\s+/):[], total=0;
     secs.forEach(function(s){
-      var show=(cat==='alle'||s.getAttribute('data-cat')===cat), n=0;
-      s.querySelectorAll('.mini').forEach(function(m){var ok=show&&(!term||term.split(/\s+/).every(function(w){return m._t.indexOf(w)>-1;}));m.hidden=!ok;if(ok)n++;});
+      var show=term?true:(cat==='alle'||s.id===cat), n=0;
+      [].forEach.call(s.querySelectorAll('.regal'),function(r){
+        var c=0; [].forEach.call(r.querySelectorAll('.mini'),function(m){var ok=show&&w.every(function(x){return m._t.indexOf(x)>-1||s._t.indexOf(x)>-1;});m.hidden=!ok;if(ok)c++;});
+        r.hidden=!c; n+=c;
+      });
       s.hidden=!n; total+=n;
     });
-    cnt.textContent=term?total+(total===1?' Buch':' Bücher'):''; nr.hidden=total>0;
+    wrap.className=(view==='cover'?'als-cover':'als-liste'); bar.hidden=!(term||cat);
+    cnt.textContent=term?total+(total===1?' Buch':' Bücher'):''; nr.hidden=!(term&&!total);
+    [].forEach.call(kats.querySelectorAll('.kat'),function(a){if(!term&&a.getAttribute('href')==='#'+cat)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.getAttribute('data-v')===view?'true':'false');});
   }
-  chips.forEach(function(c){c.addEventListener('click',function(){cat=c.getAttribute('data-c');chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});apply();});});
+  function route(first){
+    var h=''; try{h=decodeURIComponent(location.hash.slice(1));}catch(e){}
+    var ziel=null, m=h&&document.getElementById(h);
+    if(m&&m.classList.contains('catsec')){cat=h;view='cover';q.value='';ziel=bar;}
+    else if(h==='alle-buecher'){cat='alle';view='liste';q.value='';ziel=bar;}
+    else if(m&&m.classList.contains('mini')){cat=m.closest('.catsec').id;view='liste';q.value='';ziel=m;}
+    else if(h==='katalog'){cat='';q.value='';ziel=box;}
+    else if(!first) return;
+    apply();
+    if(ziel&&!(first&&!h)){ziel.scrollIntoView({block:'start'}); if(ziel===bar&&!first){var t=cat!=='alle'&&document.querySelector('#'+cat+' h2'); if(t)t.focus({preventScroll:true});}}
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){view=c.getAttribute('data-v');apply();});});
   q.addEventListener('input',apply);
+  window.addEventListener('hashchange',function(){route(false);});
+  box.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="#"]'); if(a&&a.getAttribute('href')===location.hash){ev.preventDefault();route(false);}});
+  route(true);
+  // Pfeile des Karussells (nur wenn es etwas zu blättern gibt)
+  var nav=box.querySelector('.katnav'), pf=[].slice.call(nav.querySelectorAll('button'));
+  function pfeile(){var max=kats.scrollWidth-kats.clientWidth; nav.hidden=max<8; pf[0].disabled=kats.scrollLeft<8; pf[1].disabled=kats.scrollLeft>max-8;}
+  pf.forEach(function(b){b.addEventListener('click',function(){kats.scrollBy({left:b.getAttribute('data-d')*kats.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});});
+  kats.addEventListener('scroll',pfeile,{passive:true}); window.addEventListener('resize',pfeile); pfeile();
 })();
 (function(){
   var dlg=document.getElementById('player'), v=document.getElementById('pl-video'), ttl=document.getElementById('pl-title');

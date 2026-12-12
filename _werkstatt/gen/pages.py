@@ -5,6 +5,9 @@ import catalog as _C
 NICHT_MEHR=getattr(_C,'NICHT_MEHR',{}); CAT_ALL=getattr(_C,'CAT_ALL',CAT)
 from render import badges, buttons, live_formats, soon_formats
 from seo import SEO
+from themen import THEMA_VON
+def krume(b):   # Brotkrume zum Regal der Startseite; nicht mehr erhältliche Titel haben kein Regal
+    i,n=THEMA_VON.get(b['k'],('',b['c'])); return f'<a href="../#{"kat-"+i if i else "katalog"}">{html.escape(n)}</a>'
 BASE='https://740publishing.de/'
 TRAILER={'bier':'bier','fussball':'fussball','k-freizeitpark':'freizeitpark','k-rap':'rap','k-kifft':'kifft','k-drogen':'drogen','k-kaffee':'kaffee','k-schoenheit':'schoenheit','k-astrologie':'astrologie','k-thailand':'thailand'}
 GENRE={'Romane':'Roman','Sachbuch & Ratgeber':'Sachbuch','Reiseführer':'Reiseführer'}
@@ -65,7 +68,7 @@ for b in books:
        "workExample":[{"@type":"Book","isbn":x['isbn'],"bookFormat":"https://schema.org/"+("EBook" if x['f']=='E-Book' else "Hardcover" if x['f']=='Hardcover' else "Paperback"),**({"offers":{"@type":"Offer","price":x['price'].replace(',','.'),"priceCurrency":"EUR"}} if x['price'] else {})} for x in b['eds'] if x['isbn']],
        **({"isPartOf":{"@type":"BookSeries","name":SERIES_OF[b['k']][0]},"position":SERIES_OF[b['k']][1]} if b['k'] in SERIES_OF else {}),
        "offers":[{"@type":"Offer","url":u,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":s},**({"price":x['price'].replace(',','.'),"priceCurrency":"EUR"} if x['price'] else {})} for x in b['eds'] for s,u in x['links']]},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"740 Publishing","item":BASE},{"@type":"ListItem","position":2,"name":b['c'],"item":BASE+"#katalog"},{"@type":"ListItem","position":3,"name":b['t'],"item":url}]}]}
+      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"740 Publishing","item":BASE},{"@type":"ListItem","position":2,"name":THEMA_VON.get(b['k'],('',b['c']))[1],"item":BASE+"#katalog"},{"@type":"ListItem","position":3,"name":b['t'],"item":url}]}]}
     ld["@graph"][0]={k:v for k,v in ld["@graph"][0].items() if v is not None}
     btns='' if b['ret'] else buttons(b['k'],verb=True)
     tr=TRAILER.get(b['k'])
@@ -80,7 +83,7 @@ for b in books:
     more+= [x for x in live_books if x is not b and x['c']==b['c'] and x not in more and x['t']!=b['t']][:4-len(more)]
     rel=''.join(f'<a class="relb" href="{x["s"]}.html"><img src="../{x["img"]}" alt="Cover von „{e(x["t"])}“" width="90" height="135" loading="lazy"><span>{e(x["t"])}</span><small>{e(x["a"])}</small></a>' for x in more)
     body=f'''<main class="wrap bookpage">
-<nav class="crumbs" aria-label="Brotkrumen"><a href="../">Start</a> › <a href="../#katalog">{e(b["c"])}</a> › <span>{e(b["t"])}</span></nav>
+<nav class="crumbs" aria-label="Brotkrumen"><a href="../">Start</a> › {krume(b)} › <span>{e(b["t"])}</span></nav>
 <article class="bp">
   <div class="bp-cover"><img src="../{b["img"]}" alt="Cover von „{e(b["t"])}“ von {e(b["a"])}" width="300" height="450"></div>
   <div class="bp-info">

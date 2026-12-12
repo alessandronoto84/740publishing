@@ -651,3 +651,27 @@ DEMNAECHST=[k for k in DEMNAECHST if k!='schoepfer']
 NEW_ED['schoepfer'].setdefault('Hardcover',('',''))
 RELEASES[:0]=[('2026-12-12','schoepfer',_f,'') for _f in ('E-Book','Taschenbuch','Hardcover')]
 NEUE_TITEL|={'schoepfer'}
+
+# ---- 12.12.2026: Reiseführer-Bände 15–19 und „Das Fenster“ (Einzelband), direkt im eigenen Shop, Preise aus shop.json ----
+_NEU_1212=[
+ ('usa','Die verborgene Seite der USA','Mika Solberg',T,None,None,None,'usa'),
+ ('kanada','Die verborgene Seite von Kanada','Mika Solberg',T,None,None,None,'kanada'),
+ ('brasilien','Die verborgene Seite von Brasilien','Mika Solberg',T,None,None,None,'brasilien'),
+ ('portugal','Die verborgene Seite von Portugal','Mika Solberg',T,None,None,None,'portugal'),
+ ('kroatien','Die verborgene Seite von Kroatien','Mika Solberg',T,None,None,None,'kroatien'),
+ ('fenster','Das Fenster','Leo Winter',R,None,None,None,'fenster'),
+]
+CAT[0:0]=_NEU_1212; CAT_ALL[0:0]=_NEU_1212; _CATD.update({x[0]:x for x in _NEU_1212})
+for _k,*_r in _NEU_1212:
+    for _f in ('E-Book','Taschenbuch','Hardcover'): NEW_ED.setdefault(_k,{}).setdefault(_f,('',''))
+SERIES_OF.update({_k:('Die verborgene Seite der Welt',_n) for _n,_k in enumerate(('usa','kanada','brasilien','portugal','kroatien'),15)})
+BLURB.update({
+ 'usa':'Die USA sind viel mehr als New York, Las Vegas und der Grand Canyon: 30 Geheimtipps abseits der Touristenpfade, von der Bold Coast in Maine über das Mississippi-Delta und das Cajun Country bis zu Chaco Canyon, Great Basin, McCarthy in Alaska und Molokai. Mit Anreise, Kosten (Stand 2026), Sicherheit und Reiserouten. Band 15 der Reihe „Die verborgene Seite der Welt“.',
+ 'kanada':'Kanada ist viel mehr als Rocky Mountains und Niagarafälle: 30 Geheimtipps abseits der Touristenpfade, von Fogo Island und der Bonavista-Halbinsel über die Îles de la Madeleine und Churchill bis nach Haida Gwaii, Dawson City und Iqaluit. Mit Anreise, Kosten (Stand 2026), Sicherheit und Reiserouten. Band 16 der Reihe „Die verborgene Seite der Welt“.',
+ 'brasilien':'Brasilien ist viel mehr als Copacabana und Karneval: 30 Geheimtipps abseits der Touristenpfade, von der Ilha de Marajó und Mamirauá im Amazonasgebiet über Jalapão, die Serra da Capivara und das Vale do Pati bis zur Serra Catarinense und São Miguel das Missões. Mit Anreise, Kosten (Stand 2026), Sicherheit und Reiserouten. Band 17 der Reihe „Die verborgene Seite der Welt“.',
+ 'portugal':'Portugal ist viel mehr als Lissabon und die Algarve: 30 Geheimtipps abseits der Touristenpfade, von Castro Laboreiro und Montesinho über das Vale do Côa, Monsanto und Marvão bis zu den Azoreninseln São Jorge, Flores und Corvo und in den Nordwesten Madeiras. Mit Anreise, Kosten (Stand 2026) und Reiserouten. Band 18 der Reihe „Die verborgene Seite der Welt“.',
+ 'kroatien':'Kroatien ist viel mehr als Dubrovnik und Plitvice: 30 Geheimtipps abseits der Touristenpfade, vom Zagorje und den Störchen in Lonjsko Polje über das Gacka-Tal, Istriens Hügeldörfer und Cres bis zu Silba, Vis, Lastovo und Konavle. Mit Anreise, Fähren, Kosten (Stand 2026) und Reiserouten. Band 19 der Reihe „Die verborgene Seite der Welt“.',
+ 'fenster':'Drei Uhr sieben, eine Wellenform und mittendrin eine Unterbrechung von neun Hundertstelsekunden. Der siebzehnjährige Rafi Voss entdeckt in seinen Messdaten ein Muster, das nicht da sein dürfte. Und es antwortet. Sein Mentor kennt es: Vor achtzehn Jahren verschwand seine Doktorandin durch ein Fenster in eine andere Welt. Science-Fiction-Thriller über Parallelwelten, Verlust und die Frage, was uns hier hält.',
+})
+RELEASES[:0]=[('2026-12-12',_k,_f,'') for _k,*_r in _NEU_1212 for _f in ('E-Book','Taschenbuch','Hardcover')]
+NEUE_TITEL|={x[0] for x in _NEU_1212}

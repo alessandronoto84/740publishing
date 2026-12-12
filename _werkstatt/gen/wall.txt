@@ -57,3 +57,9 @@ italien
 tuerkei
 griechenland
 deutschland
+usa
+kanada
+brasilien
+portugal
+kroatien
+fenster

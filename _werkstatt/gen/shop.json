@@ -69,6 +69,20 @@
    "sku": "blut-asphalt-tb"
   }
  },
+ "brasilien": {
+  "E-Book": {
+   "preis": "12,99",
+   "sku": "brasilien-ebook"
+  },
+  "Hardcover": {
+   "preis": "34,99",
+   "sku": "brasilien-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "brasilien-tb"
+  }
+ },
  "brot": {
   "E-Book": {
    "preis": "8,49",
@@ -165,6 +179,20 @@
   "Taschenbuch": {
    "preis": "19,99",
    "sku": "erwachsen-tb"
+  }
+ },
+ "fenster": {
+  "E-Book": {
+   "preis": "5,99",
+   "sku": "fenster-ebook"
+  },
+  "Hardcover": {
+   "preis": "34,99",
+   "sku": "fenster-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "fenster-tb"
   }
  },
  "fitness": {
@@ -447,6 +475,20 @@
    "sku": "k-thailand-tb"
   }
  },
+ "kanada": {
+  "E-Book": {
+   "preis": "12,99",
+   "sku": "kanada-ebook"
+  },
+  "Hardcover": {
+   "preis": "34,99",
+   "sku": "kanada-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "kanada-tb"
+  }
+ },
  "karma": {
   "E-Book": {
    "preis": "3,99",
@@ -571,6 +613,20 @@
   "Taschenbuch": {
    "preis": "24,99",
    "sku": "kompass-tb"
+  }
+ },
+ "kroatien": {
+  "E-Book": {
+   "preis": "12,99",
+   "sku": "kroatien-ebook"
+  },
+  "Hardcover": {
+   "preis": "34,99",
+   "sku": "kroatien-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "kroatien-tb"
   }
  },
  "krone": {
@@ -767,6 +823,20 @@
   "Taschenbuch": {
    "preis": "39,99",
    "sku": "piercing-tb"
+  }
+ },
+ "portugal": {
+  "E-Book": {
+   "preis": "12,99",
+   "sku": "portugal-ebook"
+  },
+  "Hardcover": {
+   "preis": "34,99",
+   "sku": "portugal-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "portugal-tb"
   }
  },
  "powerfrau": {
@@ -1061,6 +1131,20 @@
   "Taschenbuch": {
    "preis": "20,99",
    "sku": "unsichtbarkeit-tb"
+  }
+ },
+ "usa": {
+  "E-Book": {
+   "preis": "12,99",
+   "sku": "usa-ebook"
+  },
+  "Hardcover": {
+   "preis": "34,99",
+   "sku": "usa-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "usa-tb"
   }
  },
  "verborgene": {
