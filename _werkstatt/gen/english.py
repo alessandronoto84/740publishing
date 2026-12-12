@@ -4,7 +4,7 @@
 import html, json, sys, os
 S=sys.argv[1]
 BASE='https://740publishing.de/'
-CSSV='1797120000'
+CSSV='1797130000'
 SHOP='https://shop.740publishing.de/kaufen/'
 e=html.escape
 from english_data import *

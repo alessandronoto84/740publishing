@@ -161,11 +161,11 @@ if os.path.exists(_gwf):
             packs.append(f'- {name}: {price}' + (f' ({scope})' if scope else ''))
     gw_lead = one(r'<p class="lead">(.*?)</p>', gw_main)
     gw_ans = '740 Publishing schreibt dein Buch für dich: Biografien und Autobiografien, Sachbücher und Ratgeber sowie Romane. ' \
-        'Du erzählst, zum Beispiel in Interviews auf unserer KI-gestützten Interviewplattform, wir übernehmen Konzept, Ghostwriting, Lektorat, Cover, Satz und Veröffentlichung.' \
+        'Du erzählst im KI-Interview, wir übernehmen Konzept, Ghostwriting, Lektorat, Cover, Satz und Veröffentlichung. Dafür verwenden wir die Werkzeuge von Libravo (libravo.de).' \
         + (('\n' + gw_lead) if gw_lead and gw_lead not in ('',) else '')
     F('ghostwriting', 'Kann ich mein Buch schreiben lassen?', gw_ans,
       ['buch schreiben lassen', 'schreiben lassen', 'ghostwriting', 'ghostwriter', 'biografie', 'autobiografie', 'memoiren', 'lebensgeschichte', 'familiengeschichte',
-       'eigenes buch', 'mein buch', 'buch veröffentlichen', 'veröffentlichen', 'roman schreiben', 'sachbuch schreiben', 'ratgeber schreiben', 'interview', 'interviewplattform', 'buchidee'],
+       'eigenes buch', 'mein buch', 'buch veröffentlichen', 'veröffentlichen', 'roman schreiben', 'sachbuch schreiben', 'ratgeber schreiben', 'interview', 'libravo', 'bookarchitect', 'buchidee'],
       [{'t': 'Buch schreiben lassen', 'h': GW}, {'t': 'Projekt anfragen', 'h': GW + '#anfrage'}], ['Was kosten die Pakete?', 'Kontakt'])
     if packs:
         F('pakete', 'Was kosten die Pakete?',

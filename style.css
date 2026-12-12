@@ -459,3 +459,4 @@ button.buy{font:inherit;cursor:pointer;background:transparent}
 .kpause.steht::before{width:0;height:0;border-block:7px solid transparent;border-inline:11px solid currentColor;border-inline-end:0;transform:translateX(1.5px)}
 .kpause[hidden]{display:none}
 @media (max-width:560px){.kats.ring{height:400px;margin-inline:-20px;padding:0}.kats.ring li{width:204px;height:290px;top:84px}}
+.app-steps li{align-content:start}

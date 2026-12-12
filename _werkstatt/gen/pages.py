@@ -45,7 +45,7 @@ HEAD='''<!doctype html>
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="../"><img src="../logo-small.png" alt="740 Publishing" width="52" height="40"><span>740 Publishing</span></a><nav><a href="../#neu">Neu</a><a class="nav-opt" href="../#reihen">Reihen</a><a href="../#katalog">Alle Bücher</a><a class="nav-opt" href="../#verlag">Verlag</a><a class="nav-gw" href="../buch-schreiben-lassen/">Buch schreiben lassen</a><a href="../en/" hreflang="en" lang="en" title="English Editions">EN</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="../"><img src="../logo-small.png" alt="740 Publishing" width="52" height="40"><span>740 Publishing</span></a><nav><a class="nav-opt" href="../#neu">Neu</a><a class="nav-opt" href="../#reihen">Reihen</a><a href="../#katalog">Alle Bücher</a><a class="nav-opt" href="../#verlag">Verlag</a><a class="nav-gw" href="../buch-schreiben-lassen/">Buch schreiben lassen</a><a class="nav-lib" href="https://libravo.de/" target="_blank" rel="noopener">Libravo</a><a href="../en/" hreflang="en" lang="en" title="English Editions">EN</a></nav></div></header>
 '''
 FOOT='''<footer class="foot"><div class="wrap"><img src="../logo-small.png" alt="740 Publishing" width="70" height="54"><address>740 Publishing · Burgstraße 12 · 49808 Lingen (Ems)<br>info@740publishing.de · <a href="https://wa.me/491738072405" target="_blank" rel="noopener">WhatsApp</a></address><nav><a href="../buch-schreiben-lassen/">Buch schreiben lassen</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../shop-agb.html">AGB</a><a href="../widerruf.html">Widerrufsbelehrung</a><a href="../gewaehrleistung.html">Gewährleistung</a><a href="https://shop.740publishing.de/widerrufen" rel="nofollow">Vertrag widerrufen</a></nav></div></footer>
 <script src="../chatbot.js?v=3" defer></script>
@@ -108,7 +108,7 @@ for b in books:
     page=HEAD.format(robots='<meta name="robots" content="noindex">\n' if b['ret'] else '',title=e(title),desc=e(desc),url=url,ogt=e(f'{b["t"]} – {b["a"]}'),img=img,ld=json.dumps(ld,ensure_ascii=False).replace('</','<\\/'))+body+(PLAYER if tr else '')+FOOT+'</body>\n</html>\n'
     open(f'{S}/site/buch/{b["s"]}.html','w').write(page)
 today=datetime.date.today().isoformat()
-urls=[BASE,BASE+'buch-schreiben-lassen/',BASE+'fuer-agenturen/',BASE+'en/']+[f'{BASE}buch/{b["s"]}.html' for b in live_books]
+urls=[BASE,BASE+'buch-schreiben-lassen/',BASE+'en/']+[f'{BASE}buch/{b["s"]}.html' for b in live_books]
 open(f'{S}/site/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls)+'</urlset>\n')
 open(f'{S}/site/robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n')
 print(len(books),'Seiten, davon nicht mehr erhältlich:',[b['k'] for b in books if b['ret']])
