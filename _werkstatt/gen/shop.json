@@ -439,11 +439,11 @@
    "sku": "k-rap-ebook"
   },
   "Hardcover": {
-   "preis": "49,99",
+   "preis": "44,99",
    "sku": "k-rap-hc"
   },
   "Taschenbuch": {
-   "preis": "31,99",
+   "preis": "34,99",
    "sku": "k-rap-tb"
   }
  },
