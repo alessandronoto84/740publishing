@@ -93,6 +93,20 @@
    "sku": "china-tb"
   }
  },
+ "deutschland": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "deutschland-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "deutschland-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "deutschland-tb"
+  }
+ },
  "digitale-erschoepfung": {
   "E-Book": {
    "preis": "7,49",
@@ -205,6 +219,20 @@
    "sku": "glueck-tb"
   }
  },
+ "griechenland": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "griechenland-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "griechenland-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "griechenland-tb"
+  }
+ },
  "gta": {
   "E-Book": {
    "preis": "15,99",
@@ -217,6 +245,34 @@
   "Taschenbuch": {
    "preis": "26,99",
    "sku": "gta-tb"
+  }
+ },
+ "indonesien": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "indonesien-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "indonesien-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "indonesien-tb"
+  }
+ },
+ "italien": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "italien-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "italien-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "italien-tb"
   }
  },
  "jabari": {
@@ -789,6 +845,20 @@
    "sku": "sizilien-tb"
   }
  },
+ "spanien": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "spanien-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "spanien-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "spanien-tb"
+  }
+ },
  "spiel": {
   "E-Book": {
    "preis": "7,99",
@@ -881,6 +951,20 @@
   "Hardcover": {
    "preis": "27,99",
    "sku": "tuer-hc"
+  }
+ },
+ "tuerkei": {
+  "E-Book": {
+   "preis": "9,99",
+   "sku": "tuerkei-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "tuerkei-hc"
+  },
+  "Taschenbuch": {
+   "preis": "22,99",
+   "sku": "tuerkei-tb"
   }
  },
  "uebermensch": {

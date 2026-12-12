@@ -615,9 +615,8 @@ RELEASES[:0]=[('2026-11-29','mindset','E-Book','9783565909773'),('2026-11-29','m
 NEUE_TITEL|={'mindset'}
 
 # ---- 06.12.2026: Die Kifferbibel + Reiseführer-Bände 9–14 (Metadaten.html je Buchordner, Stand 06.12.2026) ----
-# Noch in keinem Shop: tolino/Bookmundo lädt Sandro selbst hoch, die Shop-Artikel (shop.740publishing.de) gibt es noch nicht.
-# Daher alle Formate ohne ISBN/Link -> „bald verfügbar“. Sobald es Links gibt: ISBN/Links eintragen bzw. katalog_bauen.py
-# (740-shop) laufen lassen, shop.json übernehmen und neu bauen. Geplante Shop-Artikel: shop_geplant.json (wird NICHT geladen).
+# Die Reiseführer sind seit 12.12.2026 im eigenen Shop (Kaufknopf kommt aus shop.json). Die Kifferbibel ist noch nicht
+# erschienen: alle Formate ohne ISBN/Link -> „bald verfügbar“, siehe NOCH_NICHT_ERSCHIENEN unten.
 _NEU_0612=[
  ('kifferbibel','Die Kifferbibel','Alessandro Noto',S,None,None,None,'kifferbibel'),
  ('indonesien','Die verborgene Seite von Indonesien','Mika Solberg',T,None,None,None,'indonesien'),
@@ -644,3 +643,5 @@ BLURB.update({
 })
 RELEASES[:0]=[('2026-12-06',_k,_f,'') for _k,*_r in _NEU_0612 for _f in ('E-Book','Taschenbuch','Hardcover')]
 NEUE_TITEL|={x[0] for x in _NEU_0612}
+# Dateien liegen vor, Titel ist aber noch nicht erschienen: katalog_bauen.py (740-shop) stellt ihn nie in den Shop.
+NOCH_NICHT_ERSCHIENEN={'kifferbibel'}
