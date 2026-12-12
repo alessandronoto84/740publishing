@@ -70,6 +70,10 @@
   }
  },
  "brot": {
+  "E-Book": {
+   "preis": "8,49",
+   "sku": "brot-ebook"
+  },
   "Hardcover": {
    "preis": "30,99",
    "sku": "brot-hc"
@@ -95,15 +99,15 @@
  },
  "deutschland": {
   "E-Book": {
-   "preis": "9,99",
+   "preis": "12,99",
    "sku": "deutschland-ebook"
   },
   "Hardcover": {
-   "preis": "30,99",
+   "preis": "34,99",
    "sku": "deutschland-hc"
   },
   "Taschenbuch": {
-   "preis": "22,99",
+   "preis": "24,99",
    "sku": "deutschland-tb"
   }
  },
@@ -219,17 +223,31 @@
    "sku": "glueck-tb"
   }
  },
+ "grenzen": {
+  "E-Book": {
+   "preis": "11,99",
+   "sku": "grenzen-ebook"
+  },
+  "Hardcover": {
+   "preis": "32,99",
+   "sku": "grenzen-hc"
+  },
+  "Taschenbuch": {
+   "preis": "25,99",
+   "sku": "grenzen-tb"
+  }
+ },
  "griechenland": {
   "E-Book": {
-   "preis": "9,99",
+   "preis": "12,99",
    "sku": "griechenland-ebook"
   },
   "Hardcover": {
-   "preis": "30,99",
+   "preis": "34,99",
    "sku": "griechenland-hc"
   },
   "Taschenbuch": {
-   "preis": "22,99",
+   "preis": "24,99",
    "sku": "griechenland-tb"
   }
  },
@@ -249,29 +267,29 @@
  },
  "indonesien": {
   "E-Book": {
-   "preis": "9,99",
+   "preis": "12,99",
    "sku": "indonesien-ebook"
   },
   "Hardcover": {
-   "preis": "30,99",
+   "preis": "34,99",
    "sku": "indonesien-hc"
   },
   "Taschenbuch": {
-   "preis": "22,99",
+   "preis": "24,99",
    "sku": "indonesien-tb"
   }
  },
  "italien": {
   "E-Book": {
-   "preis": "9,99",
+   "preis": "12,99",
    "sku": "italien-ebook"
   },
   "Hardcover": {
-   "preis": "30,99",
+   "preis": "34,99",
    "sku": "italien-hc"
   },
   "Taschenbuch": {
-   "preis": "22,99",
+   "preis": "24,99",
    "sku": "italien-tb"
   }
  },
@@ -409,6 +427,10 @@
   "Hardcover": {
    "preis": "26,99",
    "sku": "k-schoenheit-hc"
+  },
+  "Taschenbuch": {
+   "preis": "18,99",
+   "sku": "k-schoenheit-tb"
   }
  },
  "k-thailand": {
@@ -479,6 +501,20 @@
   "Taschenbuch": {
    "preis": "20,99",
    "sku": "ki-tb"
+  }
+ },
+ "kifferbibel": {
+  "E-Book": {
+   "preis": "19,99",
+   "sku": "kifferbibel-ebook"
+  },
+  "Hardcover": {
+   "preis": "49,99",
+   "sku": "kifferbibel-hc"
+  },
+  "Taschenbuch": {
+   "preis": "39,99",
+   "sku": "kifferbibel-tb"
   }
  },
  "koenige": {
@@ -847,15 +883,15 @@
  },
  "spanien": {
   "E-Book": {
-   "preis": "9,99",
+   "preis": "12,99",
    "sku": "spanien-ebook"
   },
   "Hardcover": {
-   "preis": "30,99",
+   "preis": "34,99",
    "sku": "spanien-hc"
   },
   "Taschenbuch": {
-   "preis": "22,99",
+   "preis": "24,99",
    "sku": "spanien-tb"
   }
  },
@@ -951,19 +987,23 @@
   "Hardcover": {
    "preis": "27,99",
    "sku": "tuer-hc"
+  },
+  "Taschenbuch": {
+   "preis": "21,99",
+   "sku": "tuer-tb"
   }
  },
  "tuerkei": {
   "E-Book": {
-   "preis": "9,99",
+   "preis": "12,99",
    "sku": "tuerkei-ebook"
   },
   "Hardcover": {
-   "preis": "30,99",
+   "preis": "34,99",
    "sku": "tuerkei-hc"
   },
   "Taschenbuch": {
-   "preis": "22,99",
+   "preis": "24,99",
    "sku": "tuerkei-tb"
   }
  },

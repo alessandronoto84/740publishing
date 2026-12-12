@@ -615,8 +615,8 @@ RELEASES[:0]=[('2026-11-29','mindset','E-Book','9783565909773'),('2026-11-29','m
 NEUE_TITEL|={'mindset'}
 
 # ---- 06.12.2026: Die Kifferbibel + Reiseführer-Bände 9–14 (Metadaten.html je Buchordner, Stand 06.12.2026) ----
-# Die Reiseführer sind seit 12.12.2026 im eigenen Shop (Kaufknopf kommt aus shop.json). Die Kifferbibel ist noch nicht
-# erschienen: alle Formate ohne ISBN/Link -> „bald verfügbar“, siehe NOCH_NICHT_ERSCHIENEN unten.
+# Die Reiseführer sind seit 12.12.2026 im eigenen Shop (Kaufknopf kommt aus shop.json). Die Kifferbibel
+# ist seit 12.12.2026 ebenfalls im eigenen Shop (Freigabe Sandro).
 _NEU_0612=[
  ('kifferbibel','Die Kifferbibel','Alessandro Noto',S,None,None,None,'kifferbibel'),
  ('indonesien','Die verborgene Seite von Indonesien','Mika Solberg',T,None,None,None,'indonesien'),
@@ -641,7 +641,7 @@ BLURB.update({
  'griechenland':'Griechenland ist viel mehr als Akropolis und Santorini: 30 Geheimtipps abseits der Touristenpfade, von der Vikos-Schlucht und Zagori über die Prespa-Seen, das Pilion und die Mani bis Folegandros, Nisyros, Karpathos und Kreta. Mit Anreise, Fähren, Kosten (Stand 2026) und Reiserouten. Band 13 der Reihe „Die verborgene Seite der Welt“.',
  'deutschland':'Deutschland ist viel mehr als Neuschwanstein und Kölner Dom: 30 Geheimtipps abseits der Touristenpfade, von den Halligen und Hiddensee über Pücklers Parks, das Zittauer Gebirge und die Rhön bis zur Pfalz, der Wutachschlucht und dem Allgäu. Mit Anreise, Deutschlandticket, Kosten (Stand 2026) und Reiserouten. Band 14 der Reihe „Die verborgene Seite der Welt“.',
 })
-RELEASES[:0]=[('2026-12-06',_k,_f,'') for _k,*_r in _NEU_0612 for _f in ('E-Book','Taschenbuch','Hardcover')]
+RELEASES[:0]=[('2026-12-12' if _k=='kifferbibel' else '2026-12-06',_k,_f,'') for _k,*_r in _NEU_0612 for _f in ('E-Book','Taschenbuch','Hardcover')]
 NEUE_TITEL|={x[0] for x in _NEU_0612}
-# Dateien liegen vor, Titel ist aber noch nicht erschienen: katalog_bauen.py (740-shop) stellt ihn nie in den Shop.
-NOCH_NICHT_ERSCHIENEN={'kifferbibel'}
+# Hier Schlüssel eintragen, wenn Dateien vorliegen, der Titel aber noch nicht erschienen ist: katalog_bauen.py (740-shop) stellt ihn dann nie in den Shop.
+NOCH_NICHT_ERSCHIENEN=set()
