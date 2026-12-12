@@ -53,6 +53,22 @@
     "seit": "2026-12-06",
     "preis": "54,99"
    }
+  },
+  "k-astrologie": {
+   "Taschenbuch": {
+    "isbn": "9783567084294",
+    "plattform": "Tredition",
+    "status": "in Prüfung",
+    "seit": "2026-12-12",
+    "preis": "32,99"
+   },
+   "Hardcover": {
+    "isbn": "9783567084300",
+    "plattform": "Tredition",
+    "status": "in Prüfung",
+    "seit": "2026-12-12",
+    "preis": "42,99"
+   }
   }
  },
  "en": {},

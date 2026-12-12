@@ -323,11 +323,11 @@
    "sku": "k-astrologie-ebook"
   },
   "Hardcover": {
-   "preis": "32,99",
+   "preis": "42,99",
    "sku": "k-astrologie-hc"
   },
   "Taschenbuch": {
-   "preis": "24,99",
+   "preis": "32,99",
    "sku": "k-astrologie-tb"
   }
  },
