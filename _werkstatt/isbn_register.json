@@ -101,6 +101,24 @@
     "seit": "2026-12-12",
     "preis": "44,99"
    }
+  },
+  "kifferbibel": {
+   "E-Book": {
+    "isbn": "9783696987572",
+    "plattform": "tolino media",
+    "status": "in Prüfung",
+    "seit": "2026-12-12",
+    "preis": "19,99"
+   }
+  },
+  "schwarzes-wasser": {
+   "E-Book": {
+    "isbn": "9783696987640",
+    "plattform": "tolino media",
+    "status": "in Prüfung",
+    "seit": "2026-12-12",
+    "preis": "4,49"
+   }
   }
  },
  "en": {},
