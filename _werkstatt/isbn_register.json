@@ -85,6 +85,22 @@
     "seit": "2026-12-12",
     "preis": "37,99"
    }
+  },
+  "k-rap": {
+   "Taschenbuch": {
+    "isbn": "9783567097553",
+    "plattform": "Tredition",
+    "status": "in Prüfung",
+    "seit": "2026-12-12",
+    "preis": "34,99"
+   },
+   "Hardcover": {
+    "isbn": "9783567097560",
+    "plattform": "Tredition",
+    "status": "in Prüfung",
+    "seit": "2026-12-12",
+    "preis": "44,99"
+   }
   }
  },
  "en": {},
