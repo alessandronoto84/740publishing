@@ -18,7 +18,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://740publishing.de/logo.png">
 <link rel="icon" href="logo-small.png">
-<link rel="stylesheet" href="style.css?v=1797033600">
+<link rel="stylesheet" href="style.css?v=1797120000">
 <script type="application/ld+json">{{LD}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"740 Publishing","url":"https://740publishing.de/","logo":"https://740publishing.de/logo.png","email":"info@740publishing.de","address":{"@type":"PostalAddress","streetAddress":"Burgstraße 12","postalCode":"49808","addressLocality":"Lingen (Ems)","addressCountry":"DE"}}</script>
 </head>
@@ -56,7 +56,7 @@
           <p class="eyebrow">Alle {{COUNT}} Bücher</p>
           <h2 class="sech" id="kat-h">Welche Bücher suchst du?</h2>
         </div>
-        <div class="katnav" hidden><button type="button" class="kpfeil" data-d="-1" aria-label="Vorherige Kategorien">←</button><button type="button" class="kpfeil" data-d="1" aria-label="Weitere Kategorien">→</button></div>
+        <div class="katnav" hidden><button type="button" class="kpfeil" data-d="-1" aria-label="Vorherige Kategorien">←</button><button type="button" class="kpfeil kpause" data-aus="Karussell anhalten" data-an="Karussell drehen lassen" aria-label="Karussell anhalten" hidden></button><button type="button" class="kpfeil" data-d="1" aria-label="Weitere Kategorien">→</button></div>
       </div>
       <hr class="rule">
       <ul class="kats" id="kats" aria-label="Kategorien">{{KATEGORIEN}}</ul>
@@ -215,11 +215,50 @@
   window.addEventListener('hashchange',function(){route(false);});
   box.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="#"]'); if(a&&a.getAttribute('href')===location.hash){ev.preventDefault();route(false);}});
   route(true);
-  // Pfeile des Karussells (nur wenn es etwas zu blättern gibt)
-  var nav=box.querySelector('.katnav'), pf=[].slice.call(nav.querySelectorAll('button'));
-  function pfeile(){var max=kats.scrollWidth-kats.clientWidth; nav.hidden=max<8; pf[0].disabled=kats.scrollLeft<8; pf[1].disabled=kats.scrollLeft>max-8;}
-  pf.forEach(function(b){b.addEventListener('click',function(){kats.scrollBy({left:b.getAttribute('data-d')*kats.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});});
-  kats.addEventListener('scroll',pfeile,{passive:true}); window.addEventListener('resize',pfeile); pfeile();
+  // 3D-Karussell: Die Kategorien stehen im Kreis und drehen sich langsam. Ziehen/Wischen, Pfeile oder Klick holen eine nach vorn,
+  // ein Klick auf die vordere öffnet sie. Ohne JavaScript bleibt es eine einfache Reihe zum Blättern.
+  var nav=box.querySelector('.katnav'), pf=[].slice.call(nav.querySelectorAll('[data-d]')), pause=nav.querySelector('.kpause'), li=[].slice.call(kats.children), N=li.length,
+      ruhig=matchMedia('(prefers-reduced-motion: reduce)').matches, pos=0, ziel=0, frei=0, aus=ruhig, maus=false, sicht=true, zug=null, gezogen=false, roh=0, zuletzt=0, laeuft=false;
+  kats.classList.add('ring'); kats.parentNode.insertBefore(nav,kats.nextSibling); nav.hidden=false; pause.hidden=ruhig;
+  function weg(i,p){var d=((i-p)%N+N)%N; return d>N/2?d-N:d;}
+  function malen(){
+    var b=kats.clientWidth, k=li[0].offsetWidth, rx=Math.max(k*.95,Math.min(480,(b-k*.7)/2)), rz=420, P=1150;
+    li.forEach(function(el,i){
+      var d=weg(i,pos), a=d/N*2*Math.PI, z=(Math.cos(a)-1)*rz, s=P/(P-z), tief=(1-Math.cos(a))/2;
+      el.style.transform='translate(-50%,0) translate('+(Math.sin(a)*rx*s*1.12).toFixed(1)+'px,'+(-tief*128).toFixed(1)+'px) scale('+s.toFixed(4)+') perspective(900px) rotateY('+(Math.sin(a)*38).toFixed(2)+'deg)';
+      el.style.zIndex=Math.round(100-tief*99); el.style.setProperty('--dunkel',(tief*.68).toFixed(3)); el.classList.toggle('vorn',Math.abs(d)<.5);
+    });
+  }
+  function dreht(){return !aus&&!maus&&!zug&&sicht&&!cat&&!q.value&&!document.hidden;}
+  function schritt(t){
+    var dt=Math.min(50,t-(zuletzt||t)); zuletzt=t;
+    if(zug) pos=ziel;
+    else if(dreht()&&t>frei) {pos+=dt*.00022; ziel=pos;}
+    else {if(!dreht()||t<=frei){if(Math.abs(ziel-Math.round(ziel))>.001) ziel=Math.round(ziel);} pos+=(ziel-pos)*(ruhig?1:1-Math.exp(-dt/130)); if(Math.abs(ziel-pos)<.001) pos=ziel;}
+    malen();
+    if(zug||dreht()||pos!==ziel) requestAnimationFrame(schritt); else laeuft=false;
+  }
+  function los(){if(!laeuft){laeuft=true;zuletzt=0;requestAnimationFrame(schritt);}}
+  function hin(i){ziel=Math.round(pos+weg(i,pos)); frei=performance.now()+6000; los();}
+  function knopf(){pause.classList.toggle('steht',aus); pause.setAttribute('aria-label',pause.getAttribute(aus?'data-an':'data-aus'));}
+  pf.forEach(function(b){b.addEventListener('click',function(){ziel=Math.round(ziel)+ +b.getAttribute('data-d'); frei=performance.now()+6000; los();});});
+  pause.addEventListener('click',function(){aus=!aus; frei=0; knopf(); los();}); knopf();
+  kats.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'){maus=true;ziel=pos;}}); kats.addEventListener('pointerleave',function(){maus=false;los();});
+  kats.addEventListener('dragstart',function(e){e.preventDefault();});
+  kats.addEventListener('pointerdown',function(e){if(e.button) return; gezogen=false; roh=pos; zug={x:e.clientX,id:e.pointerId}; ziel=pos; los();});
+  window.addEventListener('pointermove',function(e){if(!zug||e.pointerId!==zug.id) return; var dx=e.clientX-zug.x; if(Math.abs(dx)>6) gezogen=true; if(gezogen) ziel=roh-dx/(li[0].offsetWidth*1.05);});
+  function ende(e){if(!zug||e.pointerId!==zug.id) return; var r=ziel-roh; zug=null; ziel=gezogen?Math.round(ziel+(Math.abs(r)>.15&&Math.abs(r)<.5?(r>0?.35:-.35):0)):Math.round(ziel); frei=performance.now()+6000; los();}
+  window.addEventListener('pointerup',ende); window.addEventListener('pointercancel',ende);
+  kats.addEventListener('click',function(e){
+    var el=e.target.closest('li'); if(!el) return; var i=li.indexOf(el);
+    if(gezogen){e.preventDefault();e.stopPropagation();gezogen=false;return;}
+    if(e.detail&&!e.metaKey&&!e.ctrlKey&&Math.abs(weg(i,pos))>.6){e.preventDefault();e.stopPropagation();hin(i);}
+  });
+  kats.addEventListener('focusin',function(e){if(e.target.matches(':focus-visible')) hin(li.indexOf(e.target.closest('li')));});
+  function gewaehlt(){var i=li.findIndex(function(el){return el.firstElementChild.hasAttribute('aria-current');}); if(i>-1) hin(i); else los();}
+  window.addEventListener('hashchange',gewaehlt); q.addEventListener('input',los); document.addEventListener('visibilitychange',los); window.addEventListener('resize',malen);
+  if('IntersectionObserver' in window) new IntersectionObserver(function(x){sicht=x[0].isIntersecting;los();}).observe(kats);
+  malen(); gewaehlt();
 })();
 (function(){
   var dlg=document.getElementById('player'), v=document.getElementById('pl-video'), ttl=document.getElementById('pl-title');

@@ -190,14 +190,15 @@ def new_pending(k):
     """Formate mit ISBN, aber noch ohne live Shopseite: [(Format, ISBN)]"""
     return [(f,i) for f,(i,u) in NEW_ED.get(k,{}).items() if i and not u]
 # ---- Reihen laut epubli-Metadaten (06.11.2026) ----
+# Bandnummer None: gehört zur Reihe, im Buch selbst steht aber keine Bandnummer
 SERIES_OF={
  'k-thailand':('Die verborgene Seite der Welt',1),'vietnam':('Die verborgene Seite der Welt',2),'japan':('Die verborgene Seite der Welt',3),
  'china':('Die verborgene Seite der Welt',4),'mexiko':('Die verborgene Seite der Welt',5),'kolumbien':('Die verborgene Seite der Welt',6),
  'ecuador':('Die verborgene Seite der Welt',7),'peru':('Die verborgene Seite der Welt',8),
  'k-kaffee':('Die verborgene Seite der Kulinarik',1),'bier':('Die verborgene Seite der Kulinarik',2),
  'fussball':('Die dunkle Seite des Sports',1),
- 'karma':('KARMA · GLÜCK · ORDNUNG · PECH',1),'glueck':('KARMA · GLÜCK · ORDNUNG · PECH',2),
- 'ordnung':('KARMA · GLÜCK · ORDNUNG · PECH',3),'pech':('KARMA · GLÜCK · ORDNUNG · PECH',4),
+ 'karma':('Konstanze-Frey-Reihe',1),'glueck':('Konstanze-Frey-Reihe',2),
+ 'ordnung':('Konstanze-Frey-Reihe',3),'pech':('Konstanze-Frey-Reihe',4),'katastrophe':('Konstanze-Frey-Reihe',None),
 }
 # ---- Laufband „Beliebt bei unseren Lesern“ (Startseite oben) ----
 # Es gibt im Repo KEINE Verkaufszahlen. Deshalb heißt das Band nicht „Bestseller“, sondern „Beliebt bei unseren Lesern“,
@@ -447,7 +448,7 @@ NEW_ED.setdefault('kompass',{})['Taschenbuch A5']=('9783565891351','')   # erste
 NEW_ED.setdefault('kippt',{})['Hardcover']=('9783565879960','')
 NEW_ED.setdefault('jenseits',{})['E-Book']=('9783565857227','')          # E-Book veröffentlicht 07.11.2026
 SERIES_OF.update({'grenzen':('Spiritualität im wirklichen Leben',1),'notfall':('Spiritualität im wirklichen Leben',2),
-                  'kompass':('Spiritualität im wirklichen Leben',3)})
+                  'kompass':('Spiritualität im wirklichen Leben',3),'spiritualitaet':('Spiritualität im wirklichen Leben',None)})
 PRICE.update({'9783565892624':'23,99','9783565892648':'32,99','9783565892532':'22,99','9783565892587':'29,99',
               '9783565892617':'11,99','9783565891733':'24,99','9783565891757':'31,99','9783565891788':'12,99'})
 BLURB.update({

@@ -66,7 +66,7 @@ for b in books:
     ld={"@context":"https://schema.org","@graph":[
       {"@type":"Book","@id":url+"#book","name":b['t'],"url":url,"image":img,"description":b['b'] or None,"author":{"@type":"Person","name":b['a']},"publisher":{"@type":"Organization","name":"740 Publishing","url":BASE},"inLanguage":"de","genre":g,
        "workExample":[{"@type":"Book","isbn":x['isbn'],"bookFormat":"https://schema.org/"+("EBook" if x['f']=='E-Book' else "Hardcover" if x['f']=='Hardcover' else "Paperback"),**({"offers":{"@type":"Offer","price":x['price'].replace(',','.'),"priceCurrency":"EUR"}} if x['price'] else {})} for x in b['eds'] if x['isbn']],
-       **({"isPartOf":{"@type":"BookSeries","name":SERIES_OF[b['k']][0]},"position":SERIES_OF[b['k']][1]} if b['k'] in SERIES_OF else {}),
+       **({"isPartOf":{"@type":"BookSeries","name":SERIES_OF[b['k']][0]},**({"position":SERIES_OF[b['k']][1]} if SERIES_OF[b['k']][1] else {})} if b['k'] in SERIES_OF else {}),
        "offers":[{"@type":"Offer","url":u,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":s},**({"price":x['price'].replace(',','.'),"priceCurrency":"EUR"} if x['price'] else {})} for x in b['eds'] for s,u in x['links']]},
       {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"740 Publishing","item":BASE},{"@type":"ListItem","position":2,"name":THEMA_VON.get(b['k'],('',b['c']))[1],"item":BASE+"#katalog"},{"@type":"ListItem","position":3,"name":b['t'],"item":url}]}]}
     ld["@graph"][0]={k:v for k,v in ld["@graph"][0].items() if v is not None}
@@ -91,7 +91,7 @@ for b in books:
     <h1>{e(b["t"])}</h1>
     {f'<p class="bp-kw">{e(kw)}</p>' if kw else ''}
     <p class="bp-author">von {e(b["a"])}</p>
-    {f'<p class="bp-series">Reihe: {e(ser[0])} · Band {ser[1]}</p>' if ser else ''}
+    {f'<p class="bp-series">Reihe: {e(ser[0])}{f" · Band {ser[1]}" if ser[1] else ""}</p>' if ser else ''}
     <hr class="rule">
     {f'<p class="bp-blurb">{e(b["b"])}</p>' if b['b'] else ''}
     {'' if b['ret'] else badges(b['k'])}

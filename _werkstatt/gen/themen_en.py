@@ -15,7 +15,7 @@ THEMEN_EN=[
 ]
 SERIES_EN=[
  ('The Hidden Side of the World',['usa','italy','spain','greece','turkey','canada','brazil','indonesia','thailand','vietnam','japan','china','mexico','colombia','ecuador','peru']),
- ('KARMA · LUCK · ORDER · BAD LUCK',['karma','luck','order','bad-luck']),
+ ('The Konstanze Frey Series',['karma','luck','order','bad-luck','catastrophe']),
  ('The Project Series by Victor Cross',['superhuman','power-woman','optimized']),
 ]
 _a=[k for *_,ks in THEMEN_EN for k in ks]; _d={x[0] for x in EN}

@@ -4,7 +4,7 @@
 import html, json, sys, os
 S=sys.argv[1]
 BASE='https://740publishing.de/'
-CSSV='1797060000'
+CSSV='1797120000'
 SHOP='https://shop.740publishing.de/kaufen/'
 e=html.escape
 from english_data import *
@@ -90,7 +90,7 @@ page=f'''<!doctype html>
   <section class="catalog" id="katalog" aria-labelledby="kat-h"><div class="sec wrap">
     <div class="kathead">
       <div><p class="eyebrow">All {len(EN)} books</p><h2 class="sech" id="kat-h">What would you like to read?</h2></div>
-      <div class="katnav" hidden><button type="button" class="kpfeil" data-d="-1" aria-label="Previous categories">←</button><button type="button" class="kpfeil" data-d="1" aria-label="More categories">→</button></div>
+      <div class="katnav" hidden><button type="button" class="kpfeil" data-d="-1" aria-label="Previous categories">←</button><button type="button" class="kpfeil kpause" data-aus="Pause the carousel" data-an="Play the carousel" aria-label="Pause the carousel" hidden></button><button type="button" class="kpfeil" data-d="1" aria-label="More categories">→</button></div>
     </div>
     <hr class="rule">
     <ul class="kats" id="kats" aria-label="Categories">{shelf}</ul>
