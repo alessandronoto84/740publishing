@@ -83,7 +83,7 @@ owner = _o.group(1) if _o else ''
 en = open(f'{SITE}/en/index.html', encoding='utf-8').read()
 en_main = en[en.find('<main'):]
 en_titles = [txt(t) for t in re.findall(r'<article class="mini enbook"[^>]*>.*?<h3[^>]*>(.*?)</h3>', en_main, re.S)]
-soon = len(re.findall(r'Coming soon on Google Play Books', en_main))
+en_gp = len(re.findall(r'<a class="buy sm" href="https://play\.google\.com/', en_main))
 en_count = len(en_titles)
 
 # ---------- Kategorien ----------
@@ -141,9 +141,7 @@ F('preis', 'Was kostet ein Buch?',
 if en_count:
     F('englisch', 'Gibt es englische Ausgaben?',
       f'Ja. {en_count} ausgewählte Titel gibt es als „English Editions“ übersetzt ins Englische, als E-Book. ' +
-      ('Sie sind bei Google Play Books erhältlich.' if not soon else
-       f'{en_count - soon} davon sind bei Google Play Books erhältlich, die übrigen {soon} folgen bald.' if soon < en_count else
-       'Sie wurden bei Google Play Books eingereicht und sind dort bald erhältlich („coming soon“).') +
+      f'Du kannst sie direkt beim Verlag kaufen und gleich nach der Zahlung herunterladen. {en_gp} davon gibt es auch bei Google Play Books.' +
       '\nAusgaben: ' + ', '.join(en_titles) + '.',
       ['englisch', 'english', 'englische', 'englischer', 'übersetzung', 'übersetzt', 'translation', 'google play', 'play books', 'ausland', 'in english', 'edition', 'editions'],
       [{'t': 'English Editions', 'h': 'en/'}], ['Welche Bücher gibt es?', 'Kontakt'])
@@ -224,13 +222,13 @@ kb = {
 }
 # ---------- Englische Wissensbasis (aus en/index.html) ----------
 en_books = []
-for sec_id, sec_name, body in re.findall(r'<section class="catsec" id="(\w+)"><h2 class="sech">(.*?) <span>.*?</h2>(.*?)</section>', en_main, re.S):
+for sec_id, sec_name, body in re.findall(r'<section class="catsec" id="kat-([\w-]+)"[^>]*><h2 class="sech"[^>]*>(.*?) <span>.*?</h2>(.*?)</section>', en_main, re.S):
     for aid, art in re.findall(r'<article class="mini enbook" id="([\w-]+)">(.*?)</article>', body, re.S):
-        gp = re.search(r'href="(https://play\.google\.com/[^"]+)"', art)
+        pr = re.search(r'<p class="ab">(.*?)</p>', art)
         en_books.append({
-            't': one(r'<h3>(.*?)</h3>', art), 'sub': one(r'<p class="ensub">(.*?)</p>', art), 'a': one(r'<p class="author">(.*?)</p>', art),
+            't': one(r'<h3[^>]*>(.*?)</h3>', art), 'sub': one(r'<p class="ensub">(.*?)</p>', art), 'a': one(r'<p class="author">(.*?)</p>', art),
             'g': txt(sec_name), 'c': txt(sec_name), 'd': one(r'<p class="mblurb">(.*?)</p>', art),
-            'f': ['E-book' + ('' if gp else ' (coming soon on Google Play Books)')], 'u': f'en/#{aid}',
+            'f': ['E-book' + (f' {pr.group(1)}' if pr else '')], 'u': f'en/#{aid}',
         })
 en_lead = one(r'<p class="enlead">(.*?)</p>', en_main)
 en_cats = []
@@ -243,8 +241,11 @@ en_authors = []
 for b in en_books:
     if b['a'] not in en_authors:
         en_authors.append(b['a'])
-EN_KAT = {'Novels': ['novel', 'novels', 'fiction', 'story', 'stories', 'romance'], 'Nonfiction': ['nonfiction', 'non fiction', 'self help', 'guide', 'guides', 'nonfiction books']}
-en_contact = [{'t': 'Send email', 'h': f'mailto:{mail}'}, {'t': 'Legal notice (German)', 'h': 'impressum.html'}]
+EN_KAT = {'Travel Guides': ['travel', 'travel guide', 'travel guides', 'countries', 'trip', 'vacation', 'holiday'], 'Novels': ['novel', 'novels', 'fiction', 'story', 'stories', 'romance'],
+          'Thrillers & Mysteries': ['thriller', 'thrillers', 'mystery', 'mysteries', 'crime', 'suspense'], 'Fantasy & Science Fiction': ['fantasy', 'adventure', 'science fiction', 'sci fi'], 'Handbooks': ['handbook', 'handbooks', 'reference', 'guide', 'guides'],
+          'Psychology & Life': ['psychology', 'self help', 'relationships', 'nonfiction', 'non fiction'], 'Spirituality': ['spirituality', 'spiritual', 'esoteric'],
+          'Fitness & Body': ['fitness', 'training', 'workout', 'body'], 'Society & Culture': ['society', 'culture', 'politics'], 'Food & Drink': ['food', 'drink', 'food and drink']}
+en_contact = [{'t': 'Send email', 'h': f'mailto:{mail}'}, {'t': 'Legal notice', 'h': 'en/legal-notice.html'}]
 en_faq = []
 def E(id, q, a, k, links=None, nxt=None, b=None):
     e = {'id': id, 'q': q, 'a': a, 'k': k}
@@ -257,11 +258,12 @@ E('books', 'Which books are available in English?',
   ['books', 'book', 'english books', 'titles', 'catalogue', 'catalog', 'list', 'all books', 'english editions', 'editions', 'available', 'program'],
   [{'t': 'English Editions', 'h': 'en/'}], en_cats + ['Where can I buy them?'])
 E('buy', 'Where can I buy them?',
-  en_lead + ('\nAs soon as a title is live, a buy button appears on the English Editions page.' if soon else ''),
-  ['buy', 'purchase', 'order', 'where', 'google play', 'play books', 'available', 'when', 'release', 'coming soon', 'store', 'shop', 'amazon', 'kindle', 'price', 'cost'],
+  'Directly from us: every English edition has a “Buy direct” button with its price on the English Editions page. You pay with the methods shown at checkout and can download the EPUB right away.\n' +
+  f'{en_gp} of {len(en_books)} titles are also available on Google Play Books. We sell directly {one(r"You can buy directly from us (.*?)[.]", en_main)}. In other countries, please use Google Play Books where available.',
+  ['buy', 'purchase', 'order', 'where', 'google play', 'play books', 'available', 'when', 'release', 'store', 'shop', 'pay', 'payment', 'download', 'amazon', 'kindle', 'price', 'cost'],
   [{'t': 'English Editions', 'h': 'en/'}], ['Which books are available in English?', 'Is there a print edition?'])
 E('formats', 'Is there a print edition?',
-  'The English editions are e-books. ' + ('They have been submitted to Google Play Books and will be available there soon. ' if soon else '') + 'The German originals are published as e-book and in print and are sold as e-books directly by the publisher (see the German website).',
+  'The English editions are e-books. ' + 'You get an EPUB file without copy protection. It works on most e-readers and reading apps, and on Kindle via “Send to Kindle”. There is no English print edition yet. The German originals are available as e-books and in print on the German website.',
   ['print', 'paperback', 'hardcover', 'printed', 'ebook', 'e book', 'e-book', 'format', 'formats', 'german', 'original', 'deutsch'],
   [{'t': 'German website', 'h': 'index.html'}], ['Where can I buy them?', 'Contact'])
 E('authors', 'Which authors are there?',
@@ -275,8 +277,8 @@ E('press', 'Review copies', f'Do you write about books, run a book blog or a Boo
   [{'t': 'Request a copy', 'h': f'mailto:{mail}?subject=Review%20copy'}], ['Contact'])
 E('publisher', 'Who is 740 Publishing?', f'740 Publishing is an independent publisher from Lingen (Ems), Germany. ' + (en_lead.split('.')[0] + '.' if en_lead else ''),
   ['publisher', 'who are you', 'about', 'company', 'lingen', 'germany', 'independent', '740'], [{'t': 'German website', 'h': 'index.html'}], ['Which books are available in English?', 'Contact'])
-E('legal', 'Legal notice and privacy', 'The legal notice (Impressum) and the privacy policy are available in German.',
-  ['legal', 'legal notice', 'imprint', 'impressum', 'privacy', 'gdpr', 'owner'], [{'t': 'Legal notice', 'h': 'impressum.html'}, {'t': 'Privacy', 'h': 'datenschutz.html'}], ['Contact'])
+E('legal', 'Legal notice and privacy', 'You will find our legal notice, privacy policy, terms and conditions and withdrawal information here.',
+  ['legal', 'legal notice', 'imprint', 'impressum', 'privacy', 'gdpr', 'owner', 'terms', 'withdraw', 'withdrawal', 'refund', 'return', 'cancel'], [{'t': 'Legal notice', 'h': 'en/legal-notice.html'}, {'t': 'Privacy', 'h': 'en/privacy.html'}, {'t': 'Terms', 'h': 'en/terms.html'}, {'t': 'Withdrawal information', 'h': 'en/withdrawal.html'}], ['Contact'])
 E('bot', 'Who are you?', 'I am an automated assistant. I run only in your browser, use no cookies and do not store or send what you type. I only answer with information from this website and I am not a consultant.',
   ['who are you', 'bot', 'chatbot', 'assistant', 'ai', 'human', 'stored', 'cookies'], None, ['Which books are available in English?', 'Contact'])
 E('thanks', 'Thanks', 'You are welcome! Feel free to ask more.', ['thanks', 'thank', 'great', 'perfect', 'bye'])

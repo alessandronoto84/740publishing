@@ -1,0 +1,290 @@
+{
+ "addiction": {
+  "preis": "9.49",
+  "sku": "en-addiction-ebook"
+ },
+ "ai": {
+  "preis": "9.49",
+  "sku": "en-ai-ebook"
+ },
+ "astrology": {
+  "preis": "9.49",
+  "sku": "en-astrology-ebook"
+ },
+ "aurora": {
+  "preis": "9.49",
+  "sku": "en-aurora-ebook"
+ },
+ "back-to-life": {
+  "preis": "5.99",
+  "sku": "en-back-to-life-ebook"
+ },
+ "bad-luck": {
+  "preis": "6.49",
+  "sku": "en-bad-luck-ebook"
+ },
+ "beauty": {
+  "preis": "6.49",
+  "sku": "en-beauty-ebook"
+ },
+ "beer": {
+  "preis": "8.99",
+  "sku": "en-beer-ebook"
+ },
+ "beyond-sky": {
+  "preis": "9.49",
+  "sku": "en-beyond-sky-ebook"
+ },
+ "black-water": {
+  "preis": "9.49",
+  "sku": "en-black-water-ebook"
+ },
+ "blood-asphalt": {
+  "preis": "6.99",
+  "sku": "en-blood-asphalt-ebook"
+ },
+ "body-cult": {
+  "preis": "9.49",
+  "sku": "en-body-cult-ebook"
+ },
+ "brazil": {
+  "preis": "12.99",
+  "sku": "en-brazil-ebook"
+ },
+ "canada": {
+  "preis": "12.99",
+  "sku": "en-canada-ebook"
+ },
+ "catastrophe": {
+  "preis": "5.99",
+  "sku": "en-catastrophe-ebook"
+ },
+ "china": {
+  "preis": "9.49",
+  "sku": "en-china-ebook"
+ },
+ "coffee": {
+  "preis": "9.49",
+  "sku": "en-coffee-ebook"
+ },
+ "colombia": {
+  "preis": "9.49",
+  "sku": "en-colombia-ebook"
+ },
+ "crown": {
+  "preis": "8.99",
+  "sku": "en-crown-ebook"
+ },
+ "delegation": {
+  "preis": "4.79",
+  "sku": "en-delegation-ebook"
+ },
+ "digital-exhaustion": {
+  "preis": "9.49",
+  "sku": "en-digital-exhaustion-ebook"
+ },
+ "door": {
+  "preis": "5.99",
+  "sku": "en-door-ebook"
+ },
+ "drugs": {
+  "preis": "14.49",
+  "sku": "en-drugs-ebook"
+ },
+ "ecuador": {
+  "preis": "9.49",
+  "sku": "en-ecuador-ebook"
+ },
+ "emigrate": {
+  "preis": "9.49",
+  "sku": "en-emigrate-ebook"
+ },
+ "fitness": {
+  "preis": "8.99",
+  "sku": "en-fitness-ebook"
+ },
+ "game": {
+  "preis": "7.49",
+  "sku": "en-game-ebook"
+ },
+ "gardeners": {
+  "preis": "9.49",
+  "sku": "en-gardeners-ebook"
+ },
+ "gardening": {
+  "preis": "9.49",
+  "sku": "en-gardening-ebook"
+ },
+ "gen-algorithm": {
+  "preis": "9.49",
+  "sku": "en-gen-algorithm-ebook"
+ },
+ "greece": {
+  "preis": "12.99",
+  "sku": "en-greece-ebook"
+ },
+ "grown-up": {
+  "preis": "9.49",
+  "sku": "en-grown-up-ebook"
+ },
+ "gta": {
+  "preis": "15.99",
+  "sku": "en-gta-ebook"
+ },
+ "hidden-within": {
+  "preis": "9.49",
+  "sku": "en-hidden-within-ebook"
+ },
+ "human": {
+  "preis": "8.99",
+  "sku": "en-human-ebook"
+ },
+ "indonesia": {
+  "preis": "12.99",
+  "sku": "en-indonesia-ebook"
+ },
+ "invisibility": {
+  "preis": "9.49",
+  "sku": "en-invisibility-ebook"
+ },
+ "italy": {
+  "preis": "12.99",
+  "sku": "en-italy-ebook"
+ },
+ "jabari": {
+  "preis": "9.49",
+  "sku": "en-jabari-ebook"
+ },
+ "japan": {
+  "preis": "9.49",
+  "sku": "en-japan-ebook"
+ },
+ "karma": {
+  "preis": "6.49",
+  "sku": "en-karma-ebook"
+ },
+ "kings": {
+  "preis": "9.49",
+  "sku": "en-kings-ebook"
+ },
+ "light-shadow": {
+  "preis": "9.49",
+  "sku": "en-light-shadow-ebook"
+ },
+ "lingering-doubt": {
+  "preis": "7.49",
+  "sku": "en-lingering-doubt-ebook"
+ },
+ "love": {
+  "preis": "5.49",
+  "sku": "en-love-ebook"
+ },
+ "luck": {
+  "preis": "6.49",
+  "sku": "en-luck-ebook"
+ },
+ "manuscript": {
+  "preis": "9.49",
+  "sku": "en-manuscript-ebook"
+ },
+ "maps": {
+  "preis": "9.49",
+  "sku": "en-maps-ebook"
+ },
+ "mexico": {
+  "preis": "9.49",
+  "sku": "en-mexico-ebook"
+ },
+ "nomen": {
+  "preis": "9.49",
+  "sku": "en-nomen-ebook"
+ },
+ "optimized": {
+  "preis": "9.49",
+  "sku": "en-optimized-ebook"
+ },
+ "order": {
+  "preis": "6.49",
+  "sku": "en-order-ebook"
+ },
+ "peru": {
+  "preis": "9.49",
+  "sku": "en-peru-ebook"
+ },
+ "piercing": {
+  "preis": "18.99",
+  "sku": "en-piercing-ebook"
+ },
+ "power-woman": {
+  "preis": "9.49",
+  "sku": "en-power-woman-ebook"
+ },
+ "psych": {
+  "preis": "9.49",
+  "sku": "en-psych-ebook"
+ },
+ "rituals": {
+  "preis": "11.99",
+  "sku": "en-rituals-ebook"
+ },
+ "second-emilia": {
+  "preis": "9.49",
+  "sku": "en-second-emilia-ebook"
+ },
+ "see-nothing": {
+  "preis": "9.49",
+  "sku": "en-see-nothing-ebook"
+ },
+ "shamanism": {
+  "preis": "9.49",
+  "sku": "en-shamanism-ebook"
+ },
+ "sicily": {
+  "preis": "6.99",
+  "sku": "en-sicily-ebook"
+ },
+ "soccer": {
+  "preis": "9.49",
+  "sku": "en-soccer-ebook"
+ },
+ "spain": {
+  "preis": "12.99",
+  "sku": "en-spain-ebook"
+ },
+ "spirit": {
+  "preis": "9.49",
+  "sku": "en-spirit-ebook"
+ },
+ "superhuman": {
+  "preis": "9.49",
+  "sku": "en-superhuman-ebook"
+ },
+ "thailand": {
+  "preis": "9.49",
+  "sku": "en-thailand-ebook"
+ },
+ "theme-park": {
+  "preis": "9.49",
+  "sku": "en-theme-park-ebook"
+ },
+ "tolerance": {
+  "preis": "9.49",
+  "sku": "en-tolerance-ebook"
+ },
+ "turkey": {
+  "preis": "12.99",
+  "sku": "en-turkey-ebook"
+ },
+ "usa": {
+  "preis": "12.99",
+  "sku": "en-usa-ebook"
+ },
+ "vietnam": {
+  "preis": "9.49",
+  "sku": "en-vietnam-ebook"
+ },
+ "window": {
+  "preis": "6.99",
+  "sku": "en-window-ebook"
+ }
+}

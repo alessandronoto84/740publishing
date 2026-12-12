@@ -443,3 +443,5 @@ button.buy{font:inherit;cursor:pointer;background:transparent}
 .kat:focus-visible,.kpfeil:focus-visible,.zurueck:focus-visible,.als-cover .mini h3 a:focus-visible::after{outline:2px solid var(--gold2);outline-offset:3px}
 @media (max-width:560px){.kats{margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;gap:12px}.kats li{flex-basis:200px}.kat{padding:18px 12px 14px}.fan{width:170px;height:150px}.fan img{width:88px;height:132px;margin-left:-44px}.katnav{display:none}.katbar .btn{width:100%;text-align:center}.als-cover .minigrid{grid-template-columns:repeat(2,1fr);gap:22px 14px}}
 @media (prefers-reduced-motion:reduce){.kat,.fan img,.als-cover .mini .cover,.kpfeil{transition:none}}
+.enhint{margin:26px 0 0;max-width:80ch;font-size:.84rem;line-height:1.55;color:var(--muted)}
+.als-cover .mini .ensub{display:none}
