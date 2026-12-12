@@ -69,6 +69,22 @@
     "seit": "2026-12-12",
     "preis": "42,99"
    }
+  },
+  "selbstversorger": {
+   "Taschenbuch": {
+    "isbn": "9783567097539",
+    "plattform": "Tredition",
+    "status": "in Prüfung",
+    "seit": "2026-12-12",
+    "preis": "27,99"
+   },
+   "Hardcover": {
+    "isbn": "9783567097546",
+    "plattform": "Tredition",
+    "status": "in Prüfung",
+    "seit": "2026-12-12",
+    "preis": "37,99"
+   }
   }
  },
  "en": {},

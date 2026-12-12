@@ -823,11 +823,11 @@
    "sku": "selbstversorger-ebook"
   },
   "Hardcover": {
-   "preis": "27,99",
+   "preis": "37,99",
    "sku": "selbstversorger-hc"
   },
   "Taschenbuch": {
-   "preis": "19,99",
+   "preis": "27,99",
    "sku": "selbstversorger-tb"
   }
  },
