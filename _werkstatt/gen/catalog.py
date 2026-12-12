@@ -645,3 +645,9 @@ RELEASES[:0]=[('2026-12-12' if _k=='kifferbibel' else '2026-12-06',_k,_f,'') for
 NEUE_TITEL|={x[0] for x in _NEU_0612}
 # Hier Schlüssel eintragen, wenn Dateien vorliegen, der Titel aber noch nicht erschienen ist: katalog_bauen.py (740-shop) stellt ihn dann nie in den Shop.
 NOCH_NICHT_ERSCHIENEN=set()
+
+# ---- 12.12.2026: Der Schöpfer erschienen (Freigabe Sandro), direkt im eigenen Shop, Preise aus shop.json ----
+DEMNAECHST=[k for k in DEMNAECHST if k!='schoepfer']
+NEW_ED['schoepfer'].setdefault('Hardcover',('',''))
+RELEASES[:0]=[('2026-12-12','schoepfer',_f,'') for _f in ('E-Book','Taschenbuch','Hardcover')]
+NEUE_TITEL|={'schoepfer'}

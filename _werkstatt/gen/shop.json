@@ -839,6 +839,20 @@
    "sku": "schamanismus-tb"
   }
  },
+ "schoepfer": {
+  "E-Book": {
+   "preis": "11,99",
+   "sku": "schoepfer-ebook"
+  },
+  "Hardcover": {
+   "preis": "30,99",
+   "sku": "schoepfer-hc"
+  },
+  "Taschenbuch": {
+   "preis": "24,99",
+   "sku": "schoepfer-tb"
+  }
+ },
  "schwarzes-wasser": {
   "E-Book": {
    "preis": "4,49",
