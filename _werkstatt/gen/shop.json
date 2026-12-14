@@ -433,20 +433,6 @@
    "sku": "k-kifft-tb"
   }
  },
- "k-rap": {
-  "E-Book": {
-   "preis": "19,99",
-   "sku": "k-rap-ebook"
-  },
-  "Hardcover": {
-   "preis": "44,99",
-   "sku": "k-rap-hc"
-  },
-  "Taschenbuch": {
-   "preis": "34,99",
-   "sku": "k-rap-tb"
-  }
- },
  "k-schoenheit": {
   "E-Book": {
    "preis": "5,99",
