@@ -163,6 +163,15 @@ GPLAY['theme-park']='https://play.google.com/store/books/details?id=njMtEgAAQBAJ
 GPLAY['tolerance']='https://play.google.com/store/books/details?id=nmEtEgAAQBAJ'
 GPLAY['vietnam']='https://play.google.com/store/books/details?id=XgwtEgAAQBAJ'
 # Draft2Digital (Apple Books, Kobo, Barnes & Noble, Bibliotheken …): Universal Book Link je Titel, sobald live.
+# 19.12.2026: laut Partner Center (Verlagskonto) „Online bei Google Play“
+GPLAY['usa']='https://play.google.com/store/books/details?id=nPJBEgAAQBAJ'
+GPLAY['spain']='https://play.google.com/store/books/details?id=5eVBEgAAQBAJ'
+GPLAY['italy']='https://play.google.com/store/books/details?id=leNBEgAAQBAJ'
+GPLAY['lingering-doubt']='https://play.google.com/store/books/details?id=ITc9EgAAQBAJ'
+GPLAY['door']='https://play.google.com/store/books/details?id=Ezc9EgAAQBAJ'
+GPLAY['hidden-within']='https://play.google.com/store/books/details?id=0o05EgAAQBAJ'
+GPLAY['rituals']='https://play.google.com/store/books/details?id=z3A5EgAAQBAJ'
+GPLAY['gta']='https://play.google.com/store/books/details?id=Uh01EgAAQBAJ'
 # Universal Book Links aus dem D2D-Konto, Stand 19.12.2026 (nur Titel, deren books2read-Seite schon live ist; SHAMANISM folgt).
 D2D={'addiction':'https://books2read.com/u/zpDaJZ', 'astrology':'https://books2read.com/u/JKxEQe', 'bad-luck':'https://books2read.com/u/P16XKl', 'blood-asphalt':'https://books2read.com/u/WKjoO1', 'black-water':'https://books2read.com/u/gK96a6', 'crown':'https://books2read.com/u/5O2MA1', 'drugs':'https://books2read.com/u/neZWDe', 'karma':'https://books2read.com/u/AgkYYA', 'kings':'https://books2read.com/u/Or1aBW', 'luck':'https://books2read.com/u/P16K8Y', 'nomen':'https://books2read.com/u/dK56pO', 'order':'https://books2read.com/u/WKjdlW', 'aurora':'https://books2read.com/u/MG1xGv', 'psych':'https://books2read.com/u/GM8d7d', 'gardening':'https://books2read.com/u/XgBOD7', 'spirit':'https://books2read.com/u/DAXWJP', 'catastrophe':'https://books2read.com/u/YRBA6d', 'gardeners':'https://books2read.com/u/7kMgZg', 'manuscript':'https://books2read.com/u/5O2klw', 'piercing':'https://books2read.com/u/5O2JAp', 'second-emilia':'https://books2read.com/u/rgZXoz', 'see-nothing':'https://books2read.com/u/P16gqA', 'sicily':'https://books2read.com/u/K90OdE'}
 # Laufband oben auf en/: keine Verkaufszahlen vorhanden, daher KEIN „Bestseller“/„popular“,
