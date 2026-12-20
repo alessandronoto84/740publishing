@@ -1,5 +1,5 @@
 # Baut index.html (Startseite). Aufruf: python3 gen/build.py $S  (S/gen = dieser Ordner, S/site = Repo)
-import html, json, sys, re, datetime
+import html, json, os, sys, re, datetime
 S=sys.argv[1]
 # Bücher mit Buchtrailer (Bereich „Buchtrailer“). Kauf-Links kommen zentral aus catalog.editions(), die Linkliste hier ist nur Altbestand.
 books=[
@@ -28,6 +28,10 @@ e=html.escape
 def slug(t):
     t=t.lower().replace('ä','ae').replace('ö','oe').replace('ü','ue').replace('ß','ss'); return re.sub(r'[^a-z0-9]+','-',t).strip('-')
 def cv(cov): return f'covers/{cov[3:]}.jpg' if cov.startswith('../') else f'covers/cat/{cov}.jpg'
+# Kleine WebP-Fassung eines Covers für die Anzeige (gen/kleinbilder.py); fehlt sie, bleibt das JPG
+def klein(src):
+    z='covers/klein/'+src[7:-4].replace('/','-')+'.webp'
+    return z if os.path.exists(f'{S}/site/{z}') else src
 CD={x[0]:x for x in CAT}
 
 # ---- Buchtrailer (8 Bücher mit Video) ----
@@ -161,7 +165,7 @@ _r.Random(7).shuffle(_names)
 _cols=[]
 for _i in range(7):
     _c=[_names[(_i*6+_j)%len(_names)] for _j in range(6)]
-    _imgs=''.join(f'<img src="covers/wall/{n}.jpg" alt="" width="200" height="300" decoding="async">' for n in _c+_c)
+    _imgs=''.join(f'<img src="covers/wall/{n}.jpg" alt="" width="200" height="300" decoding="async">' for n in _c)  # zweite Hälfte der Endlosspalte hängt ein kurzes Skript in index_tpl.html an
     _cols.append(f'<div class="col c{_i}">{_imgs}</div>')
 WALL=''.join(_cols)
 _ser=[]
@@ -171,7 +175,7 @@ for _n,_d,_ks in SERIES:
 # ---- Laufband + Tipp des Tages + Zufallsbuch (gen/picks.py, Browser-Logik in entdecken.js) ----
 from catalog import BELIEBT
 import picks as _pk
-_PB=[{'k':k,'t':t,'a':a,'g':c,'cov':cv(cov),'href':f'buch/{slug(t)}.html','d':BLURB.get(k,'')} for k,t,a,c,eb,pr,pt,cov in CAT if cov]
+_PB=[{'k':k,'t':t,'a':a,'g':c,'cov':klein(cv(cov)),'href':f'buch/{slug(t)}.html','d':BLURB.get(k,'')} for k,t,a,c,eb,pr,pt,cov in CAT if cov]
 _PBK={b['k']:b for b in _PB}
 TICKER=_pk.ticker([_PBK[k] for k in BELIEBT if k in _PBK],'Beliebt','bei unseren Lesern','Beliebt bei unseren Lesern')
 PICKS=_pk.picks(_PB,{'lang':'de','aria':'Buchtipps','day':'Unser Tipp des Tages','rnd':'Zufällig entdeckt','again':'↻ Noch ein Buch','more':'Mehr zum Buch →'})
@@ -179,6 +183,7 @@ tpl=open(f'{S}/gen/index_tpl.html').read()
 out=(tpl.replace('{{CARDS}}','\n'.join(cards)).replace('{{NEU}}',NEU).replace('{{LD}}',json.dumps({"@context":"https://schema.org","@graph":ld},ensure_ascii=False).replace('</','<\\/'))
         .replace('{{TICKER}}',TICKER).replace('{{PICKS}}',PICKS).replace('{{SERIES}}','\n'.join(_ser)).replace('{{WALL}}',WALL)
         .replace('{{CATALOG}}','\n'.join(secs)).replace('{{KATEGORIEN}}',''.join(shelf)).replace('{{COUNT}}',str(len(CAT))))
+out=re.sub(r'(<img\b[^>]*? src=")(covers/[^"]+\.jpg)"',lambda m:m[1]+klein(m[2])+'"',out)
 assert '{{' not in out, re.findall(r'\{\{[A-Z]+\}\}',out)
 open(f'{S}/site/index.html','w').write(out)
 print('index ok',len(out),'· neu:',', '.join(f'{d}:{"/".join(ks)}' for d,ks in groups))

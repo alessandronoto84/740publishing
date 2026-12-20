@@ -8,6 +8,7 @@ Alle Seiten werden aus Daten erzeugt. **Nie die fertigen HTML-Dateien von Hand �
 ## Bauen (Reihenfolge einhalten)
 ```
 python3 gen/linkcheck.py            # 1. alle Kauf-Links prüfen (braucht Internet)
+python3 _werkstatt/gen/kleinbilder.py   # nur bei neuen/geänderten Covern, im Website-Ordner: kleine WebP-Bilder für die Startseite
 python3 gen/build.py   $S           # 2. Startseite index.html
 python3 gen/pages.py   $S           # 3. Buchseiten buch/*.html, sitemap.xml, robots.txt
 python3 gen/english.py $S           # 4. English Editions en/index.html
