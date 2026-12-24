@@ -118,6 +118,13 @@
   "checked": "2026-12-05",
   "note": "epubli-Ausgabe entfernt (Konto gesperrt 30.11.2026)"
  },
+ "https://play.google.com/store/books/details?id=EkxFEgAAQBAJ": {
+  "ok": true,
+  "code": 200,
+  "shop": "Google Play",
+  "checked": "2026-12-24",
+  "price": "7,49"
+ },
  "https://play.google.com/store/books/details?id=EqL1EQAAQBAJ": {
   "ok": false,
   "code": 404,
@@ -432,6 +439,13 @@
   "shop": "Google Play",
   "checked": "2026-12-24",
   "price": "9,49"
+ },
+ "https://play.google.com/store/books/details?id=okxFEgAAQBAJ": {
+  "ok": true,
+  "code": 200,
+  "shop": "Google Play",
+  "checked": "2026-12-24",
+  "price": "15,99"
  },
  "https://play.google.com/store/books/details?id=p77xEQAAQBAJ": {
   "ok": false,

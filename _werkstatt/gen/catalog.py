@@ -687,5 +687,7 @@ _GP_2412=[
  ('zeichen','E-Book','Google Play','https://play.google.com/store/books/details?id=I0tFEgAAQBAJ'),
  ('tarot','E-Book','Google Play','https://play.google.com/store/books/details?id=ektFEgAAQBAJ'),
  ('schamanismus','E-Book','Google Play','https://play.google.com/store/books/details?id=yEtFEgAAQBAJ'),
+ ('digitale-erschoepfung','E-Book','Google Play','https://play.google.com/store/books/details?id=EkxFEgAAQBAJ'),
+ ('gta','E-Book','Google Play','https://play.google.com/store/books/details?id=okxFEgAAQBAJ'),
 ]
 for _k,_f,_s,_u in _GP_2412: OTHER_LINKS.setdefault(_k,[]).append((_f,_s,_u))
