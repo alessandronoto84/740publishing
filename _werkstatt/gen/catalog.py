@@ -676,3 +676,16 @@ BLURB.update({
 })
 RELEASES[:0]=[('2026-12-12',_k,_f,'') for _k,*_r in _NEU_1212 for _f in ('E-Book','Taschenbuch','Hardcover')]
 NEUE_TITEL|={x[0] for x in _NEU_1212}
+
+# ---- 24.12.2026: deutsche E-Books im eigenen Google-Play-Verlagskonto (Preis = Shop-Preis inkl. Steuer, im Shop geprüft) ----
+_GP_2412=[
+ ('k-drogen','E-Book','Google Play','https://play.google.com/store/books/details?id=cElFEgAAQBAJ'),
+ ('psychologie','E-Book','Google Play','https://play.google.com/store/books/details?id=uElFEgAAQBAJ'),
+ ('grenzen','E-Book','Google Play','https://play.google.com/store/books/details?id=RkpFEgAAQBAJ'),
+ ('notfall','E-Book','Google Play','https://play.google.com/store/books/details?id=oUpFEgAAQBAJ'),
+ ('kompass','E-Book','Google Play','https://play.google.com/store/books/details?id=0EpFEgAAQBAJ'),
+ ('zeichen','E-Book','Google Play','https://play.google.com/store/books/details?id=I0tFEgAAQBAJ'),
+ ('tarot','E-Book','Google Play','https://play.google.com/store/books/details?id=ektFEgAAQBAJ'),
+ ('schamanismus','E-Book','Google Play','https://play.google.com/store/books/details?id=yEtFEgAAQBAJ'),
+]
+for _k,_f,_s,_u in _GP_2412: OTHER_LINKS.setdefault(_k,[]).append((_f,_s,_u))

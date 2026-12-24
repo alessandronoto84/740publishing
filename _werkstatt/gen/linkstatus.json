@@ -6,6 +6,13 @@
   "checked": "2026-12-05",
   "note": "epubli-Ausgabe entfernt (Konto gesperrt 30.11.2026)"
  },
+ "https://play.google.com/store/books/details?id=0EpFEgAAQBAJ": {
+  "ok": true,
+  "code": 200,
+  "shop": "Google Play",
+  "checked": "2026-12-24",
+  "price": "9,99"
+ },
  "https://play.google.com/store/books/details?id=1vEyEgAAQBAJ": {
   "ok": false,
   "code": 404,
@@ -146,6 +153,13 @@
   "checked": "2026-12-05",
   "note": "epubli-Ausgabe entfernt (Konto gesperrt 30.11.2026)"
  },
+ "https://play.google.com/store/books/details?id=I0tFEgAAQBAJ": {
+  "ok": true,
+  "code": 200,
+  "shop": "Google Play",
+  "checked": "2026-12-24",
+  "price": "9,99"
+ },
  "https://play.google.com/store/books/details?id=Iy0rEgAAQBAJ": {
   "ok": false,
   "code": 404,
@@ -230,6 +244,13 @@
   "checked": "2026-12-05",
   "note": "epubli-Ausgabe entfernt (Konto gesperrt 30.11.2026)"
  },
+ "https://play.google.com/store/books/details?id=RkpFEgAAQBAJ": {
+  "ok": true,
+  "code": 200,
+  "shop": "Google Play",
+  "checked": "2026-12-24",
+  "price": "11,99"
+ },
  "https://play.google.com/store/books/details?id=SoINEgAAQBAJ": {
   "ok": false,
   "code": 404,
@@ -300,12 +321,26 @@
   "checked": "2026-12-05",
   "note": "epubli-Ausgabe entfernt (Konto gesperrt 30.11.2026)"
  },
+ "https://play.google.com/store/books/details?id=cElFEgAAQBAJ": {
+  "ok": true,
+  "code": 200,
+  "shop": "Google Play",
+  "checked": "2026-12-24",
+  "price": "15,99"
+ },
  "https://play.google.com/store/books/details?id=coriEQAAQBAJ": {
   "ok": false,
   "code": 404,
   "shop": "Google Play",
   "checked": "2026-12-05",
   "note": "epubli-Ausgabe entfernt (Konto gesperrt 30.11.2026)"
+ },
+ "https://play.google.com/store/books/details?id=ektFEgAAQBAJ": {
+  "ok": true,
+  "code": 200,
+  "shop": "Google Play",
+  "checked": "2026-12-24",
+  "price": "9,99"
  },
  "https://play.google.com/store/books/details?id=f-EoEgAAQBAJ": {
   "ok": false,
@@ -391,6 +426,13 @@
   "checked": "2026-12-05",
   "note": "epubli-Ausgabe entfernt (Konto gesperrt 30.11.2026)"
  },
+ "https://play.google.com/store/books/details?id=oUpFEgAAQBAJ": {
+  "ok": true,
+  "code": 200,
+  "shop": "Google Play",
+  "checked": "2026-12-24",
+  "price": "9,49"
+ },
  "https://play.google.com/store/books/details?id=p77xEQAAQBAJ": {
   "ok": false,
   "code": 404,
@@ -404,6 +446,13 @@
   "shop": "Google Play",
   "checked": "2026-12-05",
   "note": "epubli-Ausgabe entfernt (Konto gesperrt 30.11.2026)"
+ },
+ "https://play.google.com/store/books/details?id=uElFEgAAQBAJ": {
+  "ok": true,
+  "code": 200,
+  "shop": "Google Play",
+  "checked": "2026-12-24",
+  "price": "10,99"
  },
  "https://play.google.com/store/books/details?id=vvIyEgAAQBAJ": {
   "ok": false,
@@ -425,6 +474,13 @@
   "shop": "Google Play",
   "checked": "2026-12-05",
   "note": "epubli-Ausgabe entfernt (Konto gesperrt 30.11.2026)"
+ },
+ "https://play.google.com/store/books/details?id=yEtFEgAAQBAJ": {
+  "ok": true,
+  "code": 200,
+  "shop": "Google Play",
+  "checked": "2026-12-24",
+  "price": "9,99"
  },
  "https://www.amazon.de/dp/3565437537": {
   "ok": false,
