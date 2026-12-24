@@ -690,5 +690,6 @@ _GP_2412=[
  ('digitale-erschoepfung','E-Book','Google Play','https://play.google.com/store/books/details?id=EkxFEgAAQBAJ'),
  ('gta','E-Book','Google Play','https://play.google.com/store/books/details?id=okxFEgAAQBAJ'),
  ('selbstversorger','E-Book','Google Play','https://play.google.com/store/books/details?id=kFBFEgAAQBAJ'),
+ ('piercing','E-Book','Google Play','https://play.google.com/store/books/details?id=plxFEgAAQBAJ'),
 ]
 for _k,_f,_s,_u in _GP_2412: OTHER_LINKS.setdefault(_k,[]).append((_f,_s,_u))

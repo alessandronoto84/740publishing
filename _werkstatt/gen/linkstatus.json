@@ -468,6 +468,13 @@
   "checked": "2026-12-05",
   "note": "epubli-Ausgabe entfernt (Konto gesperrt 30.11.2026)"
  },
+ "https://play.google.com/store/books/details?id=plxFEgAAQBAJ": {
+  "ok": true,
+  "code": 200,
+  "shop": "Google Play",
+  "checked": "2026-12-24",
+  "price": "15,99"
+ },
  "https://play.google.com/store/books/details?id=uElFEgAAQBAJ": {
   "ok": true,
   "code": 200,
