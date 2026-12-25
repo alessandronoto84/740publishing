@@ -1,4 +1,16 @@
 {
+ "https://books2read.com/u/Bex9Ek": {
+  "ok": true,
+  "code": 200,
+  "shop": "Thalia, Kobo & Co.",
+  "checked": "2026-12-25"
+ },
+ "https://books2read.com/u/aPNwAv": {
+  "ok": true,
+  "code": 200,
+  "shop": "Thalia, Kobo & Co.",
+  "checked": "2026-12-25"
+ },
  "https://play.google.com/store/books/details?id=02sCEgAAQBAJ": {
   "ok": false,
   "code": 404,

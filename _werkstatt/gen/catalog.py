@@ -693,3 +693,5 @@ _GP_2412=[
  ('piercing','E-Book','Google Play','https://play.google.com/store/books/details?id=plxFEgAAQBAJ'),
 ]
 for _k,_f,_s,_u in _GP_2412: OTHER_LINKS.setdefault(_k,[]).append((_f,_s,_u))
+# ---- 25.12.2026: books2read-Seiten (Draft2Digital: Apple Books, Kobo, Thalia u. a.), im Browser als live geprüft ----
+for _k,_f,_s,_u in [('grenzen','E-Book','Thalia, Kobo & Co.','https://books2read.com/u/aPNwAv'),('notfall','E-Book','Thalia, Kobo & Co.','https://books2read.com/u/Bex9Ek')]: OTHER_LINKS.setdefault(_k,[]).append((_f,_s,_u))
