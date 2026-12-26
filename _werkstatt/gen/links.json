@@ -1,5 +1,93 @@
 [
  {
+  "k": "usa",
+  "t": "Die verborgene Seite der USA",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=sWJGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "kanada",
+  "t": "Die verborgene Seite von Kanada",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=4WJGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "brasilien",
+  "t": "Die verborgene Seite von Brasilien",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=B2NGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "portugal",
+  "t": "Die verborgene Seite von Portugal",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=VmNGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "kroatien",
+  "t": "Die verborgene Seite von Kroatien",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=eGNGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "indonesien",
+  "t": "Die verborgene Seite von Indonesien",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=o2BGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "spanien",
+  "t": "Die verborgene Seite von Spanien",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=1WBGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "italien",
+  "t": "Die verborgene Seite von Italien",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=KWFGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "tuerkei",
+  "t": "Die verborgene Seite der Türkei",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=1WFGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "griechenland",
+  "t": "Die verborgene Seite von Griechenland",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=WWJGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "deutschland",
+  "t": "Die verborgene Seite von Deutschland",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=jWJGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
   "k": "mindset",
   "t": "Mindset",
   "f": "E-Book",

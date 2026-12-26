@@ -695,3 +695,18 @@ _GP_2412=[
 for _k,_f,_s,_u in _GP_2412: OTHER_LINKS.setdefault(_k,[]).append((_f,_s,_u))
 # ---- 25.12.2026: books2read-Seiten (Draft2Digital: Apple Books, Kobo, Thalia u. a.), im Browser als live geprüft ----
 for _k,_f,_s,_u in [('grenzen','E-Book','Thalia, Kobo & Co.','https://books2read.com/u/aPNwAv'),('notfall','E-Book','Thalia, Kobo & Co.','https://books2read.com/u/Bex9Ek')]: OTHER_LINKS.setdefault(_k,[]).append((_f,_s,_u))
+# ---- 26.12.2026: Reiseführer Bände 9–19 im eigenen Google-Play-Verlagskonto (12,99 € inkl. Steuer, im Shop geprüft) ----
+_GP_2612={
+ 'indonesien':'o2BGEgAAQBAJ',
+ 'spanien':'1WBGEgAAQBAJ',
+ 'italien':'KWFGEgAAQBAJ',
+ 'tuerkei':'1WFGEgAAQBAJ',
+ 'griechenland':'WWJGEgAAQBAJ',
+ 'deutschland':'jWJGEgAAQBAJ',
+ 'usa':'sWJGEgAAQBAJ',
+ 'kanada':'4WJGEgAAQBAJ',
+ 'brasilien':'B2NGEgAAQBAJ',
+ 'portugal':'VmNGEgAAQBAJ',
+ 'kroatien':'eGNGEgAAQBAJ',
+}
+for _k,_i in _GP_2612.items(): OTHER_LINKS.setdefault(_k,[]).append(('E-Book','Google Play','https://play.google.com/store/books/details?id='+_i))
