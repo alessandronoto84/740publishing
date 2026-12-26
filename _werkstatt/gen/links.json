@@ -1,5 +1,53 @@
 [
  {
+  "k": "mindset",
+  "t": "Mindset",
+  "f": "E-Book",
+  "shop": "epubli",
+  "url": "https://www.epubli.com/shop/mindset-9783565909773",
+  "isbn": "9783565909773"
+ },
+ {
+  "k": "mindset",
+  "t": "Mindset",
+  "f": "Taschenbuch",
+  "shop": "epubli",
+  "url": "https://www.epubli.com/shop/mindset-9783565909759",
+  "isbn": "9783565909759"
+ },
+ {
+  "k": "mindset",
+  "t": "Mindset",
+  "f": "Taschenbuch",
+  "shop": "Amazon",
+  "url": "https://www.amazon.de/dp/3565909757",
+  "isbn": "9783565909759"
+ },
+ {
+  "k": "mindset",
+  "t": "Mindset",
+  "f": "Hardcover",
+  "shop": "epubli",
+  "url": "https://www.epubli.com/shop/mindset-9783565909766",
+  "isbn": "9783565909766"
+ },
+ {
+  "k": "mindset",
+  "t": "Mindset",
+  "f": "Hardcover",
+  "shop": "Amazon",
+  "url": "https://www.amazon.de/dp/3565909765",
+  "isbn": "9783565909766"
+ },
+ {
+  "k": "gta",
+  "t": "GRAND THEFT AUTO",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=okxFEgAAQBAJ",
+  "isbn": ""
+ },
+ {
   "k": "gta",
   "t": "GRAND THEFT AUTO",
   "f": "E-Book",
@@ -38,6 +86,14 @@
   "shop": "Amazon",
   "url": "https://www.amazon.de/dp/3565909730",
   "isbn": "9783565909735"
+ },
+ {
+  "k": "zeichen",
+  "t": "Wenn das Leben dir Zeichen gibt",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=I0tFEgAAQBAJ",
+  "isbn": ""
  },
  {
   "k": "zeichen",
@@ -238,6 +294,14 @@
   "shop": "Amazon",
   "url": "https://www.amazon.de/dp/3565906669",
   "isbn": "9783565906666"
+ },
+ {
+  "k": "tarot",
+  "t": "Tarot",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=ektFEgAAQBAJ",
+  "isbn": ""
  },
  {
   "k": "tarot",
@@ -1427,6 +1491,14 @@
   "k": "digitale-erschoepfung",
   "t": "Digitale Erschöpfung",
   "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=EkxFEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "digitale-erschoepfung",
+  "t": "Digitale Erschöpfung",
+  "f": "E-Book",
   "shop": "epubli",
   "url": "https://www.epubli.com/shop/digitale-erschoepfung-9783565463312",
   "isbn": "9783565463312"
@@ -1763,6 +1835,14 @@
   "k": "psychologie",
   "t": "Psychologie im Alltag",
   "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=uElFEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "psychologie",
+  "t": "Psychologie im Alltag",
+  "f": "E-Book",
   "shop": "epubli",
   "url": "https://www.epubli.com/shop/psychologie-im-alltag-9783565473014",
   "isbn": "9783565473014"
@@ -1797,6 +1877,14 @@
   "f": "E-Book",
   "shop": "Google Play",
   "url": "https://play.google.com/store/books/details?id=N-EoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "schamanismus",
+  "t": "Schamanismus",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=yEtFEgAAQBAJ",
   "isbn": ""
  },
  {
@@ -2091,6 +2179,22 @@
   "k": "grenzen",
   "t": "Energetische Grenzen",
   "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=RkpFEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "grenzen",
+  "t": "Energetische Grenzen",
+  "f": "E-Book",
+  "shop": "Thalia, Kobo & Co.",
+  "url": "https://books2read.com/u/aPNwAv",
+  "isbn": ""
+ },
+ {
+  "k": "grenzen",
+  "t": "Energetische Grenzen",
+  "f": "E-Book",
   "shop": "epubli",
   "url": "https://www.epubli.com/shop/energetische-grenzen-9783565892655",
   "isbn": "9783565892655"
@@ -2147,6 +2251,22 @@
   "k": "notfall",
   "t": "Die spirituelle Notfallapotheke",
   "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=oUpFEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "notfall",
+  "t": "Die spirituelle Notfallapotheke",
+  "f": "E-Book",
+  "shop": "Thalia, Kobo & Co.",
+  "url": "https://books2read.com/u/Bex9Ek",
+  "isbn": ""
+ },
+ {
+  "k": "notfall",
+  "t": "Die spirituelle Notfallapotheke",
+  "f": "E-Book",
   "shop": "epubli",
   "url": "https://www.epubli.com/shop/die-spirituelle-notfallapotheke-9783565892617",
   "isbn": "9783565892617"
@@ -2198,6 +2318,14 @@
   "shop": "Thalia",
   "url": "https://www.thalia.de/shop/home/artikeldetails/A1082805322",
   "isbn": "9783565891733"
+ },
+ {
+  "k": "kompass",
+  "t": "Dein innerer Kompass",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=0EpFEgAAQBAJ",
+  "isbn": ""
  },
  {
   "k": "kompass",
@@ -2347,6 +2475,14 @@
   "k": "selbstversorger",
   "t": "Das große Selbstversorgerbuch",
   "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=kFBFEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "selbstversorger",
+  "t": "Das große Selbstversorgerbuch",
+  "f": "E-Book",
   "shop": "epubli",
   "url": "https://www.epubli.com/shop/das-grosse-selbstversorgerbuch-9783565437597",
   "isbn": "9783565437597"
@@ -2394,6 +2530,14 @@
  {
   "k": "piercing",
   "t": "Die Piercing Akademie",
+  "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=plxFEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "piercing",
+  "t": "Die Piercing Akademie",
   "f": "Taschenbuch",
   "shop": "Amazon",
   "url": "https://www.amazon.de/dp/3818756686",
@@ -2412,7 +2556,7 @@
   "t": "Auswandern, aber wohin?",
   "f": "E-Book",
   "shop": "Google Play",
-  "url": "https://play.google.com/store/books/details?id=5OL3EQAAQBAJ",
+  "url": "https://play.google.com/store/books/details?id=rURGEgAAQBAJ",
   "isbn": ""
  },
  {
@@ -2732,7 +2876,7 @@
   "t": "Die verborgene Seite von Peru",
   "f": "E-Book",
   "shop": "Google Play",
-  "url": "https://play.google.com/store/books/details?id=NY0KEgAAQBAJ",
+  "url": "https://play.google.com/store/books/details?id=EUVGEgAAQBAJ",
   "isbn": ""
  },
  {
@@ -2931,6 +3075,14 @@
   "k": "k-drogen",
   "t": "Drogen – Das umfassende Standardwerk",
   "f": "E-Book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=cElFEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "k-drogen",
+  "t": "Drogen – Das umfassende Standardwerk",
+  "f": "E-Book",
   "shop": "epubli",
   "url": "https://www.epubli.com/shop/drogen-das-umfassende-standardwerk-9783565525911",
   "isbn": "9783565525911"
@@ -3100,7 +3252,7 @@
   "t": "Die verborgene Seite von Thailand",
   "f": "E-Book",
   "shop": "Google Play",
-  "url": "https://play.google.com/store/books/details?id=Krj4EQAAQBAJ",
+  "url": "https://play.google.com/store/books/details?id=1kNGEgAAQBAJ",
   "isbn": ""
  },
  {
@@ -3310,5 +3462,533 @@
   "shop": "Amazon",
   "url": "https://www.amazon.de/dp/3565876689",
   "isbn": "9783565876686"
+ },
+ {
+  "k": "en:karma",
+  "t": "KARMA",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=03QoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:luck",
+  "t": "LUCK",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=gJsoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:order",
+  "t": "ORDER",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=tqAoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:bad-luck",
+  "t": "BAD LUCK",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=dJwoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:manuscript",
+  "t": "The Manuscript",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=8sUoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:black-water",
+  "t": "Black Water",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=68UoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:game",
+  "t": "The Game Never Stops",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=3mMoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:beauty",
+  "t": "Why Beauty Is Power",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=YKMoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:spirit",
+  "t": "The Big Book of Spiritual Practice",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=gb4oEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:psych",
+  "t": "Psychology in Everyday Life",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=jb4oEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:drugs",
+  "t": "DRUGS",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=tb4oEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:body-cult",
+  "t": "Body Cult",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=0sEoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:astrology",
+  "t": "ASTROLOGY",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=-sUoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:ai",
+  "t": "Artificial Intelligence",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=9sUoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:digital-exhaustion",
+  "t": "Digital Exhaustion",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=PsYoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:sicily",
+  "t": "To Sicily",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=104pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:catastrophe",
+  "t": "The Friendly Catastrophe",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=1U8pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:crown",
+  "t": "Crown of Concrete",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=308pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:maps",
+  "t": "Where the Maps End",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=Yy8pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:aurora",
+  "t": "Project Aurora",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=5eIoEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:kings",
+  "t": "Kings of Ash",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=p9coEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:light-shadow",
+  "t": "Between Light and Shadow",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=UOooEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:blood-asphalt",
+  "t": "Between Blood and Asphalt",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=cy8pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:jabari",
+  "t": "Jabari",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=HS4pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:coffee",
+  "t": "Coffee",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=YS0pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:beer",
+  "t": "Beer",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=4U8pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:shamanism",
+  "t": "SHAMANISM",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=Sy0pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:optimized",
+  "t": "The Optimized Human",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=RS8pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:human",
+  "t": "What Is a Human Being?",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=6U8pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:invisibility",
+  "t": "Learned Invisibility",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=KCspEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:love",
+  "t": "Is This Still Love?",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=2U8pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:back-to-life",
+  "t": "How I Found My Way Back to Life",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=008pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:fitness",
+  "t": "The Big Fitness Book",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=608pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:gardening",
+  "t": "The Big Book of Self-Sufficient Gardening",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=xCspEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:emigrate",
+  "t": "Emigrate, But Where To?",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=Uy8pEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:second-emilia",
+  "t": "The Second Emilia",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=vx8tEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:gardeners",
+  "t": "The Gardeners of History",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=bDMtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:beyond-sky",
+  "t": "Beyond the Sky",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=fDMtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:theme-park",
+  "t": "We’re Going to the Theme Park",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=njMtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:addiction",
+  "t": "Addiction",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=sDMtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:colombia",
+  "t": "The Hidden Side of Colombia",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=rRItEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:peru",
+  "t": "The Hidden Side of Peru",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=BR8tEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:grown-up",
+  "t": "Playing Grown-Up",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=FR8tEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:gen-algorithm",
+  "t": "Generation Algorithm",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=VjMtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:piercing",
+  "t": "The Piercing Academy",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=6jMtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:delegation",
+  "t": "The Delegation System",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=CkMtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:soccer",
+  "t": "The Dark Side of Soccer",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=KEMtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:power-woman",
+  "t": "Project Power Woman",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=skQtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:superhuman",
+  "t": "Project Superhuman",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=20QtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:thailand",
+  "t": "The Hidden Side of Thailand",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=AwQtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:vietnam",
+  "t": "The Hidden Side of Vietnam",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=XgwtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:japan",
+  "t": "The Hidden Side of Japan",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=wQQtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:china",
+  "t": "The Hidden Side of China",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=MRItEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:mexico",
+  "t": "The Hidden Side of Mexico",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=QxItEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:ecuador",
+  "t": "The Hidden Side of Ecuador",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=aGItEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:tolerance",
+  "t": "In the Name of Tolerance",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=nmEtEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:nomen",
+  "t": "NOMEN",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=8VgyEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:see-nothing",
+  "t": "Those Who See Nothing …",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=-1gyEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:hidden-within",
+  "t": "The Hidden Within Us",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=0o05EgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:lingering-doubt",
+  "t": "Lingering Doubt",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=ITc9EgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:gta",
+  "t": "GRAND THEFT AUTO",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=Uh01EgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:door",
+  "t": "The Door Behind the Wardrobe",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=Ezc9EgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:rituals",
+  "t": "RITUALS",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=z3A5EgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:italy",
+  "t": "The Hidden Side of Italy",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=leNBEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:spain",
+  "t": "The Hidden Side of Spain",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=5eVBEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:usa",
+  "t": "The Hidden Side of the USA",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=nPJBEgAAQBAJ",
+  "isbn": ""
  }
 ]

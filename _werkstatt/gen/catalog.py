@@ -518,7 +518,7 @@ NEUE_TITEL|={'zeichen','brot','system','tuer','leise','tarot'}
 # ---- 28.11.2026: Google-Play-E-Book-Links und Thalia-Links aus dem Handeintrag des anderen Chats (97163f8) in die Daten übernommen ----
 _GP_TH_2811=[
  ('k-astrologie','E-Book','Google Play','https://play.google.com/store/books/details?id=FL4PEgAAQBAJ'),
- ('auswandern','E-Book','Google Play','https://play.google.com/store/books/details?id=5OL3EQAAQBAJ'),
+ ('auswandern','E-Book','Google Play','https://play.google.com/store/books/details?id=rURGEgAAQBAJ'),
  ('bier','E-Book','Thalia','https://www.thalia.de/shop/home/artikeldetails/A1082518565'),
  ('sizilien','E-Book','Google Play','https://play.google.com/store/books/details?id=w2sCEgAAQBAJ'),
  ('fitness','E-Book','Google Play','https://play.google.com/store/books/details?id=i5ItEgAAQBAJ'),
@@ -544,8 +544,8 @@ _GP_TH_2811=[
  ('japan','E-Book','Google Play','https://play.google.com/store/books/details?id=_eABEgAAQBAJ'),
  ('kolumbien','E-Book','Google Play','https://play.google.com/store/books/details?id=Gi8KEgAAQBAJ'),
  ('mexiko','E-Book','Google Play','https://play.google.com/store/books/details?id=5Y8GEgAAQBAJ'),
- ('peru','E-Book','Google Play','https://play.google.com/store/books/details?id=NY0KEgAAQBAJ'),
- ('k-thailand','E-Book','Google Play','https://play.google.com/store/books/details?id=Krj4EQAAQBAJ'),
+ ('peru','E-Book','Google Play','https://play.google.com/store/books/details?id=EUVGEgAAQBAJ'),
+ ('k-thailand','E-Book','Google Play','https://play.google.com/store/books/details?id=1kNGEgAAQBAJ'),
  ('vietnam','E-Book','Google Play','https://play.google.com/store/books/details?id=5lIBEgAAQBAJ'),
  ('emilia','E-Book','Google Play','https://play.google.com/store/books/details?id=7N4DEgAAQBAJ'),
  ('digitale-erschoepfung','E-Book','Google Play','https://play.google.com/store/books/details?id=8q3dEQAAQBAJ'),
