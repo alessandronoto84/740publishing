@@ -177,4 +177,9 @@ D2D={'addiction':'https://books2read.com/u/zpDaJZ', 'astrology':'https://books2r
 # Laufband oben auf en/: keine Verkaufszahlen vorhanden, daher KEIN „Bestseller“/„popular“,
 # sondern „Featured English Editions“. Sandro pflegt die Liste selbst (Schlüssel aus EN, gewünschte Reihenfolge).
 EN_FEATURED=['karma','crown','coffee','sicily','jabari','astrology','drugs','manuscript','black-water','psych','beauty','luck','game','spirit','body-cult','ai','digital-exhaustion','order','bad-luck']  # z. B. GPLAY['karma']='https://play.google.com/store/books/details?id=...'
-
+# Geprüft am 27.12.2026 (Titel, Autor und Preis auf der Google-Play-Seite).
+GPLAY['brazil']='https://play.google.com/store/books/details?id=Xb9GEgAAQBAJ'
+GPLAY['canada']='https://play.google.com/store/books/details?id=ub9GEgAAQBAJ'
+GPLAY['greece']='https://play.google.com/store/books/details?id=EMBGEgAAQBAJ'
+GPLAY['indonesia']='https://play.google.com/store/books/details?id=bsBGEgAAQBAJ'
+GPLAY['turkey']='https://play.google.com/store/books/details?id=psBGEgAAQBAJ'

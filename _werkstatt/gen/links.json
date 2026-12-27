@@ -4056,6 +4056,38 @@
   "isbn": ""
  },
  {
+  "k": "en:brazil",
+  "t": "The Hidden Side of Brazil",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=Xb9GEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:canada",
+  "t": "The Hidden Side of Canada",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=ub9GEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:greece",
+  "t": "The Hidden Side of Greece",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=EMBGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:indonesia",
+  "t": "The Hidden Side of Indonesia",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=bsBGEgAAQBAJ",
+  "isbn": ""
+ },
+ {
   "k": "en:italy",
   "t": "The Hidden Side of Italy",
   "f": "E-book",
@@ -4069,6 +4101,14 @@
   "f": "E-book",
   "shop": "Google Play",
   "url": "https://play.google.com/store/books/details?id=5eVBEgAAQBAJ",
+  "isbn": ""
+ },
+ {
+  "k": "en:turkey",
+  "t": "The Hidden Side of Turkey",
+  "f": "E-book",
+  "shop": "Google Play",
+  "url": "https://play.google.com/store/books/details?id=psBGEgAAQBAJ",
   "isbn": ""
  },
  {
