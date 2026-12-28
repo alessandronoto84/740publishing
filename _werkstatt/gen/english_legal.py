@@ -92,13 +92,15 @@ WITHDRAWAL=f'''<h1>Withdrawal Information for E-Books</h1>
 <p>(*) Delete as appropriate.</p>
 '''
 PRIVACY=f'''<h1>Privacy Policy</h1>
-<p class="stand">Last updated: {STAND}. This page covers the English Editions pages and orders of English e-books. The <a href="../datenschutz.html" hreflang="de">full German version</a> also covers our other services, such as the newsletter and printed books.</p>
+<p class="stand">Last updated: 28 December 2026. This page covers the English Editions pages and orders of English e-books. The <a href="../datenschutz.html" hreflang="de">full German version</a> also covers our other services, such as the newsletter and printed books.</p>
 <h2>Controller</h2>
 <p>{ADR}, email: {MAIL}.</p>
 <h2>Website hosting</h2>
 <p>This website is hosted on GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you open a page, GitHub processes technically necessary data such as your IP address, the date and time, and the page requested, in order to deliver and secure the website. The legal basis is Art. 6(1)(f) GDPR (our legitimate interest in a secure, working website). GitHub may also process data in the USA and relies on the EU-U.S. Data Privacy Framework and EU standard contractual clauses for such transfers.</p>
 <h2>No cookies, no tracking</h2>
 <p>This website does not set cookies, does not use analytics or tracking tools and does not load external fonts or scripts. For the checkout page, see “Payment through Stripe”.</p>
+<h2>Website assistant (“Questions?”)</h2>
+<p>You can ask an automated assistant about our books, orders and the publisher. It runs entirely in your browser and picks from prepared answers. No artificial intelligence and no external services are involved. What you type is not sent to us or anyone else and is not stored; the conversation is gone when you reload or leave the page. When you open the assistant, your browser loads its answers from this website (see “Website hosting”).</p>
 <h2>Contact by email or WhatsApp</h2>
 <p>If you write to us, we use your details to answer your message (Art. 6(1)(b) GDPR). Emails to info@740publishing.de are received by united-domains GmbH (Starnberg, Germany) and forwarded to our mailbox at Google (Google Ireland Limited, Dublin, Ireland). The WhatsApp link opens WhatsApp only when you click it; WhatsApp Ireland Limited (Dublin, Ireland) then processes your phone number, profile name and messages. Google and WhatsApp may also process data in the USA and rely on the EU-U.S. Data Privacy Framework. We delete inquiries that do not lead to an order no later than 12 months after the correspondence has ended.</p>
 <h2>Orders in our shop</h2>

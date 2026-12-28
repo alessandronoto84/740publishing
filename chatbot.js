@@ -270,6 +270,8 @@
       var loose = books.filter(function (r) { return r.s >= bTop * 0.7; }).slice(0, 5).map(function (r) { return r.b; });
       return addBooks(loose, L.loose);
     }
+    // Einzelnes Wort mit Tippfehler (z. B. „Vesandkosten“): lieber die naheliegende Antwort als keine
+    if (qt.length === 1 && fTop >= 2) return addAnswer(faqs[0].f);
     addAnswer(KB.fallback);
   }
 

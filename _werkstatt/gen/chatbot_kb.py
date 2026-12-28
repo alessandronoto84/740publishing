@@ -28,10 +28,14 @@ for f in sorted(glob.glob(f'{SITE}/buch/*.html')):
     crumbs = re.findall(r'<a href="[^"]*">([^<]+)</a>', cr.group(0) if cr else '')
     cat = html.unescape(crumbs[1]) if len(crumbs) > 1 else ''
     fmts, shops = [], []
-    for fm, shop in re.findall(r'<a class="buy"[^>]*><span class="fmt">([^<]+)</span><span class="shop">([^<]+)</span></a>', info):
-        fm = html.unescape(fm).replace('\xa0', ' ')
-        if fm not in fmts:
+    for fm, shop in re.findall(r'<a class="buy(?: own)?"[^>]*><span class="fmt">([^<]+)</span><span class="shop">([^<]+)</span></a>', info):
+        fm = re.sub(r'\s*·\s*', ' ', html.unescape(fm).replace('\xa0', ' ')).strip()   # „E-Book · 4,99 €“ -> „E-Book 4,99 €“
+        name = re.sub(r' [\d.,]+ €$', '', fm)
+        gleich = [x for x in fmts if re.sub(r' [\d.,]+ €$', '', x) == name]
+        if not gleich:
             fmts.append(fm)
+        elif fm != name and gleich[0] == name:   # Eintrag mit Preis geht dem ohne Preis vor
+            fmts[fmts.index(name)] = fm
         sh = re.sub(r'^bei | kaufen$', '', html.unescape(shop))
         if sh not in shops:
             shops.append(sh)
@@ -62,9 +66,8 @@ neu_urls = [by_title[t]['u'] for t in neu_titles if t in by_title]
 series = [(txt(n), txt(d)) for n, d in re.findall(r'<div class="series"><div class="shead"><h3>(.*?)</h3><p>(.*?)</p>', idx, re.S)]
 about_p = [txt(p) for p in re.findall(r'<p[^>]*>(.*?)</p>', re.search(r'<section class="sec wrap about" id="verlag">(.*?)</section>', idx, re.S).group(1), re.S)]
 about_p = [p for p in about_p if len(p) > 60]
-avail = next((p for p in about_p if 'erhältlich' in p), '')
-avail = next((x.strip() + '.' for x in re.split(r'(?<=\.)\s', avail) if 'erhältlich' in x), avail)
-avail = avail.rstrip('.') + '.'
+# Satz zu den Formaten aus „Über uns“; fehlt er, bleibt avail leer und die Antworten beginnen ohne ihn
+avail = next((x.strip() for p in about_p for x in re.split(r'(?<=\.)\s', p) if 'Taschenbuch' in x and 'E-Book' in x), '')
 _m = re.search(r'mailto:([\w.+-]+@[\w-]+\.[a-z]+)', idx)
 mail = _m.group(1) if _m else ''
 social = []
@@ -72,12 +75,41 @@ for u, lab in [('instagram.com', 'Instagram'), ('tiktok.com', 'TikTok'), ('linkt
     m = re.search(r'href="(https://[^"]*' + re.escape(u) + r'[^"]*)"', idx)
     if m:
         social.append({'t': lab, 'h': m.group(1)})
-addr = re.sub(r'^740 Publishing\s*·\s*', '', one(r'<address>(.*?)</address>', idx).replace(mail, '').strip(' ·'))
+addr = re.sub(r'^740 Publishing\s*·\s*', '', one(r'<address>(.*?)<br>', idx)).strip(' ·')
 
 # ---------- Impressum ----------
 imp = txt(open(f'{SITE}/impressum.html', encoding='utf-8').read().split('<main', 1)[-1].split('</main>')[0])
 _o = re.search(r'Inhaber: (.+?) Burgstraße', imp)
 owner = _o.group(1) if _o else ''
+
+# ---------- Versand, Zahlung, Widerruf aus AGB und Widerrufsbelehrung ----------
+# Ändert sich eine dieser Angaben, bricht der Lauf hier ab, statt eine veraltete Auskunft zu schreiben.
+agb = txt(open(f'{SITE}/shop-agb.html', encoding='utf-8').read())
+wid = txt(open(f'{SITE}/widerruf.html', encoding='utf-8').read())
+def aus(quelle, pat, was):
+    m = re.search(pat, quelle)
+    if not m: sys.exit(f'chatbot_kb: Angabe „{was}“ nicht mehr gefunden. Antwort im Chatbot prüfen und Muster anpassen.')
+    return m.group(1) if m.groups() else m.group(0)
+aus(agb, r'Gedruckte Bücher liefern wir derzeit versandkostenfrei', 'versandkostenfrei')
+aus(agb, r'E-Books liefern wir ohne Versandkosten', 'E-Books ohne Versandkosten')
+aus(agb, r'Rabatte oder Gutscheine auf preisgebundene Bücher bieten wir nicht an', 'keine Rabatte')
+aus(agb, r'für jede Bestellung einzeln gedruckt', 'Druck auf Bestellung')
+aus(agb, r'Kommt ein Buch nicht oder beschädigt an, melden Sie sich bitte bei uns; wir sorgen für Ersatz', 'Ersatz')
+aus(agb, r'E-Books erlischt das Widerrufsrecht vorzeitig', 'Widerruf E-Book')
+aus(agb, r'tragen Sie die unmittelbaren Kosten der Rücksendung', 'Rücksendekosten')
+aus(wid, r'binnen vierzehn Tagen', 'Widerrufsfrist')
+land = aus(agb, r'Wir liefern nur an Adressen in ([^.]+)\.', 'Lieferländer')
+zeit = aus(agb, r'Die Lieferzeit beträgt (etwa [^.]+?) ab Zahlungseingang', 'Lieferzeit')
+zahl = aus(agb, r'Wir akzeptieren ([^.]+)\.', 'Zahlungsarten')
+link_tage, link_mal = re.search(r'Der Link ist (\d+) Tage gültig und erlaubt höchstens (\d+) Downloads', agb).groups() \
+    if re.search(r'Der Link ist \d+ Tage gültig und erlaubt höchstens \d+ Downloads', agb) else sys.exit('chatbot_kb: Angabe „Download-Link“ fehlt')
+ab = {}
+for b in books:
+    for f in b['f']:
+        m = re.match(r'(E-Book|Taschenbuch|Hardcover) ([\d.]+,\d\d) €$', f)
+        if m: ab[m.group(1)] = min(ab.get(m.group(1), 1e9), float(m.group(2).replace('.', '').replace(',', '.')))
+if len(ab) != 3: sys.exit('chatbot_kb: Preise auf den Buchseiten nicht gefunden')
+euro = lambda x: f'{x:.2f}'.replace('.', ',') + '\xa0€'
 
 # ---------- English Editions ----------
 en = open(f'{SITE}/en/index.html', encoding='utf-8').read()
@@ -126,18 +158,45 @@ if series:
     F('reihen', 'Welche Reihen gibt es?', 'Diese Reihen gibt es bei 740 Publishing:\n' + '\n'.join(f'- {n}: {d}' for n, d in series),
       ['reihe', 'reihen', 'serie', 'serien', 'band', 'baende', 'fortsetzung', 'teil'],
       [{'t': 'Unsere Reihen', 'h': 'index.html#reihen'}], ['Reiseführer', 'Welche Bücher gibt es?'])
+vor = avail + '\n' if avail else ''
+F('versand', 'Was kostet der Versand?',
+  f'Der Versand ist derzeit kostenlos. Gedruckte Bücher liefern wir nur nach {land}. Jedes Buch wird für dich einzeln gedruckt und direkt verschickt. Die Lieferzeit beträgt {zeit} ab Zahlungseingang.' +
+  '\nE-Books bekommst du ohne Versandkosten gleich nach der Zahlung als Download.' +
+  f'\nKommt ein Buch nicht oder beschädigt an, melde dich bitte bei uns: {mail}. Wir sorgen für Ersatz.',
+  ['versand', 'versandkosten', 'versandkostenfrei', 'porto', 'lieferung', 'lieferzeit', 'lieferkosten', 'liefern', 'liefert', 'zustellung', 'verschicken', 'verschickt', 'paket verfolgen', 'sendung',
+   'österreich', 'schweiz', 'beschädigt', 'wie lange dauert die lieferung', 'was kostet der versand', 'kostet versand', 'kostenloser versand', 'wann kommt mein buch'],
+  [{'t': 'AGB: Lieferung', 'h': 'shop-agb.html'}], ['Wie bestelle ich?', 'Wie kann ich bezahlen?', 'Kann ich widerrufen?'])
 F('bestellen', 'Wie bestelle ich?',
-  avail + '\nAuf jeder Buchseite findest du die Kauf-Buttons für die verfügbaren Formate, und die ISBN. E-Books kaufst du direkt bei uns über „Direkt vom Verlag“: Du bezahlst auf unserer Bezahlseite (Karte, Apple Pay, Google Pay, Klarna und mehr) und bekommst das EPUB sofort als Download, ohne Kopierschutz, dazu den Link per E-Mail. Weitere Kauf-Buttons führen zu anderen Shops, zum Beispiel Amazon. Steht bei einem Format „bald verfügbar“, ist es noch nicht erhältlich.',
-  ['bestellen', 'bestellung', 'kaufen', 'kauf', 'erhältlich', 'bekommen', 'kriegen', 'epubli', 'amazon', 'buchhandel', 'buchhandlung', 'hugendubel', 'shop', 'lieferung', 'versand', 'isbn', 'wo kaufen', 'wie bestelle'],
-  [{'t': 'Zum Katalog', 'h': 'index.html#katalog'}], ['Gibt es E-Books?', 'Was kostet ein Buch?', 'Kontakt'])
+  vor + 'Auf jeder Buchseite stehen die Kauf-Buttons mit Format und Preis. „Direkt vom Verlag“ führt auf unsere Bezahlseite.' +
+  '\nE-Books bekommst du nach der Zahlung sofort als EPUB zum Herunterladen, ohne Kopierschutz, dazu den Link per E-Mail. Gedruckte Bücher schicken wir dir versandkostenfrei nach Hause.' +
+  '\nEinzelne Buttons führen zu anderen Shops, zum Beispiel Google Play. Steht bei einem Format „bald verfügbar“, ist es noch nicht erhältlich.',
+  ['bestellen', 'bestellung', 'kaufen', 'kauf', 'erhältlich', 'bekommen', 'kriegen', 'epubli', 'amazon', 'buchhandel', 'buchhandlung', 'hugendubel', 'shop', 'isbn', 'wo kaufen', 'wie bestelle'],
+  [{'t': 'Zum Katalog', 'h': 'index.html#katalog'}], ['Was kostet der Versand?', 'Wie kann ich bezahlen?', 'Was kostet ein Buch?'])
+F('zahlung', 'Wie kann ich bezahlen?',
+  f'Mit {zahl}. Welche Zahlungsarten dir angeboten werden, siehst du auf der Bezahlseite. Das kann je nach Gerät, Land und Betrag abweichen.',
+  ['bezahlen', 'zahlen', 'zahlung', 'zahlungsart', 'zahlungsarten', 'zahlungsmethoden', 'paypal', 'kreditkarte', 'karte', 'klarna', 'rechnung', 'apple pay', 'google pay', 'amazon pay', 'überweisung', 'lastschrift'],
+  [{'t': 'AGB: Zahlung', 'h': 'shop-agb.html'}], ['Was kostet der Versand?', 'Wie bestelle ich?'])
+F('widerruf', 'Kann ich widerrufen?',
+  'Gedruckte Bücher: Du kannst den Kauf innerhalb von vierzehn Tagen nach Erhalt ohne Angabe von Gründen widerrufen. Die unmittelbaren Kosten der Rücksendung trägst du.' +
+  '\nE-Books: Beim Kauf stimmst du zu, dass wir den Download sofort bereitstellen. Damit erlischt das Widerrufsrecht.' +
+  '\nMaßgeblich ist die Widerrufsbelehrung. Dort steht auch, wie der Widerruf geht.',
+  ['widerruf', 'widerrufen', 'widerrufsrecht', 'rückgabe', 'zurückgeben', 'zurückschicken', 'zurücksenden', 'rücksendung', 'retoure', 'umtausch', 'umtauschen', 'stornieren', 'storno', 'geld zurück', 'erstattung', 'kündigen',
+   'buch zurückgeben', 'buch zurückschicken', 'buch zurücksenden', 'bücher zurückgeben', 'ich zurückgeben', 'ich zurückschicken'],
+  [{'t': 'Widerrufsbelehrung', 'h': 'widerruf.html'}, {'t': 'Vertrag widerrufen', 'h': 'https://shop.740publishing.de/widerrufen'}], ['Kontakt', 'Was kostet der Versand?'])
+F('download', 'Wie bekomme ich mein E-Book?',
+  f'Nach der Zahlung erscheint der Download auf der Bestätigungsseite, und du bekommst den Link per E-Mail. Er gilt {link_tage} Tage und erlaubt höchstens {link_mal} Downloads. Danach schicken wir dir auf Anfrage an {mail} kostenlos einen neuen.' +
+  '\nDas E-Book ist eine EPUB-Datei ohne Kopierschutz. Auf dem Kindle liest du sie über „Send to Kindle“ von Amazon.',
+  ['download', 'downloads', 'herunterladen', 'runterladen', 'link abgelaufen', 'downloadlink', 'kindle', 'epub', 'tolino', 'ereader', 'e reader', 'öffnen', 'kopierschutz', 'drm'],
+  None, ['Wie bestelle ich?', 'Kontakt'])
 F('formate', 'Gibt es E-Books und gedruckte Bücher?',
-  avail + '\nWelche Formate es für ein bestimmtes Buch gibt (E-Book, Taschenbuch, Hardcover), steht auf der jeweiligen Buchseite. Nenn mir einfach den Titel.',
-  ['ebook', 'e book', 'e-book', 'kindle', 'epub', 'taschenbuch', 'hardcover', 'gebunden', 'print', 'gedruckt', 'format', 'formate', 'digital', 'softcover'],
-  None, ['Wie bestelle ich?', 'Welche Bücher gibt es?'])
+  vor + 'Welche Formate es für ein bestimmtes Buch gibt (E-Book, Taschenbuch, Hardcover), steht auf der jeweiligen Buchseite. Nenn mir einfach den Titel.',
+  ['ebook', 'ebooks', 'e book', 'e books', 'taschenbuch', 'taschenbücher', 'hardcover', 'gebunden', 'print', 'gedruckt', 'format', 'formate', 'digital', 'softcover'],
+  None, ['Was kostet ein Buch?', 'Wie bestelle ich?', 'Welche Bücher gibt es?'])
 F('preis', 'Was kostet ein Buch?',
-  'Wo der Preis bekannt ist, steht er direkt beim Format, zum Beispiel „E-Book 4,99 €“ oder auf dem Kauf-Button. Bücher haben in Deutschland einen festen Ladenpreis, er ist also in jedem Shop gleich. Den aktuellen Preis siehst du auch auf der Bezahlseite, bevor du bestellst.',
-  ['preis', 'preise', 'kosten', 'kostet', 'euro', 'teuer', 'guenstig', 'billig', 'rabatt', 'gutschein'],
-  None, ['Wie bestelle ich?'])
+  f'Direkt bei uns gibt es E-Books ab {euro(ab["E-Book"])}, Taschenbücher ab {euro(ab["Taschenbuch"])} und Hardcover ab {euro(ab["Hardcover"])}. Der Versand gedruckter Bücher ist derzeit kostenlos.' +
+  '\nDen genauen Preis findest du auf der Buchseite. Nenn mir einen Titel, dann zeige ich ihn dir. Wegen der Buchpreisbindung bieten wir keine Rabatte oder Gutscheine an.',
+  ['preis', 'preise', 'kosten', 'kostet', 'euro', 'teuer', 'guenstig', 'billig', 'rabatt', 'gutschein', 'was kostet ein buch', 'was kosten die bücher'],
+  None, ['Was kostet der Versand?', 'Wie bestelle ich?'])
 if en_count:
     F('englisch', 'Gibt es englische Ausgaben?',
       f'Ja. {en_count} ausgewählte Titel gibt es als „English Editions“ übersetzt ins Englische, als E-Book. ' +
@@ -200,7 +259,7 @@ F('autoren', 'Welche Autorinnen und Autoren gibt es?',
   None, authors[:4])
 F('bot', 'Speichert der Assistent meine Eingaben?',
   'Ich bin ein automatischer Assistent. Ich laufe nur in deinem Browser, nutze keine Cookies und speichere oder versende deine Eingaben nicht. Ich antworte ausschließlich mit Informationen von dieser Webseite und bin keine Beratung.',
-  ['speichern', 'gespeichert', 'cookies', 'datenschutz assistent', 'bot', 'chatbot', 'ki', 'künstliche intelligenz', 'mensch', 'wer bist du', 'roboter'],
+  ['speichern', 'speicherst', 'speichert', 'gespeichert', 'cookies', 'datenschutz assistent', 'bot', 'chatbot', 'ki', 'künstliche intelligenz', 'mensch', 'wer bist du', 'roboter'],
   None, ['Welche Bücher gibt es?', 'Kontakt'])
 F('danke', 'Danke', 'Gern! Wenn du noch etwas wissen möchtest, frag einfach.',
   ['danke', 'dankeschön', 'super', 'toll', 'perfekt', 'tschüss', 'ciao', 'bye'], None, None)
@@ -208,7 +267,7 @@ F('danke', 'Danke', 'Gern! Wenn du noch etwas wissen möchtest, frag einfach.',
 kb = {
     'titel': '740 Publishing · Assistent',
     'begruessung': 'Hallo! Ich bin der automatische Assistent von 740 Publishing. Frag mich nach Büchern, Autorinnen und Autoren, Themen, Bestellung oder Kontakt.',
-    'vorschlaege': ['Welche Bücher gibt es?', 'Wie bestelle ich?', 'Kann ich mein Buch schreiben lassen?', 'Kontakt'],
+    'vorschlaege': ['Welche Bücher gibt es?', 'Wie bestelle ich?', 'Was kostet der Versand?', 'Kann ich mein Buch schreiben lassen?', 'Kontakt'],
     'nachBuch': ['Wie bestelle ich?', 'Welche Bücher gibt es?', 'Kontakt'],
     'fallback': {
         'a': 'Dazu habe ich auf dieser Webseite leider nichts gefunden. Versuch es mit einem Buchtitel, einem Namen oder einem Thema, oder schreib dem Verlag direkt: ' + mail,
@@ -262,6 +321,13 @@ E('buy', 'Where can I buy them?',
   f'{en_gp} of {len(en_books)} titles are also available on Google Play Books. We sell directly {one(r"You can buy directly from us (.*?)[.]", en_main)}. In other countries, please use Google Play Books where available.',
   ['buy', 'purchase', 'order', 'where', 'google play', 'play books', 'available', 'when', 'release', 'store', 'shop', 'pay', 'payment', 'download', 'amazon', 'kindle', 'price', 'cost'],
   [{'t': 'English Editions', 'h': 'en/'}], ['Which books are available in English?', 'Is there a print edition?'])
+if 'There are no delivery costs for e-books' not in open(f'{SITE}/en/terms.html', encoding='utf-8').read():
+    sys.exit('chatbot_kb: “no delivery costs” steht nicht mehr in en/terms.html')
+E('shipping', 'Are there delivery costs?',
+  'The English editions are e-books, so there are no delivery costs. You can download your book right after payment.\n' +
+  f'We sell directly {one(r"You can buy directly from us (.*?)[.]", en_main)}. In other countries, please use Google Play Books where available.',
+  ['shipping', 'delivery', 'deliver', 'ship', 'postage', 'shipping cost', 'delivery cost', 'delivery costs', 'how much is shipping'],
+  [{'t': 'Terms', 'h': 'en/terms.html'}], ['Where can I buy them?', 'Is there a print edition?'])
 E('formats', 'Is there a print edition?',
   'The English editions are e-books. ' + 'You get an EPUB file without copy protection. It works on most e-readers and reading apps, and on Kindle via “Send to Kindle”. There is no English print edition yet. The German originals are available as e-books and in print on the German website.',
   ['print', 'paperback', 'hardcover', 'printed', 'ebook', 'e book', 'e-book', 'format', 'formats', 'german', 'original', 'deutsch'],
@@ -294,6 +360,9 @@ kb_en = {
     'buecher': en_books,
 }
 kb = {'sprachen': {'de': kb, 'en': kb_en}}
+for f in faq + en_faq:
+    if any(not re.search(r'\w', z) for z in f['a'].split('\n')):
+        sys.exit(f'chatbot_kb: Antwort „{f["id"]}“ enthält eine leere Zeile oder nur Satzzeichen')
 
 out = f'{SITE}/chatbot-wissen.js'
 with open(out, 'w', encoding='utf-8') as fh:
